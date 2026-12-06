@@ -2,6 +2,8 @@
 
 2026-12-04。本轮只完成代码准备与合成数据验证，没有运行研究训练。
 
+2026-12-05 更新：队友已完成两组训练并上传结果，已独立核验。主要 BA 腕路径误差仅改善 0.054 cm，HM／HH 全体误差上升；暂保留 0.15 主配方。详见 [V3.1 分析报告](../../model_results/v3_1_BA_HM_HH_emg6_r01/results/V3_1_ANALYSIS.md)。本地运行 `python3 analyze_v3_1.py` 可复算已保存结果，不启动训练。下文保留运行和恢复说明。
+
 ## 入口与版本
 
 上传 **`Colab_Multitask_Distill_v3_1.ipynb`** 到 Colab，依次执行全部单元即可。统一命名为 **v3.1**，内部包含基准和对照两组，不拆成 v3.1.1／v3.1.2。审计工具已嵌入 notebook，无需另行上传 Python 模块。原始 `Colab_Multitask_Distill_v3.ipynb` 保持不变。
