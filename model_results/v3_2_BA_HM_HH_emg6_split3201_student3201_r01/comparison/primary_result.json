@@ -1,0 +1,29 @@
+{
+  "contrasts": [
+    {
+      "contrast": "B_minus_A",
+      "task": "ALL_TASKS",
+      "group": "all",
+      "target": "wrist_path_m",
+      "metric": "curve_error",
+      "n_subjects": 20,
+      "reference": 0.22565833007945635,
+      "modified": 0.19192485116950372,
+      "delta": -0.03373347890995266,
+      "improved_subjects": 12
+    },
+    {
+      "contrast": "C_minus_B",
+      "task": "ALL_TASKS",
+      "group": "all",
+      "target": "wrist_path_m",
+      "metric": "curve_error",
+      "n_subjects": 20,
+      "reference": 0.19192485116950372,
+      "modified": 0.19912679263498018,
+      "delta": 0.007201941465476436,
+      "improved_subjects": 9
+    }
+  ],
+  "interpretation": "Negative MAE delta is better. Agreement alone is not success; inspect scalar safeguards and phase scores."
+}

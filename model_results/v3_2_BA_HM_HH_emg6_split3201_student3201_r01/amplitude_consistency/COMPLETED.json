@@ -1,0 +1,7 @@
+{
+  "experiment_sha256": "2718901e67894e1a22aac935a6e09271657ed884d03a1449e79e5001d52f31ee",
+  "artifact_manifest_sha256": "a07d2d452e544bf7031b1cc36675b79596a94d0ff9480777e752b6481294cf15",
+  "folds": 5,
+  "valid_trials": 438,
+  "subjects": 20
+}

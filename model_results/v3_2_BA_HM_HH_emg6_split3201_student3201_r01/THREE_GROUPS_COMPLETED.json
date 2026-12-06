@@ -1,0 +1,15 @@
+{
+  "arms": {
+    "baseline": "a67d16d09065a96792d373365f55d0b7e287e849c1c9480442a3826219684f71",
+    "amplitude": "6d914923e373b25cd4c5e18a13564f914240cdae470d854a7071df2dd3eb823d",
+    "amplitude_consistency": "3580cd9c67e161ee342570b080239ae9ea884552b7fd93404e8df245088a9bcd"
+  },
+  "comparison": {
+    "curve_phase_comparison.csv": "814c51c22bb00164bf394f13d7c98d1500e2ee8cc12b5641b05390a8da8af143",
+    "exploratory_readout_comparison.csv": "d3388aaa6c0ad2cb228b028cecbe2901a5fdd887f64f2355420518f06a077356",
+    "physical_comparison.csv": "5861fe14d411f0cbdbc5f606a4c06b365f916863031c00d458ceaa5c85fee172",
+    "primary_result.json": "c72af404ca746327ec9d2a3794e6fe287cfea8c56bc9df2e5530e8a3df4aff82",
+    "scalar_safeguards.csv": "bd2b994c8e1807e4701839cb9516c64100fe580851ef08a8f8bb8ed29d910b1b",
+    "subject_physical_deltas.csv": "39d301cfae306e0690d2005e7c82cdc5e692e85208c66f00464b059775aea325"
+  }
+}

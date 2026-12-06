@@ -1,0 +1,135 @@
+{
+  "schema": "bme3201-v3.2-audit-1",
+  "sha256": "d4279c24a736ec0fd23b5f7cdc014ac94e80af1840b99530915a357ce8bd158e",
+  "payload": {
+    "experiment_id": "v3_2",
+    "run_id": "r01",
+    "arms": [
+      "baseline",
+      "amplitude",
+      "amplitude_consistency"
+    ],
+    "arm_settings": {
+      "baseline": {
+        "AMP_WEIGHT": 0.0,
+        "CONS_WEIGHT": 0.0
+      },
+      "amplitude": {
+        "AMP_WEIGHT": 0.1,
+        "CONS_WEIGHT": 0.0
+      },
+      "amplitude_consistency": {
+        "AMP_WEIGHT": 0.1,
+        "CONS_WEIGHT": 0.05
+      }
+    },
+    "tasks": [
+      "BA",
+      "HM",
+      "HH"
+    ],
+    "reference": {
+      "mode": "reuse_v3_1",
+      "source_dir": "/content/drive/MyDrive/BA_runs/v3_1_BA_HM_HH_emg6_r01/baseline",
+      "manifest_sha256": "f756cbe0564bee41cc157d161af536b47e61313a89de3fcf8f2e4d9d80c96bd6",
+      "checkpoint_sha256": {
+        "fold_01.pt": "1704fe62b74935df6e94d63152ae152baeeb975e9fc80e5d2553149e6d571ab7",
+        "fold_02.pt": "64a0ba8b021e4de6a458760453e9e9cedbf6ec2752e31c251afefc30fe264e98",
+        "fold_03.pt": "04ec1a2ebc9f5adcc4e88c3d339758dfd7fad633736beaa0f6ed5308c4735948",
+        "fold_04.pt": "4a7ff54cf2e35d38052e7c58627603f9539e96f3e8ccd48222d9018925502042",
+        "fold_05.pt": "9cc2b982888b75676447c3f71cc68a659036df7621f19c1afff3b6b00b025713"
+      },
+      "old_payload": {
+        "experiment_id": "v3_1",
+        "run_id": "r01",
+        "arm": "baseline",
+        "comparison_id": "v3_1_paired_kd_trial",
+        "protocol_sha256": "912a5965ad03e3a720de1ba4d84b263902081c22a10f9c046845db02a7500775",
+        "config": {
+          "SELECTED_TASKS": [
+            "BA",
+            "HM",
+            "HH"
+          ],
+          "TEACHER_EMG_MODE": "emg6",
+          "USE_EMG_IN_STUDENT": true,
+          "USE_PHYS_SKIP": true,
+          "N_FOLDS": 5,
+          "SEED": 3201,
+          "TEACHER_EPOCHS": 65,
+          "STUDENT_EPOCHS": 65,
+          "BATCH_SIZE": 16,
+          "LR": 0.0015,
+          "WEIGHT_DECAY": 0.02,
+          "DROPOUT": 0.25,
+          "W_DENSE_CURVE": 1.0,
+          "W_PHASE_SEG": 0.6,
+          "W_TRIAL_NONLIN": 1.0,
+          "W_RECON": 0.15,
+          "KD_FEAT_WEIGHT": 0.25,
+          "KD_DENSE_WEIGHT": 0.25,
+          "KD_TRIAL_WEIGHT": 0.15,
+          "EARLY_STOP_PATIENCE": 15,
+          "active_phys_cols": [
+            "duration_s",
+            "trunk_pitch_rom_deg",
+            "trunk_roll_rom_deg",
+            "trunk_pitch_change_deg",
+            "trunk_roll_change_deg",
+            "shoulder_elevation_rom_deg",
+            "elbow_rom_deg",
+            "shoulder_elbow_ic",
+            "upper_arm_lateral_change_deg",
+            "elbow_angvel_sparc",
+            "trunk_tilt_p95_deg",
+            "emg_bb_tb_ratio",
+            "emg_prox_dist_ratio",
+            "emg_coact_bb_tb",
+            "emg_vaf_k1_6ch",
+            "emg_vaf_k1_crosstask"
+          ],
+          "nonlin_targets": [
+            "sternum_displacement_m",
+            "wrist_path_m",
+            "trunk_comp_ratio"
+          ],
+          "teacher_initialization": "seed+101*fold before constructor",
+          "cache_tasks": [
+            "BA",
+            "HM",
+            "HH",
+            "PS"
+          ],
+          "sample_rate_hz": 50
+        },
+        "logic_sha256": "d055be173f9f11ccc6abeed65bf7ac3d309c96b2986cc160ec876543be64ed15",
+        "executed_cells_sha256": "40deb6a8182e49a79789ac7a2fd18a636f93466c167d3894ef2dfb92d2b90abd",
+        "data_sha256": "2173c018bd1550ba017d0eed37f0846b76de6b2f9e64d737243ddd644747d690",
+        "cache_sha256": "e6ad6c3744f7bcce53ea93bfedb2567551d69a1c28fee1af0d254723e2cb12d2",
+        "environment": {
+          "python": "3.13.16",
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "scipy": "1.16.3",
+          "sklearn": "1.6.1",
+          "pandas": "2.2.3",
+          "device": "cuda",
+          "cuda": "13.0",
+          "cudnn_deterministic": false,
+          "cudnn_benchmark": false,
+          "deterministic_algorithms": false,
+          "cudnn": 92801,
+          "gpu": "Tesla T4"
+        },
+        "shared_baseline_checkpoints": {}
+      }
+    },
+    "reuse_baseline_a": true,
+    "split_seed": 3201,
+    "student_seed": 3201,
+    "reference_seed": 3201,
+    "comparison_id": "v3_2_physics_split3201_student3201_r01",
+    "raw_data_sha256": "2173c018bd1550ba017d0eed37f0846b76de6b2f9e64d737243ddd644747d690",
+    "executed_logic_sha256": "47eb0ab6675841d695bbd74832c589fc5fcbb6ce8711a0e6b52dae9838ff4c8d"
+  }
+}
