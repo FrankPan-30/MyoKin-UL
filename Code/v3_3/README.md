@@ -2,6 +2,8 @@
 
 2026-12-07。代码与验证准备版，**没有在本机启动研究训练**。原 v3.2 notebook、支持模块和已上传结果保持不变。
 
+2026-12-08：队友已完成运行，已独立核验。低权重 B_low 的积分路径误差为 21.88 cm，高于 B_ref 的 19.19 cm；B_guarded 五折全部回退 B_ref。详见 [V3.3 结果分析](../../model_results/v3_3_BA_HM_HH_emg6_split3201_student3201_r01/results/V3_3_ANALYSIS.md)。运行 `PYTHONDONTWRITEBYTECODE=1 python3 analyze_results.py` 可复算原始表和选择日志，不启动训练；下文保留运行说明。
+
 ## 三个版本的含义
 
 | 输出目录 | 幅值权重 | 模型选择 | 新的神经网络训练 |
