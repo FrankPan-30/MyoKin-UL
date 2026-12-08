@@ -245,7 +245,7 @@ def test_strict_B_reuse(tmp_path,changed):
     path=tmp_path/"amplitude";config,env,folds,scalers=reference_fixture(path)
     raw,cache,source,train="data","cache","x=3",hashlib.sha256(b"x=4").hexdigest()
     if changed=="config":config=dict(config,AMP_WEIGHT=.05)
-    elif changed=="environment":env=dict(env,gpu="T4")
+    elif changed=="environment":env=dict(env,torch="different")
     elif changed=="data":raw="different"
     elif changed=="cache":cache="different"
     elif changed=="folds":folds=[dict(fold=2)]
@@ -390,3 +390,25 @@ def test_clean_diagnostic_is_same_metric_stratified_by_task_and_group(tmp_path):
     assert all(r["view"]=="clean_eval" for r in rows)
     assert_same(old,batch);assert io.states_equal(state,model.state_dict())
     assert (tmp_path/"diagnostics/fold_01_B_ref_clean_fit_val.csv").exists()
+
+
+@pytest.mark.parametrize("gpu",["Tesla T4","NVIDIA A100-SXM4-40GB","NVIDIA GeForce RTX 4090"])
+def test_different_gpu_reuses_original_B(tmp_path,gpu):
+    path=tmp_path/"amplitude";config,env,folds,scalers=reference_fixture(path)
+    current=dict(env,gpu=gpu)
+    info=io.resolve_b_reference(path,config,current,"data","cache",folds,"x=2","x=3",hashlib.sha256(b"x=4").hexdigest())
+    assert io.load_b_reference(info,folds[0],scalers)["training"]["Student_KD"]["best_epoch"]==1
+    assert info["payload"]["environment"]["gpu"]=="NVIDIA L4" # Source provenance remains intact.
+
+
+def test_gpu_change_is_recorded_but_not_a_frozen_resume_identity(tmp_path):
+    first=dict(torch="same",device="cuda",gpu="NVIDIA L4")
+    second=dict(first,gpu="Tesla T4")
+    assert io.audit_hash(first)!=io.audit_hash(second)
+    a=io.audit_freeze(tmp_path/"protocol.json",dict(environment=io.audit_environment_identity(first)))
+    b=io.audit_freeze(tmp_path/"protocol.json",dict(environment=io.audit_environment_identity(second)))
+    assert a==b
+    # Both manifest-producing paths use the GPU-independent identity, not the observation.
+    source=(HERE/"workflow.py").read_text()
+    assert source.count("environment=identity_environment,")==2
+    assert 'OUT_DIR/"environment_records"' in source

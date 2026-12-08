@@ -1,5 +1,7 @@
 # V3.4：轻微肌电增益扰动的单因素对照
 
+2026-12-08 修正：取消 GPU 型号硬门槛，无需因换卡重训 B。
+
 2026-12-08。**代码已实现并通过本地验证，尚未启动 v3.4 研究训练。** 目标是检查校准后肌电幅值的小幅变化，能否改善原 B 的干净留出表现，同时监控三个标量误差。承接 [数据增强计划](../DATA_AUGMENTATION_PLAN.md) 的 AUG-00／01／02。
 
 ## 两组与固定条件
@@ -66,11 +68,11 @@ REFERENCE_SEED = 3201
     └── TWO_VARIANTS_COMPLETED.json
 ```
 
-原 B 环境为 **NVIDIA L4、Python 3.13.16、PyTorch 2.14.1+cu130**，其余依赖版本和确定性设置也逐项匹配 `experiment_manifest.json`。必须使用匹配环境；缺失参考目录或配置／数据／缓存／划分／源码／环境／权重哈希不符时明确停止，**不会自动训练 B_ref**。
+**GPU 型号不限于 L4，可使用显存足够、受当前 PyTorch 支持的 CUDA GPU。** 原 B 的 NVIDIA L4 仅作为来源记录，换 GPU 不要求重训 B。Python 3.13.16、PyTorch 2.14.1+cu130 等软件版本与运行设置继续校验；数据、配置、划分、源码和权重哈希必须匹配。缺少或不兼容参考时停止，**不会自动训练 B_ref**。
 
 参考目录需包含 `experiment_manifest.json`、`COMPLETED.json`、`artifact_manifest.json`、`executed_sources.json`、`fold_splits.json` 与五个 `fold_XX.pt`。保留完整原目录最方便。更改路径只改 `REFERENCE_DIR`；原始数据与缓存不作增强写入。预处理代码和缓存键沿用 v3.2，出现 `v3_1` 缓存前缀属兼容设计。
 
-本地从 `Code/v3_4` 启动 notebook；默认数据 `../../emg_dataset`，参考 `../../model_results/v3_2_BA_HM_HH_emg6_split3201_student3201_r01/amplitude`，输出 `runs/`。主实验需要匹配 B 的环境；本地合成验证不要求同一 GPU。
+本地从 `Code/v3_4` 启动 notebook；默认数据 `../../emg_dataset`，参考 `../../model_results/v3_2_BA_HM_HH_emg6_split3201_student3201_r01/amplitude`，输出 `runs/`。主实验校验软件与运行设置，GPU 型号不参与参考复用或已完成折的身份校验。
 
 独立重复使用新 `RUN_ID`。后续种子 3202／3203 需要各自已经完成、条件匹配的无增强 B，先不要只改增强种子却复用 3201 对照。本次没有同时实现新的基线训练路径。
 
@@ -84,6 +86,7 @@ REFERENCE_SEED = 3201
 | `augmentation/fold_XX/epoch_YYY.csv` | 每个 fit 父试次的增益、应用状态、独立随机种子、通道峰值、裁剪数／比例与视图角色 |
 | `augmentation/fold_XX/manifest.json` | epoch 日志的 SHA-256；checkpoint 另外绑定该日志清单的内容哈希 |
 | `fold_XX.pt` | 完成折的学生、投影器、共享参考、scaler、历史、配置／源码／参考身份与日志哈希 |
+| `environment_records/*.json` | 实际环境及 GPU 型号；换卡后追加记录，GPU 不进入协议／checkpoint 身份 |
 | `training_activity.csv`、`best_epochs.csv` | 当前执行实际新增的 fit 与选中 epoch；B_ref 历史为原 B 历史 |
 | 原有 `v3_*.csv`、`frame_predictions/`、`physical_predictions/` | 留出曲线、阶段概率、嵌入、逐试次物理输出、逐人 L_CA、线性读出等 |
 | `comparison/physical_comparison.csv` | 曲线准确度、标量头误差及两路一致性差值，分任务／人群 |
@@ -99,7 +102,7 @@ REFERENCE_SEED = 3201
 
 保留同一 ID、代码、参数和路径，重新依次执行 notebook。完整折通过身份、scaler 与增强 epoch 日志检查后直接加载；缺少完整折 checkpoint 时从该折原种子重新训练，不声称恢复 optimizer 或折内随机状态。该折旧的未完成 epoch CSV 会清理后重新记录。
 
-改变增益设置、损失、源代码、划分、数据、缓存、环境、参考权重或 scaler 会拒绝旧输出复用。B_ref 包装 checkpoint 还核对其学生、投影器与原 B 完全相同。不要删除报错的 manifest 后混用旧权重；新实验使用新 ID。
+改变增益设置、损失、源代码、划分、数据、缓存、软件／运行设置、参考权重或 scaler 会拒绝旧输出复用。GPU 型号变化不会触发此拦截；每种实际环境记录在 `environment_records/<环境哈希>.json`，保留换卡前后的信息。B_ref 包装 checkpoint 还核对其学生、投影器与原 B 完全相同。不要删除报错的 manifest 后混用旧权重；新实验使用新 ID。
 
 ## 源码与本地验证
 
@@ -111,6 +114,6 @@ PYTHONDONTWRITEBYTECODE=1 python3 build_notebook.py
 PYTHONDONTWRITEBYTECODE=1 python3 -m pytest -q -p no:cacheprovider test_v3_4.py
 ```
 
-本轮 **32 项检查通过**。验证覆盖恒等／零概率、增益时间恒定与裁剪、padding／标签／教师不变、四个旁路统计、参考冻结、独立 RNG、fit-only 限制、原早停、实际网络前向反向、无增强不训练、完成折恢复、日志篡改拦截、双组顺序与比较导出。合成训练循环测试用不会更新参数的替代优化器检查连接，没有真实 optimizer 更新或研究训练。
+修正 GPU 型号限制后，**36 项检查通过**。验证覆盖恒等／零概率、增益时间恒定与裁剪、padding／标签／教师不变、四个旁路统计、参考冻结、独立 RNG、fit-only 限制、原早停、实际网络前向反向、无增强不训练、完成折恢复、日志篡改拦截、双组顺序与比较导出。合成训练循环测试用不会更新参数的替代优化器检查连接，没有真实 optimizer 更新或研究训练。
 
-另已核对真实 B 的 **33 个配置键、438 试次、五折、5 份 checkpoint 哈希**，成功读取第 1 折完整权重和 scaler。此只读检查使用原 B 记录的环境核验元数据，不表示本机 CPU 环境符合训练环境；正式 notebook 启动仍严格检查当前运行环境。完整 GPU 运行与性能收益待队友验证。
+另已核对真实 B 的 **33 个配置键、438 试次、五折、5 份 checkpoint 哈希**，成功读取第 1 折完整权重和 scaler。此只读检查使用原 B 记录的环境核验元数据，不表示本机 CPU 环境符合训练环境；正式 notebook 启动检查软件与运行设置，GPU 型号仅记录。完整 GPU 运行与性能收益待队友验证。

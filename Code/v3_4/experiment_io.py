@@ -162,6 +162,11 @@ def audit_validate_fold(fold_spec, expected_uids):
         raise ValueError("Subject leakage across fold partitions")
 
 
+def audit_environment_identity(environment):
+    """GPU model is provenance only; it is not part of compatibility or resume identity."""
+    return {key:value for key,value in audit_jsonable(environment).items() if key != "gpu"}
+
+
 def audit_validate_comparison(reference, candidate, allowed=("AUGMENTATION",)):
     """Permit only the predeclared ablation variable to differ from the baseline."""
     def shared(record):
@@ -428,8 +433,8 @@ def resolve_b_reference(directory, config, environment, raw_hash, cache_hash, fo
         raise ValueError("Reference must be the verified v3.2 B amplitude group")
     if payload["config"]!=audit_jsonable(config):
         raise ValueError("B reference training configuration differs; use a matching completed B")
-    if payload["environment"]!=audit_jsonable(environment):
-        raise ValueError("B reference environment differs; restore its environment or supply a matching completed B")
+    if audit_environment_identity(payload["environment"])!=audit_environment_identity(environment):
+        raise ValueError("B reference software/runtime settings differ; GPU model is not checked")
     if payload["data_sha256"]!=raw_hash or payload["cache_sha256"]!=cache_hash:
         raise ValueError("B reference data/cache differs")
     done=json.loads((directory/"COMPLETED.json").read_text())

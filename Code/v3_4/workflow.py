@@ -130,11 +130,15 @@ def run_variant(variant):
     AMP_WEIGHT=.1;CONS_WEIGHT=0.
     augmentation=gain_protocol(0. if variant=="B_ref" else GAIN_PROBABILITY,GAIN_LOW,GAIN_HIGH)
     config=dict(v34_legacy_config(),AUGMENTATION=augmentation)
+    actual_environment=v34_environment()
+    # Record each observed GPU without making that GPU part of fold or protocol identity.
+    audit_write_json(OUT_DIR/"environment_records"/f"{audit_hash(actual_environment)}.json",actual_environment)
+    identity_environment=audit_environment_identity(actual_environment)
     logic_hash=audit_code_hash(globals(),LOGIC_NAMES)
     executed=audit_executed_sources(globals().get("_ih",globals().get("In")))
     protocol=dict(config=v34_legacy_config(),augmentation=gain_protocol(GAIN_PROBABILITY,GAIN_LOW,GAIN_HIGH),
         folds=FOLD_PLAN,trial_manifest=TRIAL_MANIFEST,reference=REFERENCE_INFO,
-        data_sha256=RAW_DATA_HASH,cache_sha256=CACHE_HASH,environment=v34_environment(),
+        data_sha256=RAW_DATA_HASH,cache_sha256=CACHE_HASH,environment=identity_environment,
         logic_sha256=logic_hash,cells_sha256=executed["sha256"],contrasts=["EMG_gain_minus_B_ref"],
         primary_metric="ALL_TASKS/curve_integrated_wrist_path/participant_macro_MAE",
         safeguards=["all three scalar MAEs","BA scalar MAEs","phase F1"],subgroups=["HM affected"],
@@ -144,7 +148,7 @@ def run_variant(variant):
     protocol_hash=audit_freeze(BATCH_DIR/"comparison_protocol.json",protocol)
     payload=dict(experiment_id=EXPERIMENT_ID,run_id=RUN_ID,arm=variant,config=config,
         protocol_sha256=protocol_hash,data_sha256=RAW_DATA_HASH,cache_sha256=CACHE_HASH,
-        environment=v34_environment(),reference_source=REFERENCE_INFO)
+        environment=identity_environment,reference_source=REFERENCE_INFO)
     EXPERIMENT_HASH=audit_freeze(OUT_DIR/"experiment_manifest.json",payload)
     audit_freeze(OUT_DIR/"comparison_protocol.json",protocol)
     audit_write_json(OUT_DIR/"executed_sources.json",executed)
