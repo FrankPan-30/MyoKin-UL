@@ -1,0 +1,17 @@
+{
+  "contrasts": [
+    {
+      "contrast": "EMG_gain_minus_B_ref",
+      "task": "ALL_TASKS",
+      "group": "all",
+      "target": "wrist_path_m",
+      "metric": "curve_error",
+      "n_subjects": 20,
+      "reference": 0.19192485116950372,
+      "modified": 0.22539624245733894,
+      "delta": 0.03347139128783522,
+      "improved_subjects": 4
+    }
+  ],
+  "interpretation": "Negative MAE delta is better. Agreement alone is not success; inspect scalar safeguards and phase scores."
+}

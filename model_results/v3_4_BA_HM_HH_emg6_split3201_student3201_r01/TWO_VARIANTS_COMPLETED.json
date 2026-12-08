@@ -1,0 +1,15 @@
+{
+  "arms": {
+    "B_ref": "6386c09e1af1e26ee8f1ca4f6d1b16150c9b10b34d6a77370da0e8a73a635408",
+    "EMG_gain": "f4ab94d8fb48e826f64afb2d5253e8bf0d5b94f2177e0a294db438244ae6872a"
+  },
+  "comparison": {
+    "curve_phase_comparison.csv": "bd33fcfc1b07686280ca4a4cfa96ab47ea522a9b0769a76d3b63606d9374c7cd",
+    "exploratory_readout_comparison.csv": "e7923af2ebbe0ba5e88185c7a25a81363e4e53673fb6432eba78b93e9831fda9",
+    "physical_comparison.csv": "6ebdfca891b50015cf42ba23dbf0d1bc73f33e276ac04d6e528e38647c66a8d7",
+    "primary_result.json": "ad7b11b57053db1f7c16debbacbf84a479876af54e3947fbfcb68434d479c8b7",
+    "scalar_safeguards.csv": "6ea0ca9602632538ae4b2a4cd93cdc10bdade0af643984d67bbb2cc94289817a",
+    "subject_physical_deltas.csv": "05f525909a88a6638b08118e8215e3001db0f7166d5eb8edbe41b574110a88e7",
+    "subject_scalar_deltas.csv": "d23ca23cb443d28c771ca0d4a7238f6c2545f2e612e557f00d310884b1c4ce0c"
+  }
+}
