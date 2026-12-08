@@ -1,0 +1,17 @@
+{
+  "arms": {
+    "B_ref": "7bc41ec92f71788d00f1b1dfda382e20922bd7d22d62f74c8387d9545aec6152",
+    "B_low": "ba43fb49df50f9970ce0a6b487e4872de4b894059aa11f15f0ea4acaa487ab01",
+    "B_guarded": "77cc541239dd37e3590dc1b6c4b8e8b26ed6248ed951953cd5137bc36de76900"
+  },
+  "comparison": {
+    "curve_phase_comparison.csv": "97653298085f03b1af0ee54b9a122fb5e94f2f83c310a8e29b3e7d53e338cd98",
+    "exploratory_readout_comparison.csv": "55de7c2576650b9ca4d2701815f2fcc92976244af165fde8632f6b990430690a",
+    "physical_comparison.csv": "cb1b30a9aa3edb91dafbea25ddce4879180be2e5c40540114de450159a250907",
+    "primary_result.json": "279cc37ccf7e09ddcb36650cbee75598845c33884ced5a6a61968964036f0297",
+    "scalar_safeguards.csv": "24f48732ab07b70091978aa16f4a7585273dd5eae521adb956d64922fd287c86",
+    "subject_physical_deltas.csv": "68a86fd561aec2a64dacc35c84dc184a0c7c164f9e7da741dcf748b7499400b8"
+  },
+  "training_bundle_manifest_sha256": "8ffdbabca42379dce1057c38903b8951d217cf50bf4b7c88f6fe03f910217621",
+  "selection_overview_sha256": "9cbf9b6968f7f494883c2510ea0eccc348929359d48c6170eb72a98370153a1f"
+}

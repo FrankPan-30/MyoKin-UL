@@ -1,0 +1,38 @@
+{
+  "reference": {
+    "subjects": [
+      "HS05",
+      "ST02"
+    ],
+    "n_trials": 45,
+    "scalar_mae": [
+      0.01636660216997067,
+      0.06183851559956868,
+      0.035443591869746646
+    ],
+    "curve_path_mae": 0.1467436989148458,
+    "phase_f1": 0.9579822033104599
+  },
+  "selected": {
+    "subjects": [
+      "HS05",
+      "ST02"
+    ],
+    "n_trials": 45,
+    "scalar_mae": [
+      0.01636660216997067,
+      0.06183851559956868,
+      0.035443591869746646
+    ],
+    "curve_path_mae": 0.1467436989148458,
+    "phase_f1": 0.9579822033104599
+  },
+  "selected_source": "B_ref",
+  "selected_epoch": 23,
+  "trajectory_epoch": null,
+  "fallback_to_reference": true,
+  "n_candidates": 42,
+  "eligible_candidates": 0,
+  "rule": "all three scalar MAEs <= B_ref, phase F1 >= B_ref, then minimize curve path MAE; internal validation only",
+  "role": "B_guarded"
+}

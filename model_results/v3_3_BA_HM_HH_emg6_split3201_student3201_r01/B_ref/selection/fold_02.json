@@ -1,0 +1,6 @@
+{
+  "selected_source": "B_ref",
+  "selected_epoch": 31,
+  "fallback_to_reference": true,
+  "role": "reference_only"
+}

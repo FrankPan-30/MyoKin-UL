@@ -1,0 +1,7 @@
+{
+  "total_folds": 5,
+  "distinct_low_training_bundles": 5,
+  "guarded_fallback_folds": 5,
+  "guarded_low_snapshot_folds": 0,
+  "guarded_additional_training_runs": 0
+}
