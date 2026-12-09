@@ -1,0 +1,52 @@
+{
+  "checks": [
+    {
+      "source": "test1.csv",
+      "sha256": "0a73026abff2f92a85eac037d5bc5e5040e0af66772ce1fa48216aeb04f31569",
+      "sourceUnchanged": true,
+      "samples": 11500,
+      "continuousRuns": 1,
+      "nativeRate_SPS": 998.8638889639309,
+      "matlabRmsDifferences_uV": [
+        -6.394884621840902e-14,
+        1.2789769243681803e-13,
+        7.105427357601002e-15,
+        5.684341886080802e-14,
+        -1.2079226507921703e-13,
+        6.394884621840902e-14
+      ],
+      "sidecarRoundTrip": true
+    },
+    {
+      "source": "test1.1",
+      "sha256": "f872f816a0b5003c0b41e0a2297e9fae05ace8cab536eb80411a834bcb1c48f7",
+      "sourceUnchanged": true,
+      "samples": 10800,
+      "continuousRuns": 1,
+      "nativeRate_SPS": 998.8666438570997,
+      "matlabRmsDifferences_uV": [
+        2.4868995751603507e-14,
+        -4.263256414560601e-14,
+        -1.7763568394002505e-14,
+        -1.4210854715202004e-14,
+        3.552713678800501e-14,
+        3.552713678800501e-14
+      ],
+      "sidecarRoundTrip": true
+    }
+  ],
+  "poseDomainFilesUnchanged": 7,
+  "unitTests": 31,
+  "hardwareAccess": false,
+  "desktopChecks": {
+    "sourceLoaded": "test1.csv",
+    "sixChannelSharedDrag": true,
+    "nativeBoundsEdited": true,
+    "undo": true,
+    "jsonExportSaved": true,
+    "jsonReimportVerified": true,
+    "verificationLabelsUndone": true
+  },
+  "typecheckPassed": true,
+  "productionBuildPassed": true
+}

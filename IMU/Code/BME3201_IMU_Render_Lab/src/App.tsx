@@ -20,8 +20,12 @@ import { Workstation } from './imu/workstation.ts';
 import AngleChart from './components/AngleChart.tsx';
 import type { View } from './components/PoseScene.tsx';
 import EmgChart from './components/EmgChart.tsx';
+import AnnotationWorkspace from './components/AnnotationWorkspace.tsx';
 import { emgSamples, exportAlignedCsv, exportEmgCsv } from './imu/acquisition.ts';
 import type { EmgMode } from './imu/protocol.ts';
+import { liveDisplayPose } from './imu/displayPose.ts';
+import { forearmRotation, recordedRotations, rotationReference, rotationStyle } from './imu/forearmRotation.ts';
+import { createReplayRetention } from './sculpture/replayRetention.ts';
 
 const PoseScene = lazy(() => import('./components/PoseScene.tsx'));
 const names = ['Trunk', 'Upper arm', 'Forearm'];
@@ -30,6 +34,7 @@ const modes: Record<ReferenceMode, { label: string; directions: string }> = {
   'seated-L': { label: 'Seated L', directions: 'Sit upright, upper arm down, elbow at 90° with forearm pointing forward.' },
   'seated-N': { label: 'Seated N', directions: 'Sit upright with both arm segments hanging down.' },
   'forward-reach': { label: 'Forward reach', directions: 'Extend both arm segments straight forward. Match each sensor’s forward axis below.' },
+  wear: { label: 'Wear alignment', directions: 'Three poses: arm down, arm straight forward, then a small forward torso lean. Follow the capture prompts.' },
 };
 const virtualMotions: Record<VirtualMotion, string> = {
   demo: 'Reach cycle', 'still-L': 'Still · seated L', 'still-N': 'Still · seated N', 'still-forward': 'Still · forward reach',
@@ -48,6 +53,7 @@ const demo: ImuTrial = (() => {
     record: { trialId: 'example', side, samples, calibration } };
 })();
 const demoAngles = recordedAngles(demo.record);
+const demoRotations = recordedRotations(demo.record);
 const displayNumber = (value: number | null | undefined, suffix = '°') =>
   value == null ? '—' : value.toFixed(1) + suffix;
 const fileName = (name: string) => name.replace(/[<>:"/\\|?*\u0000-\u001F]/g, '_').slice(0, 90) || 'imu-trial';
@@ -93,7 +99,7 @@ const Graph = memo(AngleChart);
 
 export default function App() {
   const [lab] = useState(() => new Workstation());
-  const [tab, setTab] = useState<'Live' | 'Replay'>('Live');
+  const [tab, setTab] = useState<'Live' | 'Replay' | 'Annotate'>('Live');
   const [signal, setSignal] = useState<'EMG' | 'Angles'>('EMG');
   const [side, setSide] = useState<Side>('right');
   const [view, setView] = useState<View>('Orbit');
@@ -125,6 +131,9 @@ export default function App() {
   const replaySource = useMemo(() => createReplaySource(trial.record.samples, trial.record.side), [trial.record]);
   const replayAngles = useMemo(() => recordedAngles(trial.record), [trial.record]);
   const replayCalibration = useMemo(() => resolveReference(trial.record.calibration, trial.record.side), [trial.record]);
+  const replayRotations = useMemo(() => recordedRotations(trial.record, trial.acquisition, trial.origin), [trial.record, trial.acquisition, trial.origin]);
+  const retainedReplay = useMemo(() => createReplayRetention(trial.record, trial.acquisition), [trial.record, trial.acquisition]);
+  const replayScope = retainedReplay(cursor);
   const intervals = useMemo(() => phaseIntervals(trial.events, replayEnd), [trial.events, replayEnd]);
   const replayEmg = useMemo(() => emgSamples(trial.acquisition?.emg ?? []), [trial.acquisition]);
   const liveEmg = useMemo(() => lab.getEmg(), [lab, Math.floor(paint / 8)]);
@@ -133,13 +142,20 @@ export default function App() {
   const currentSide = live ? side : trial.record.side;
   const liveFrame = live ? lab.view() : null;
   const frame = live ? liveFrame! : replaySource.getFrameAt(cursor);
-  const reference = live ? lab.effectiveCalibration : replayCalibration;
-  const pose: Orientations = fallback ? neutralQuats : reference ? applyCalibration(frame.q, reference.offsets) : frame.q;
+  const reference = live ? lab.effectiveCalibration : replayScope.referenceValid ? replayCalibration : null;
+  const needsReference = live && !fallback && lab.connected && lab.hasData && !reference;
+  const pose: Orientations = fallback ? neutralQuats : live ? liveDisplayPose(frame.q, reference)
+    : !replayScope.referenceValid ? {} : reference ? applyCalibration(frame.q, reference.offsets) : frame.q;
   const angles = live && !fallback && !reference ? emptyAngles : jointAngles(pose, currentSide, reference?.heading ?? identity);
+  const rotationZero = rotationReference(fallback ? demo.record.calibration : live ? lab.reference : trial.record.calibration,
+    fallback ? resolveReference(demo.record.calibration, demo.record.side) : reference, live ? undefined : trial.origin);
+  const rotation = forearmRotation(pose, rotationZero, currentSide);
   const sampleCount = lab.recording?.samples.length ?? 0;
   const livePoints = useMemo(() => lab.getGraph(), [lab, Math.floor(paint / 8)]);
+  const liveRotations = useMemo(() => lab.getRotationGraph(), [lab, Math.floor(paint / 8)]);
   const liveEnd = fallback ? 12 : Math.max(10, livePoints.at(-1)?.t ?? 0);
   const plotPoints = live ? fallback ? demoAngles : livePoints : replayAngles;
+  const plotRotations = live ? fallback ? demoRotations : liveRotations : replayRotations;
   const plotStart = live ? (fallback ? 0 : Math.max(0, liveEnd - 20)) : replayStart;
   const plotEnd = live ? liveEnd : replayEnd;
   const capture = lab.capture?.progress;
@@ -216,7 +232,7 @@ export default function App() {
     archiveDialog.current?.close();
   }
 
-  function selectTab(value: 'Live' | 'Replay') {
+  function selectTab(value: 'Live' | 'Replay' | 'Annotate') {
     setPlaying(false);
     setTab(value);
   }
@@ -347,9 +363,11 @@ export default function App() {
       trial.origin === 'serial' ? 'USB serial recording' : 'Imported trial';
 
   return <div className="application" onDragOver={(event) => {
+    if (tab === 'Annotate') return;
     if ([...event.dataTransfer.types].includes('Files')) { event.preventDefault(); if (!lab.recording) setDragOver(true); }
   }} onDragLeave={(event) => { if (!(event.relatedTarget instanceof Node) || !event.currentTarget.contains(event.relatedTarget)) setDragOver(false); }}
   onDrop={(event) => {
+    if (tab === 'Annotate') return;
     event.preventDefault(); setDragOver(false);
     const [file] = event.dataTransfer.files;
     if (file && !lab.recording) void importPose(file);
@@ -358,24 +376,25 @@ export default function App() {
       <div className="brand"><span className="brand-mark"><Box size={24} strokeWidth={2.3} /></span>
         <h1>IMU Render Lab</h1><span className="course">BME3201</span>
       </div>
-      <Choice items={['Live', 'Replay'] as const} value={tab} onChange={selectTab} label="Workspace" disabled={Boolean(lab.recording)} />
+      <Choice items={['Live', 'Replay', 'Annotate'] as const} value={tab} onChange={selectTab} label="Workspace" disabled={Boolean(lab.recording)} />
       <div className="spacer" />
-      <div className="header-actions">
+      {tab !== 'Annotate' && <div className="header-actions">
         <FileChoice accept=".json,.csv" disabled={Boolean(lab.recording)} onFile={importPose}><FileUp size={16} /> Import data</FileChoice>
         <button disabled={Boolean(lab.recording)} onClick={() => archiveDialog.current?.showModal()}><Archive size={16} /> Archive</button>
-      </div>
-      <div className="source-toolbar">
+      </div>}
+      {tab !== 'Annotate' && <div className="source-toolbar">
         <button type="button" disabled={busy || Boolean(lab.recording)} onClick={() => lab.paired ? void disconnect() : sourceDialog.current?.showModal()}>
           <Cable size={16} /> {lab.paired ? 'Disconnect' : 'Connect'} {!lab.paired && <ChevronDown size={13} />}
         </button>
         <span className="connection" title={lab.detail}><i className={lab.connected ? 'dot ok' : lab.paired ? 'dot lost' : 'dot'} /> {pairingState}</span>
-      </div>
+      </div>}
     </header>
 
     {notice && <div className="notice" role="status"><span>{notice}</span><button className="icon-button" aria-label="Dismiss message" onClick={() => setNotice('')}><X size={16} /></button></div>}
     {dragOver && <div className="drop-target">Drop a pose JSON or CSV to replay</div>}
 
-    <main className="workbench">
+    <AnnotationWorkspace active={tab === 'Annotate'} />
+    <main className="workbench" hidden={tab === 'Annotate'}>
       <div className="workspace">
         <Panel title="3D Pose" className="pose-panel" extra={<div className="pose-controls">
           <Choice items={['Front', 'Side', 'Top', 'Orbit'] as const} value={view} onChange={setView} label="Camera view" />
@@ -383,18 +402,27 @@ export default function App() {
         </div>}>
           <div className="scene">
             <Suspense fallback={<div className="scene-fallback">Loading 3D view…</div>}>
-              <PoseScene pose={pose} side={currentSide} angles={angles} deskZ={reference?.deskZ ?? -.15} view={view} highlight={highlight} />
+              <PoseScene pose={pose} side={currentSide} angles={angles} deskZ={reference?.deskZ ?? -.15} view={view} highlight={highlight}
+                time={fallback ? 0 : frame.t} status={fallback ? undefined : frame.status}
+                retainedPose={!live && replayScope.referenceValid ? reference ? applyCalibration(replayScope.q, reference.offsets) : replayScope.q : undefined}
+                contextKey={live ? `live-${fallback}-${lab.paired}-${lab.counters.resets}-${lab.referenceSince ?? 'none'}` : `replay-${trial.id}-${replayScope.segment}`} />
             </Suspense>
             <div className="scene-caption"><i className={fallback || !live ? 'dot example' : lab.connected ? 'dot ok' : 'dot lost'} />
-              {fallback ? 'Synthetic preview' : live ? lab.detail : replayStatus}
+              {fallback ? 'Synthetic preview' : needsReference ? 'Reference required' : live ? lab.detail : !replayScope.referenceValid ? 'Clock changed · reference unavailable' : replayStatus}
             </div>
+            {needsReference && <div className="reference-prompt" role="status">
+              <strong>Set body reference</strong>
+              <span>{modes[lab.mode].directions}</span>
+              {capture ? <span>{capture.message} {capture.remaining.toFixed(1)} s</span>
+                : <button className="secondary" disabled={locked} onClick={() => calibrate('reference')}>Set reference</button>}
+            </div>}
             <div className="axis-key"><span>X</span> forward <span>Y</span> left <span>Z</span> up</div>
           </div>
         </Panel>
 
         <Panel title="Signals" className="chart-panel" extra={<Choice items={['EMG', 'Angles'] as const} value={signal} onChange={setSignal} label="Signal display" />}>
           {signal === 'EMG' ? <EmgChart samples={live ? liveEmg : replayEmg} end={signalEnd} cursor={!live ? cursor : undefined} /> :
-            <Graph points={plotPoints} start={plotStart} end={plotEnd} highlight={highlight}
+            <Graph points={plotPoints} rotations={plotRotations} start={plotStart} end={plotEnd} highlight={highlight}
               cursor={!live ? cursor : undefined} seek={!live ? seek : undefined} />}
           {!live ? <>
             <div className="playback">
@@ -440,6 +468,11 @@ export default function App() {
             <span className="angle-dot" style={{ background: angleStyle[key].color }} />
             <span>{angleStyle[key].label}</span><strong>{displayNumber(angles[key])}</strong>
           </button>)}
+          <div className="angle-row rotation-row" title="Estimated axial rotation relative to this recording’s explicit body reference. Pronation positive; no independent wrist or finger tracking.">
+            <span className="angle-dot" style={{ background: rotationStyle.color }} />
+            <span>{rotationStyle.label}<small>Estimated · relative to reference</small></span><strong>{displayNumber(rotation)}</strong>
+          </div>
+          {!rotationZero && <p className="hint">Rotation requires a saved neutral reference.</p>}
           {!fallback && live && !reference && lab.hasData && <p className="hint">Set a reference posture to measure joint angles.</p>}
         </Panel>
         <Panel title="Sensors" extra={live && <span className="rate"><Activity size={15} /> {lab.rate} Hz</span>} className="sensor-panel">

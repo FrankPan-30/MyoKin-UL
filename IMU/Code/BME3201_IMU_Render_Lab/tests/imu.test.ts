@@ -13,6 +13,7 @@ import { syntheticPacket } from '../src/imu/transport.ts';
 import { convertPoseCsv, decodeTrial, encodeTrial, readVirtualCsv, type PhaseEvent } from '../src/imu/trial.ts';
 import { assessImu, exportCommon9Csv, exportFrameCsv } from '../src/imu/imuAssessment.ts';
 import { Workstation } from '../src/imu/workstation.ts';
+import { liveDisplayPose } from '../src/imu/displayPose.ts';
 
 const calibration = defaultIntrinsics;
 const still: [Quat, Quat, Quat] = [identity, identity, identity];
@@ -74,7 +75,7 @@ test('loads the measured input and refuses corrupt intrinsics', () => {
   assert.deepEqual(toThreeQuaternion([0, 1, 2, 3]), [1, 3, -2, 0]);
 });
 
-for (const mode of referenceModes) {
+for (const mode of referenceModes.filter(mode => mode !== 'wear')) {
   test(mode + ' known motions with measured intrinsics (synthetic bench input)', () => {
     const pitch = (angle: number) => axisAngle([0, 1, 0], angle * degrees);
     const initial = mode === 'seated-L' ? neutralQuats : { trunk: identity, upperArm: identity, forearm: identity };
@@ -121,6 +122,29 @@ test('forward-mount alignment follows MATLAB XY basis and rejects vertical mount
   rotate(q, [0, 0, 1]).forEach((value, i) => close(value, [1, 0, 0][i]));
   rotate(q, [0, 1, 0]).forEach((value, i) => close(value, [0, 0, 1][i]));
   assert.throws(() => alignForward([0, 0, 1], '-Z'), /too close to vertical/);
+});
+
+test('vertical chest mounting is hidden before body reference and tracks anatomical elbow motion afterward', () => {
+  const mounted: SegmentQuats = {
+    trunk: axisAngle([1, 0, 0], Math.PI / 2),
+    upperArm: axisAngle([0, 1, 0], Math.PI / 3),
+    forearm: axisAngle([0, 0, 1], Math.PI / 4),
+  };
+  const preserved = structuredClone(mounted);
+  assert.deepEqual(liveDisplayPose(mounted, null), {});
+  const reference = makeReference(mounted, 'left', 'seated-L').calibration;
+  const rest = liveDisplayPose(mounted, reference);
+  rotate(rest.trunk!, [0, 0, 1]).forEach((v, i) => close(v, [0, 0, 1][i]));
+  close(jointAngles(rest, 'left', reference.heading).elbow, 90);
+  const targets: SegmentQuats = { trunk: reference.heading, upperArm: reference.heading,
+    forearm: multiply(reference.heading, axisAngle([0, 1, 0], -Math.PI / 3)) };
+  const raw = Object.fromEntries(segmentIds.map(id => [id,
+    multiply(targets[id], conjugate(reference.offsets[id])),
+  ])) as SegmentQuats;
+  close(jointAngles(liveDisplayPose(raw, reference), 'left', reference.heading).elbow, 60);
+  assert.equal(liveDisplayPose({ trunk: raw.trunk, forearm: raw.forearm }, reference).upperArm, undefined);
+  assert.deepEqual(liveDisplayPose(raw, null), {}); // Gyro zero / reconnect clears the body reference.
+  assert.deepEqual(mounted, preserved); // Display never changes recorded sensor quaternions.
 });
 
 test('online gyro zero uses five continuous seconds and motion restarts capture', () => {

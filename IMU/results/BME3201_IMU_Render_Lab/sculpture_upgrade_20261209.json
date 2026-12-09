@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-09",
+  "scope": "Offline renderer and derived rotation upgrade; no new hardware or human acquisition",
+  "skills": [
+    "mattpocock/skills: skills/productivity/grill-me",
+    "mattpocock/skills: skills/productivity/grilling"
+  ],
+  "source": {
+    "project": "BME3201_Motion_Lab_v1.12.0_Source",
+    "asset": "upper-body-sculpture.bin",
+    "sha256": "2db66548fc47786ccfcdd8910cfc6b64ef521ba70164d138772bb046cf017b37",
+    "bytes": 809499,
+    "vertices": 15479,
+    "triangles": 30050,
+    "originalSourceModified": false
+  },
+  "checks": {
+    "testsPassed": 39,
+    "testsFailed": 0,
+    "typescript": "passed",
+    "productionBuild": "passed",
+    "electron": "42.4.0",
+    "electronSmoke": {
+      "canvas": true,
+      "secure": true,
+      "serialAvailable": true,
+      "fallback": null,
+      "consoleErrors": []
+    },
+    "poseContractFilesHashCompared": 7,
+    "poseContractFilesChanged": [],
+    "binaryBindRecovery": "all vertices, both sides, error < 1e-6 in scene units",
+    "recordedData": {
+      "source": "Existing local IMU diagnostic, 2026-12-09; not bundled here",
+      "frames": 19386,
+      "explicitNeutral": true,
+      "finiteRotationValues": 19386,
+      "timestampsPreserved": true,
+      "samplesUnchanged": true,
+      "clockSegments": [
+        0
+      ]
+    }
+  },
+  "visualChecks": [
+    "Live synthetic preview and shared Replay renderer",
+    "Right arm: down, elbow 90 degrees, shoulder forward 90 degrees",
+    "Right forearm: axial rotation 90 degrees with elbow angle unchanged",
+    "Left arm mirror: down and shoulder forward 90 degrees",
+    "Front, Side, Orbit and Top views; Top camera enlarged to contain extended fingers",
+    "Signed rotation strip shares device-time axis with original angle plot",
+    "Dropout values missing; continuous skinned regions use grey translucent display-only retention",
+    "Final replay: direct seek into upper-arm gap retains previous actual elbow-L posture, grey upper/forearm, missing metrics",
+    "Annotate page opens with all six-channel offline labelling controls intact"
+  ],
+  "coverage": [
+    "Absolute-to-local bone transforms and shared joint/arc anchors",
+    "Original angle invariance under forearm twist",
+    "Common world-rotation cancellation, anatomical side signs, quaternion antipodes",
+    "Explicit neutral required for old rotation records; singular swing and missing segments return null",
+    "Trace breaks at missing rows, timestamp gaps, wrap boundaries",
+    "Replay previous observations independent of seek order; undefined calibrated keys cannot erase retained poses",
+    "No retained pose or rotation baseline across device clock segments",
+    "Live native row timing, dropout null, reference and connection resets",
+    "Existing annotation, six-channel EMG, acquisition alignment, serial and calibration regression tests",
+    "MATLAB fixture/unverified CSV templates cannot create a rotation neutral"
+  ],
+  "limits": [
+    "Authored illustration rig and linear blend skinning, not subject-specific anatomy or muscle deformation",
+    "Relative engineering rotation estimate; no new clinical accuracy or live hardware accuracy validation",
+    "Hand follows forearm; no independent wrist or finger tracking",
+    "Pose-only legacy files do not contain device clock segment metadata"
+  ]
+}

@@ -12,6 +12,7 @@ import { emgSamples, type EmgBlock, type ImuObservation } from './acquisition.ts
 import { createCapture, resolveReference, type MountAxes, type ReferenceMode } from './reference.ts';
 import { VirtualHardwareTransport, type SerialTransport } from './transport.ts';
 import { phaseAt, type ImuTrial, type PhaseEvent } from './trial.ts';
+import { forearmRotation, rotationReference, type RotationPoint } from './forearmRotation.ts';
 
 export type Recording = {
   id: string;
@@ -52,6 +53,7 @@ export class Workstation {
   private emg: EmgBlock[] = [];
   private emgArrivals: { wall: number; count: number }[] = [];
   private chart: AnglePoint[] = [];
+  private rotations: RotationPoint[] = [];
   private rateTimes: number[] = [];
   private transport?: SerialTransport;
   private fusion = createFusion();
@@ -72,7 +74,7 @@ export class Workstation {
     this.live = createLivePose(this.side, segmentIds);
     this.fusion.reset();
     this.decoder.reset();
-    this.chart = [];
+    this.chart = []; this.rotations = [];
     this.rateTimes = [];
     this.counters = freshStats();
     this.diagnostics = undefined;
@@ -94,6 +96,7 @@ export class Workstation {
           this.decoder.reset();
           if (!connected) {
             this.rateTimes = [];
+            this.rotations = [];
             this.capture?.reset('Source disconnected. Waiting for fresh samples.');
             this.reference = undefined; this.referenceSince = undefined;
             if (this.recording) this.recording.interrupted = 'Connection interrupted; recording closed at the last valid device segment.';
@@ -113,6 +116,7 @@ export class Workstation {
     const transport = this.transport;
     this.transport = undefined;
     this.connected = false;
+    this.rotations = [];
     this.detail = 'Disconnected';
     this.capture = undefined;
     this.reference = undefined; this.referenceSince = undefined;
@@ -146,14 +150,14 @@ export class Workstation {
     this.referenceMode = undefined;
     this.fusion.reset();
     this.live = createLivePose(this.side, segmentIds);
-    this.chart = [];
+    this.chart = []; this.rotations = [];
     this.message = 'Sensor parameters loaded. Set a new reference posture.';
   }
 
   changeSide(side: Side) {
     if (this.recording || this.capture) return;
     this.side = side;
-    this.chart = [];
+    this.chart = []; this.rotations = [];
   }
 
   beginCapture(kind: 'gyro' | 'reference') {
@@ -161,6 +165,11 @@ export class Workstation {
     if (this.recording) throw new Error('Stop recording before calibration.');
     if (kind === 'reference' && !this.intrinsics.gyro_valid.every(Boolean)) throw new Error('Gyro zero is required for all three IMUs.');
     if (kind === 'reference' && !this.intrinsics.accel_valid.every(Boolean)) throw new Error('Import valid accelerometer calibration for all three IMUs.');
+    if (kind === 'reference' && this.mode === 'wear') {
+      this.reference = undefined;
+      this.referenceSince = undefined;
+      this.chart = []; this.rotations = [];
+    }
     this.message = '';
     this.capture = createCapture(kind, this.side, this.mode, [...this.axes]);
   }
@@ -209,6 +218,7 @@ export class Workstation {
   }
 
   getGraph() { return this.chart.slice(); }
+  getRotationGraph() { return this.rotations.slice(); }
 
   get rate() {
     return this.rateTimes.filter((time) => time > performance.now() - 1000).length;
@@ -245,7 +255,7 @@ export class Workstation {
     if (clock.reset) {
       this.counters.resets++;
       this.capture?.reset('Device clock restarted. Collecting a fresh window.');
-      this.reference = undefined; this.referenceSince = undefined; this.chart = [];
+      this.reference = undefined; this.referenceSince = undefined; this.chart = []; this.rotations = [];
       this.fusion.reset(); this.live = createLivePose(this.side, segmentIds);
       this.message = 'Device clock restarted. Set a new reference; samples from different clock segments are not aligned.';
       if (this.recording) this.recording.interrupted = this.message;
@@ -281,8 +291,10 @@ export class Workstation {
         this.reference = result.input;
         this.referenceMode = this.mode;
         this.referenceSince = arrival;
-        this.message = 'Posture reference set.';
-        this.chart = [];
+        this.message = this.mode === 'wear'
+          ? 'Wear alignment set. Return upright; check arm down, elbow bent, then forward.'
+          : 'Posture reference set.';
+        this.chart = []; this.rotations = [];
         if (result.aligned) {
           this.fusion.align(result.aligned, clock.t);
           const configured = segmentIds.filter((_, i) => this.diagnostics?.configured[i] !== false);
@@ -294,6 +306,11 @@ export class Workstation {
 
     this.live.push(row);
     const calibration = this.effectiveCalibration;
+    if (calibration) {
+      this.rotations.push({ t: clock.t, rotation: forearmRotation(applyCalibration(row.q, calibration.offsets),
+        rotationReference(this.reference, calibration), this.side) });
+      while (this.rotations[0].t < clock.t - 20) this.rotations.shift();
+    }
     if (calibration && (!this.chart.length || clock.t - this.chart.at(-1)!.t >= .049)) {
       this.chart.push({ t: clock.t, angles: jointAngles(applyCalibration(row.q, calibration.offsets), this.side, calibration.heading) });
       while (this.chart[0].t < clock.t - 20) this.chart.shift();

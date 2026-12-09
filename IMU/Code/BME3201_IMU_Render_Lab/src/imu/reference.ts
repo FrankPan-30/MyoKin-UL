@@ -7,8 +7,9 @@ import type { PoseCalibrationInput, PoseRow } from '../pose/poseRecord.ts';
 import { clipped, cross, unit } from './fusion.ts';
 import { correctReading, type Intrinsics } from './intrinsics.ts';
 import type { ImuPacket, ImuReading } from './protocol.ts';
+import { createWearCapture } from './wearAlignment.ts';
 
-export const referenceModes = ['seated-L', 'seated-N', 'forward-reach'] as const;
+export const referenceModes = ['seated-L', 'seated-N', 'forward-reach', 'wear'] as const;
 export type ReferenceMode = typeof referenceModes[number];
 export const mountAxes = ['+X', '-X', '+Y', '-Y', '+Z', '-Z'] as const;
 export type MountAxis = typeof mountAxes[number];
@@ -81,6 +82,7 @@ type CaptureResult =
   | { kind: 'reference'; input: PoseCalibrationInput; calibration: Calibration; aligned?: SegmentQuats };
 
 export function createCapture(kind: 'gyro' | 'reference', side: Side, mode: ReferenceMode, axes: MountAxes) {
+  if (kind === 'reference' && mode === 'wear') return createWearCapture(side);
   const duration = kind === 'gyro' ? 5 : 3;
   let window: { row: PoseRow; raw: ImuReading[]; corrected: ImuReading[] }[] = [];
   let message = kind === 'gyro' ? 'Keep all three sensors still on the desk.' : 'Hold the selected reference posture.';
