@@ -1,0 +1,17 @@
+{
+  "arms": {
+    "B_ref": "4314079709b6bae11e965a41c034c24313187691c6e57e86222ca29eca71c822",
+    "FK_prior": "8703bc16788c722b13a491d4e90f27b9ea8c920e64fafa4ca75fcc360f02ac33"
+  },
+  "comparison": {
+    "curve_phase_comparison.csv": "2ee09d7b115d0395df000a6b641a009c5cb36b45b67fd3d21e3f92ed1f049019",
+    "exploratory_readout_comparison.csv": "f7c97f9effb04283101854a84f5de39c1bfd3a8580714d690da0bebedad354f7",
+    "physical_comparison.csv": "75d793ccc4bdccf924c4c1105f31cb37d7345af762477f3573ea0ecdf093fa98",
+    "primary_result.json": "d0578970f7838abf328e05ed83d2959cd077edaa2400cbf7f666c9204c3d4c2f",
+    "scalar_safeguards.csv": "776ea2b2b227d23c15ea1b06bd35d9d843f4b568ad8a5a0925fe3387eaa996e6",
+    "sparc_pair_predictions.csv": "5738222cc0074add91948fe4ae14a8973885ca8a581b42c4f4625fcdaeb77dd9",
+    "sparc_ranking_comparison.csv": "8cf5a0b0b4da5140d8c1c2d247480519118b8781bbf7c00cf89865a83a4fa1a4",
+    "subject_physical_deltas.csv": "21bfd92f4a9e6e53038ebce513c778c3750a4866a59c30d7915a01499675c281",
+    "subject_scalar_deltas.csv": "afde603204d557dc734e82bfc87d2f270101f01cf7f0ac53c1a28d7d70c9b11f"
+  }
+}
