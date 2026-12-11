@@ -1,0 +1,15 @@
+{
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "sklearn": "1.6.1",
+  "pandas": "2.2.3",
+  "device": "cuda",
+  "cuda": "13.0",
+  "cudnn_deterministic": false,
+  "cudnn_benchmark": false,
+  "deterministic_algorithms": false,
+  "cudnn": 92900,
+  "gpu": "Tesla T4"
+}
