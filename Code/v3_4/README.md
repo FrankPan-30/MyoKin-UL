@@ -1,5 +1,7 @@
 # V3.4：轻微肌电增益扰动的单因素对照
 
+2026-12-09：队友已完成 v3.4，已核验。增益组积分路径 MAE 19.19→22.54 cm，三个标量全任务均值也上升，继续保留原 B。见 [V3.4 结果分析](../../model_results/v3_4_BA_HM_HH_emg6_split3201_student3201_r01/results/V3_4_ANALYSIS.md)；`PYTHONDONTWRITEBYTECODE=1 python3 analyze_results.py` 可复算，不启动训练。下文保留原运行说明。
+
 2026-12-08 修正：取消 GPU 型号硬门槛，无需因换卡重训 B。
 
 2026-12-08。**代码已实现并通过本地验证，尚未启动 v3.4 研究训练。** 目标是检查校准后肌电幅值的小幅变化，能否改善原 B 的干净留出表现，同时监控三个标量误差。承接 [数据增强计划](../DATA_AUGMENTATION_PLAN.md) 的 AUG-00／01／02。

@@ -1,0 +1,4175 @@
+{
+  "repository": "FrankPan-30/MyoKin-UL",
+  "commit": "98dc742a8811739851296ba80dbe02c2b7c38ffb",
+  "results_tree": "64061db674f202127bda02bba3b8e4bf683b7a2e",
+  "files": [
+    {
+      "path": "B_ref/COMPLETED.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e58d10584527586aa8326a1244c6957c12738a7a",
+      "size": 247,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/e58d10584527586aa8326a1244c6957c12738a7a"
+    },
+    {
+      "path": "B_ref/artifact_manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f464fa84ed79d678efb2d910bf6a6adb8b9a0029",
+      "size": 25519,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/f464fa84ed79d678efb2d910bf6a6adb8b9a0029"
+    },
+    {
+      "path": "B_ref/best_epochs.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2695d54ea3a0360b7af3b433838e430db0c4c539",
+      "size": 749,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/2695d54ea3a0360b7af3b433838e430db0c4c539"
+    },
+    {
+      "path": "B_ref/calibration_parameters.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d1202c91f801c1b3be7f4eddf3308a66e68c3ad",
+      "size": 3401,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/2d1202c91f801c1b3be7f4eddf3308a66e68c3ad"
+    },
+    {
+      "path": "B_ref/comparison_protocol.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a0f5a6a303afe5a3257fad63c26cc7680896fc5f",
+      "size": 302175,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a0f5a6a303afe5a3257fad63c26cc7680896fc5f"
+    },
+    {
+      "path": "B_ref/diagnostics/fold_01_B_ref_clean_fit_val.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5616edbed0d32f91dea017823f3a1ef60b84063",
+      "size": 5344,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/f5616edbed0d32f91dea017823f3a1ef60b84063"
+    },
+    {
+      "path": "B_ref/diagnostics/fold_02_B_ref_clean_fit_val.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a988c7d926154941582a52aa78199f5f02261038",
+      "size": 5491,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a988c7d926154941582a52aa78199f5f02261038"
+    },
+    {
+      "path": "B_ref/diagnostics/fold_03_B_ref_clean_fit_val.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c44f85b891f989ed68c6a735e42f254dee836abc",
+      "size": 5509,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/c44f85b891f989ed68c6a735e42f254dee836abc"
+    },
+    {
+      "path": "B_ref/diagnostics/fold_04_B_ref_clean_fit_val.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4bc692183f2cc38c5b1151689a07ee91627c35a9",
+      "size": 5484,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/4bc692183f2cc38c5b1151689a07ee91627c35a9"
+    },
+    {
+      "path": "B_ref/diagnostics/fold_05_B_ref_clean_fit_val.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9dff43ddc44401a7cd55b9a1dfb190fb28ad545b",
+      "size": 5320,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/9dff43ddc44401a7cd55b9a1dfb190fb28ad545b"
+    },
+    {
+      "path": "B_ref/executed_sources.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47ed4572a6d7c6176bae6c9d6b58ac380f20cf2f",
+      "size": 85291,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/47ed4572a6d7c6176bae6c9d6b58ac380f20cf2f"
+    },
+    {
+      "path": "B_ref/experiment_manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e19118ab8c2344f5a2be3ddb8c4e5e2a68748da4",
+      "size": 11484,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/e19118ab8c2344f5a2be3ddb8c4e5e2a68748da4"
+    },
+    {
+      "path": "B_ref/fold_01.pt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f4ec978685653fe6b1bad50759c7cd150aa4346c",
+      "size": 496741,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/f4ec978685653fe6b1bad50759c7cd150aa4346c"
+    },
+    {
+      "path": "B_ref/fold_02.pt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02274674f008c41c10cda665cd3d1898a66b02b4",
+      "size": 494373,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/02274674f008c41c10cda665cd3d1898a66b02b4"
+    },
+    {
+      "path": "B_ref/fold_03.pt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d4e3632a3ff27b7d83d439477a91d63ae07a6e3",
+      "size": 488037,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/3d4e3632a3ff27b7d83d439477a91d63ae07a6e3"
+    },
+    {
+      "path": "B_ref/fold_04.pt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da7d406c9da9519108cd9e7b823f5706d23b6e7b",
+      "size": 482533,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/da7d406c9da9519108cd9e7b823f5706d23b6e7b"
+    },
+    {
+      "path": "B_ref/fold_05.pt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cfc69076ecfd94380b9b96cebc05dc852678c57f",
+      "size": 486629,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/cfc69076ecfd94380b9b96cebc05dc852678c57f"
+    },
+    {
+      "path": "B_ref/fold_assignments.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d1bdfdf35f2d912e7072d632d78c8c4ead59b3ea",
+      "size": 69074,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/d1bdfdf35f2d912e7072d632d78c8c4ead59b3ea"
+    },
+    {
+      "path": "B_ref/fold_splits.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc6972b32b5756d2b71e8b4eecfce6af8e25e381",
+      "size": 73948,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/fc6972b32b5756d2b71e8b4eecfce6af8e25e381"
+    },
+    {
+      "path": "B_ref/frame_predictions/fold_01_Student_Direct.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90a641cc6e4ca4c2ceee64e153fb808796f6af9a",
+      "size": 655262,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/90a641cc6e4ca4c2ceee64e153fb808796f6af9a"
+    },
+    {
+      "path": "B_ref/frame_predictions/fold_01_Student_KD.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e5b2e72b5edccc00e6e34a69bd8ef6007d40ea7",
+      "size": 652491,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/8e5b2e72b5edccc00e6e34a69bd8ef6007d40ea7"
+    },
+    {
+      "path": "B_ref/frame_predictions/fold_01_Teacher.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f56241e68c4aefddce581ada41fba7bfc786855e",
+      "size": 659342,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/f56241e68c4aefddce581ada41fba7bfc786855e"
+    },
+    {
+      "path": "B_ref/frame_predictions/fold_02_Student_Direct.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9225e4b31bd1f5be9a1228ed229bb3c7783718a2",
+      "size": 509576,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/9225e4b31bd1f5be9a1228ed229bb3c7783718a2"
+    },
+    {
+      "path": "B_ref/frame_predictions/fold_02_Student_KD.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e851f4042af50122505b3c49c51a5b212604a9f",
+      "size": 509643,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/0e851f4042af50122505b3c49c51a5b212604a9f"
+    },
+    {
+      "path": "B_ref/frame_predictions/fold_02_Teacher.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d25e3167286b356a2f6690b8d971cc12cc3fa601",
+      "size": 516678,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/d25e3167286b356a2f6690b8d971cc12cc3fa601"
+    },
+    {
+      "path": "B_ref/frame_predictions/fold_03_Student_Direct.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e14f372915a65796fea128619050a7be4f6114de",
+      "size": 454110,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/e14f372915a65796fea128619050a7be4f6114de"
+    },
+    {
+      "path": "B_ref/frame_predictions/fold_03_Student_KD.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4780885023277181848061b99049c02927a78df3",
+      "size": 451133,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/4780885023277181848061b99049c02927a78df3"
+    },
+    {
+      "path": "B_ref/frame_predictions/fold_03_Teacher.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83034680789503693765f9e83fbd8c6a986b838a",
+      "size": 456244,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/83034680789503693765f9e83fbd8c6a986b838a"
+    },
+    {
+      "path": "B_ref/frame_predictions/fold_04_Student_Direct.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e4dd35f8547fbd5ebacc7bffe84cbff4ffdb0a6",
+      "size": 669673,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/4e4dd35f8547fbd5ebacc7bffe84cbff4ffdb0a6"
+    },
+    {
+      "path": "B_ref/frame_predictions/fold_04_Student_KD.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48638bc12b43c0adb53090bf8d9d4f2471d6db7b",
+      "size": 668192,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/48638bc12b43c0adb53090bf8d9d4f2471d6db7b"
+    },
+    {
+      "path": "B_ref/frame_predictions/fold_04_Teacher.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ac8baae220d565ba88c6ac29b925f894f307994",
+      "size": 674273,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/0ac8baae220d565ba88c6ac29b925f894f307994"
+    },
+    {
+      "path": "B_ref/frame_predictions/fold_05_Student_Direct.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "885ad093d51e68d28216eb71eeb04607caab2d38",
+      "size": 501296,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/885ad093d51e68d28216eb71eeb04607caab2d38"
+    },
+    {
+      "path": "B_ref/frame_predictions/fold_05_Student_KD.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "caf55564cd5acda000c651e3c7ac6611ac1a8523",
+      "size": 500866,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/caf55564cd5acda000c651e3c7ac6611ac1a8523"
+    },
+    {
+      "path": "B_ref/frame_predictions/fold_05_Teacher.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02ea0e2013b64e2927bbdb276608a199dd3b0c8b",
+      "size": 506667,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/02ea0e2013b64e2927bbdb276608a199dd3b0c8b"
+    },
+    {
+      "path": "B_ref/physical_predictions/fold_01_Student_Direct.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "11421de504b26e35a2dae802c28df3c634af2904",
+      "size": 50306,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/11421de504b26e35a2dae802c28df3c634af2904"
+    },
+    {
+      "path": "B_ref/physical_predictions/fold_01_Student_KD.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f63aca654fb4a02aa6859c8f0fba68820fc935e4",
+      "size": 49578,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/f63aca654fb4a02aa6859c8f0fba68820fc935e4"
+    },
+    {
+      "path": "B_ref/physical_predictions/fold_01_Teacher.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "abb0b5a80eef9f9d1670e365f490a0b9ce25911a",
+      "size": 49148,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/abb0b5a80eef9f9d1670e365f490a0b9ce25911a"
+    },
+    {
+      "path": "B_ref/physical_predictions/fold_02_Student_Direct.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa59148bb23cf6d1160b9a30768b3b84ce28dc5e",
+      "size": 49276,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/aa59148bb23cf6d1160b9a30768b3b84ce28dc5e"
+    },
+    {
+      "path": "B_ref/physical_predictions/fold_02_Student_KD.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63e9ba2393c4d91cfe83054cd6b544afdc429622",
+      "size": 48493,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/63e9ba2393c4d91cfe83054cd6b544afdc429622"
+    },
+    {
+      "path": "B_ref/physical_predictions/fold_02_Teacher.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c602d5648d16b8e9ea67c50cab609859bac3179",
+      "size": 48039,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/8c602d5648d16b8e9ea67c50cab609859bac3179"
+    },
+    {
+      "path": "B_ref/physical_predictions/fold_03_Student_Direct.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7095d08989ff40dcd701d903628268bac2f75214",
+      "size": 47562,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/7095d08989ff40dcd701d903628268bac2f75214"
+    },
+    {
+      "path": "B_ref/physical_predictions/fold_03_Student_KD.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52108cb77c7d09f216e6d931185bbdc313dd250b",
+      "size": 46905,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/52108cb77c7d09f216e6d931185bbdc313dd250b"
+    },
+    {
+      "path": "B_ref/physical_predictions/fold_03_Teacher.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "addee47cfaee3f1afa0a8501457df7536c71a0f7",
+      "size": 46398,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/addee47cfaee3f1afa0a8501457df7536c71a0f7"
+    },
+    {
+      "path": "B_ref/physical_predictions/fold_04_Student_Direct.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ccfa163cc3589e983bd835c88d857d8d1bcf3d7",
+      "size": 47403,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/7ccfa163cc3589e983bd835c88d857d8d1bcf3d7"
+    },
+    {
+      "path": "B_ref/physical_predictions/fold_04_Student_KD.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "628850d346d25a25a4a8e168415f7c65269a9a36",
+      "size": 46831,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/628850d346d25a25a4a8e168415f7c65269a9a36"
+    },
+    {
+      "path": "B_ref/physical_predictions/fold_04_Teacher.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5471a368c410e06df01063bb7c72ed38153276d7",
+      "size": 46350,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/5471a368c410e06df01063bb7c72ed38153276d7"
+    },
+    {
+      "path": "B_ref/physical_predictions/fold_05_Student_Direct.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a731559d17de561710ba5b0ff084bc2f6d74929d",
+      "size": 50278,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a731559d17de561710ba5b0ff084bc2f6d74929d"
+    },
+    {
+      "path": "B_ref/physical_predictions/fold_05_Student_KD.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db0b7af52165373e77ce869cf652d35e634db58d",
+      "size": 49712,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/db0b7af52165373e77ce869cf652d35e634db58d"
+    },
+    {
+      "path": "B_ref/physical_predictions/fold_05_Teacher.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8f6c1235280b6b4ced156a3bd3adecd27fbee830",
+      "size": 49148,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/8f6c1235280b6b4ced156a3bd3adecd27fbee830"
+    },
+    {
+      "path": "B_ref/physical_readout_predictions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f20b179f9dcef5d6109837ec89dc7cb3ed629be",
+      "size": 694352,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/4f20b179f9dcef5d6109837ec89dc7cb3ed629be"
+    },
+    {
+      "path": "B_ref/physical_readout_summary.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1cf0e53fae725e1d6d4be891e13ea4e4cd0bff01",
+      "size": 13687,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/1cf0e53fae725e1d6d4be891e13ea4e4cd0bff01"
+    },
+    {
+      "path": "B_ref/raw_source_manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2928c31a7e7254a16e1f1f8c312797ba02b5ad44",
+      "size": 2743,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/2928c31a7e7254a16e1f1f8c312797ba02b5ad44"
+    },
+    {
+      "path": "B_ref/readouts/fold_01_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76c200c2c465dbf7b6da1dce29f3b3f61987d0e1",
+      "size": 4257,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/76c200c2c465dbf7b6da1dce29f3b3f61987d0e1"
+    },
+    {
+      "path": "B_ref/readouts/fold_01_Hybrid_Direct_plus_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e186b74066c124511e2629d17283c57dc78cab33",
+      "size": 3593,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/e186b74066c124511e2629d17283c57dc78cab33"
+    },
+    {
+      "path": "B_ref/readouts/fold_01_Hybrid_KD_plus_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f994c2633370c3a48e5a41064be629f6285c9bbb",
+      "size": 4257,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/f994c2633370c3a48e5a41064be629f6285c9bbb"
+    },
+    {
+      "path": "B_ref/readouts/fold_01_Hybrid_KD_plus_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "769a55c0a783c45260e842cb786a02fb9a31ecf0",
+      "size": 3593,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/769a55c0a783c45260e842cb786a02fb9a31ecf0"
+    },
+    {
+      "path": "B_ref/readouts/fold_01_InFold_Ridge_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4022bd1332c9e6e59efce57a5ce7676f2f2cc14",
+      "size": 1953,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/c4022bd1332c9e6e59efce57a5ce7676f2f2cc14"
+    },
+    {
+      "path": "B_ref/readouts/fold_01_InFold_Ridge_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d1208db2ed534919d328a011d453554fb63403cf",
+      "size": 1577,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/d1208db2ed534919d328a011d453554fb63403cf"
+    },
+    {
+      "path": "B_ref/readouts/fold_01_Student_Direct_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a12733c6d39f7b43d19eeb2301f9f5e44f682f1",
+      "size": 3665,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/7a12733c6d39f7b43d19eeb2301f9f5e44f682f1"
+    },
+    {
+      "path": "B_ref/readouts/fold_01_Student_Direct_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a0ae69acaf1136096df785aaea2f2a09591d335",
+      "size": 3085,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/4a0ae69acaf1136096df785aaea2f2a09591d335"
+    },
+    {
+      "path": "B_ref/readouts/fold_01_Student_KD_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d73870b7e58763ee6cf57be3c502c6962c5459cd",
+      "size": 3665,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/d73870b7e58763ee6cf57be3c502c6962c5459cd"
+    },
+    {
+      "path": "B_ref/readouts/fold_01_Student_KD_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c49c479210752db635f7966bfd8bdfb39fddc3f",
+      "size": 3085,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/4c49c479210752db635f7966bfd8bdfb39fddc3f"
+    },
+    {
+      "path": "B_ref/readouts/fold_01_Teacher_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99447882afe9dd6b0afe9ccc7dd95651ecfa4abb",
+      "size": 4433,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/99447882afe9dd6b0afe9ccc7dd95651ecfa4abb"
+    },
+    {
+      "path": "B_ref/readouts/fold_01_Teacher_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52af7ee1e6c0154213f284f080641078972194f3",
+      "size": 3757,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/52af7ee1e6c0154213f284f080641078972194f3"
+    },
+    {
+      "path": "B_ref/readouts/fold_02_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "422a83e91c0928bf632537fc1a051f6a739da227",
+      "size": 4257,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/422a83e91c0928bf632537fc1a051f6a739da227"
+    },
+    {
+      "path": "B_ref/readouts/fold_02_Hybrid_Direct_plus_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b08461fcc78d154c0574d4f4388c2ff87e1687e",
+      "size": 3593,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/3b08461fcc78d154c0574d4f4388c2ff87e1687e"
+    },
+    {
+      "path": "B_ref/readouts/fold_02_Hybrid_KD_plus_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "649d923cac9dda6470f95917e4fcb7f002171409",
+      "size": 4257,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/649d923cac9dda6470f95917e4fcb7f002171409"
+    },
+    {
+      "path": "B_ref/readouts/fold_02_Hybrid_KD_plus_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c04d0e11b4602a995df012ccd8eb6960c1f5ee3",
+      "size": 3593,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/5c04d0e11b4602a995df012ccd8eb6960c1f5ee3"
+    },
+    {
+      "path": "B_ref/readouts/fold_02_InFold_Ridge_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "356fd2b227bfc29595b610fcc9bfd691f028f100",
+      "size": 1953,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/356fd2b227bfc29595b610fcc9bfd691f028f100"
+    },
+    {
+      "path": "B_ref/readouts/fold_02_InFold_Ridge_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31bc3ac3fc830ff81df426dc049807cf6d02af33",
+      "size": 1577,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/31bc3ac3fc830ff81df426dc049807cf6d02af33"
+    },
+    {
+      "path": "B_ref/readouts/fold_02_Student_Direct_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c0a1126b68f40cb8b6e2165f100235e2756b266",
+      "size": 3665,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/4c0a1126b68f40cb8b6e2165f100235e2756b266"
+    },
+    {
+      "path": "B_ref/readouts/fold_02_Student_Direct_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "518f01381000cb9d41857e22adcdaedff692c8d5",
+      "size": 3085,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/518f01381000cb9d41857e22adcdaedff692c8d5"
+    },
+    {
+      "path": "B_ref/readouts/fold_02_Student_KD_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "59bacd69304c417ffc844adcaada4c0d1bd9dc1d",
+      "size": 3665,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/59bacd69304c417ffc844adcaada4c0d1bd9dc1d"
+    },
+    {
+      "path": "B_ref/readouts/fold_02_Student_KD_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "464a9212b8aa35cb1689a6454ed37a0d33794823",
+      "size": 3085,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/464a9212b8aa35cb1689a6454ed37a0d33794823"
+    },
+    {
+      "path": "B_ref/readouts/fold_02_Teacher_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "863b748f90be639efc3cb692c45b95e919baaa0e",
+      "size": 4433,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/863b748f90be639efc3cb692c45b95e919baaa0e"
+    },
+    {
+      "path": "B_ref/readouts/fold_02_Teacher_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37a1dad1d6a262fc620b10aea0796b42525a6947",
+      "size": 3757,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/37a1dad1d6a262fc620b10aea0796b42525a6947"
+    },
+    {
+      "path": "B_ref/readouts/fold_03_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "190c7890e6a8d0bf0ec4dc3a15ae70c52f2b71f6",
+      "size": 4257,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/190c7890e6a8d0bf0ec4dc3a15ae70c52f2b71f6"
+    },
+    {
+      "path": "B_ref/readouts/fold_03_Hybrid_Direct_plus_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ebd6b982ae85b8632669419334cf2af0af4c769c",
+      "size": 3593,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/ebd6b982ae85b8632669419334cf2af0af4c769c"
+    },
+    {
+      "path": "B_ref/readouts/fold_03_Hybrid_KD_plus_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42eeecc2867450f0aba6ad7a3bb2b5da9d66cc9c",
+      "size": 4257,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/42eeecc2867450f0aba6ad7a3bb2b5da9d66cc9c"
+    },
+    {
+      "path": "B_ref/readouts/fold_03_Hybrid_KD_plus_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "872905ef47b3e553915d3161aac0a972fc84262f",
+      "size": 3593,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/872905ef47b3e553915d3161aac0a972fc84262f"
+    },
+    {
+      "path": "B_ref/readouts/fold_03_InFold_Ridge_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e493e60f1cb44d5cfe85dcb5c8addaa7bf7657d",
+      "size": 1953,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/4e493e60f1cb44d5cfe85dcb5c8addaa7bf7657d"
+    },
+    {
+      "path": "B_ref/readouts/fold_03_InFold_Ridge_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b29ab0713351103381157d7f7a34ac33ca59a922",
+      "size": 1577,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/b29ab0713351103381157d7f7a34ac33ca59a922"
+    },
+    {
+      "path": "B_ref/readouts/fold_03_Student_Direct_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "748bac6c708da1ff3cff1a28dcdb8e46b0052520",
+      "size": 3665,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/748bac6c708da1ff3cff1a28dcdb8e46b0052520"
+    },
+    {
+      "path": "B_ref/readouts/fold_03_Student_Direct_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54e74a563ad5b6df199319b46d0e6db598bef2bc",
+      "size": 3085,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/54e74a563ad5b6df199319b46d0e6db598bef2bc"
+    },
+    {
+      "path": "B_ref/readouts/fold_03_Student_KD_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ec7ced15d9dc3d0a57dac006877b6d22c7ebcc1",
+      "size": 3665,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/9ec7ced15d9dc3d0a57dac006877b6d22c7ebcc1"
+    },
+    {
+      "path": "B_ref/readouts/fold_03_Student_KD_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2fd9468ce3c0404418c7be922947a000ae3d1da9",
+      "size": 3085,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/2fd9468ce3c0404418c7be922947a000ae3d1da9"
+    },
+    {
+      "path": "B_ref/readouts/fold_03_Teacher_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54b481116ff17374f8dbda76951d01033c9bad99",
+      "size": 4433,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/54b481116ff17374f8dbda76951d01033c9bad99"
+    },
+    {
+      "path": "B_ref/readouts/fold_03_Teacher_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d785dd132ad97cb5c3e99f05954562fedde0485e",
+      "size": 3757,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/d785dd132ad97cb5c3e99f05954562fedde0485e"
+    },
+    {
+      "path": "B_ref/readouts/fold_04_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65c2a1880e7071177e8a99a4aeb85fde3c02899e",
+      "size": 4257,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/65c2a1880e7071177e8a99a4aeb85fde3c02899e"
+    },
+    {
+      "path": "B_ref/readouts/fold_04_Hybrid_Direct_plus_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a146039ca8e4a02d522c33db8e42fe967932ac39",
+      "size": 3593,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a146039ca8e4a02d522c33db8e42fe967932ac39"
+    },
+    {
+      "path": "B_ref/readouts/fold_04_Hybrid_KD_plus_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5be52fbb7df78fe72e930207d0de85cd05203b1",
+      "size": 4257,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/f5be52fbb7df78fe72e930207d0de85cd05203b1"
+    },
+    {
+      "path": "B_ref/readouts/fold_04_Hybrid_KD_plus_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b8c6231b09f0ec76cf6a87f321b11b6c231111d",
+      "size": 3593,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/2b8c6231b09f0ec76cf6a87f321b11b6c231111d"
+    },
+    {
+      "path": "B_ref/readouts/fold_04_InFold_Ridge_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "469561832f9cb4ad45cddb044634ff4ad56fa575",
+      "size": 1953,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/469561832f9cb4ad45cddb044634ff4ad56fa575"
+    },
+    {
+      "path": "B_ref/readouts/fold_04_InFold_Ridge_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "956609cbc928f005688e413bac3915724e9f34b8",
+      "size": 1577,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/956609cbc928f005688e413bac3915724e9f34b8"
+    },
+    {
+      "path": "B_ref/readouts/fold_04_Student_Direct_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dea4b9df3523fac74193fb5391f6d5349f007733",
+      "size": 3665,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/dea4b9df3523fac74193fb5391f6d5349f007733"
+    },
+    {
+      "path": "B_ref/readouts/fold_04_Student_Direct_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f59aaf6a7f500725b07a8c3c0c07787450fb708",
+      "size": 3085,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/5f59aaf6a7f500725b07a8c3c0c07787450fb708"
+    },
+    {
+      "path": "B_ref/readouts/fold_04_Student_KD_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "022dc7475df6c5ea86eedaf89e5dd357367a7072",
+      "size": 3665,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/022dc7475df6c5ea86eedaf89e5dd357367a7072"
+    },
+    {
+      "path": "B_ref/readouts/fold_04_Student_KD_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f5affc754cdb9cb947c37ff31f40bc9133a395c",
+      "size": 3085,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/9f5affc754cdb9cb947c37ff31f40bc9133a395c"
+    },
+    {
+      "path": "B_ref/readouts/fold_04_Teacher_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89f08e3abd83b03efeb6e998716f953cbefd9163",
+      "size": 4433,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/89f08e3abd83b03efeb6e998716f953cbefd9163"
+    },
+    {
+      "path": "B_ref/readouts/fold_04_Teacher_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17b36bc6df38d49d5f685b4146b3573d13775880",
+      "size": 3757,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/17b36bc6df38d49d5f685b4146b3573d13775880"
+    },
+    {
+      "path": "B_ref/readouts/fold_05_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a3b33ad2732b88a66353c1de3dea3951208d0c3",
+      "size": 4257,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/7a3b33ad2732b88a66353c1de3dea3951208d0c3"
+    },
+    {
+      "path": "B_ref/readouts/fold_05_Hybrid_Direct_plus_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "573256df05c15c86a931020cedefc817b7ebd651",
+      "size": 3593,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/573256df05c15c86a931020cedefc817b7ebd651"
+    },
+    {
+      "path": "B_ref/readouts/fold_05_Hybrid_KD_plus_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "71c5471fd7cc1d723a068cb6362b7f4386bfe4ce",
+      "size": 4257,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/71c5471fd7cc1d723a068cb6362b7f4386bfe4ce"
+    },
+    {
+      "path": "B_ref/readouts/fold_05_Hybrid_KD_plus_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b2adc96e0db9de4ae9efcf867810a926436aca3",
+      "size": 3593,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/8b2adc96e0db9de4ae9efcf867810a926436aca3"
+    },
+    {
+      "path": "B_ref/readouts/fold_05_InFold_Ridge_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "534ec4044ce955085ce1ad1271a11005e93d00e6",
+      "size": 1953,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/534ec4044ce955085ce1ad1271a11005e93d00e6"
+    },
+    {
+      "path": "B_ref/readouts/fold_05_InFold_Ridge_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79d70deffc64a362302af450f6ce1f084f6f8370",
+      "size": 1577,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/79d70deffc64a362302af450f6ce1f084f6f8370"
+    },
+    {
+      "path": "B_ref/readouts/fold_05_Student_Direct_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "982c0b95de471a9a4cfc7e3f56249ab16be48d7a",
+      "size": 3665,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/982c0b95de471a9a4cfc7e3f56249ab16be48d7a"
+    },
+    {
+      "path": "B_ref/readouts/fold_05_Student_Direct_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f4742880590f2effe78a677945eadaf489c88e1",
+      "size": 3085,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/9f4742880590f2effe78a677945eadaf489c88e1"
+    },
+    {
+      "path": "B_ref/readouts/fold_05_Student_KD_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e6dc1247fbcaaf8e1b7f0a19db455c97e2b7856e",
+      "size": 3665,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/e6dc1247fbcaaf8e1b7f0a19db455c97e2b7856e"
+    },
+    {
+      "path": "B_ref/readouts/fold_05_Student_KD_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47a3373108f840a5ef88a5619483975a430f1451",
+      "size": 3085,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/47a3373108f840a5ef88a5619483975a430f1451"
+    },
+    {
+      "path": "B_ref/readouts/fold_05_Teacher_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fffa549196a5f52352482505f950fba166fb3255",
+      "size": 4433,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/fffa549196a5f52352482505f950fba166fb3255"
+    },
+    {
+      "path": "B_ref/readouts/fold_05_Teacher_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "327845212c17c738f80e9c807eb39bcbd751fc7d",
+      "size": 3757,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/327845212c17c738f80e9c807eb39bcbd751fc7d"
+    },
+    {
+      "path": "B_ref/scalers/fold_01.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60bc0819341a3763e6bb7c4d4add61a7ec6af66e",
+      "size": 2370,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/60bc0819341a3763e6bb7c4d4add61a7ec6af66e"
+    },
+    {
+      "path": "B_ref/scalers/fold_02.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "baf9ee32a863f5fcbca10410bf0523fb1675e258",
+      "size": 2369,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/baf9ee32a863f5fcbca10410bf0523fb1675e258"
+    },
+    {
+      "path": "B_ref/scalers/fold_03.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b489740a758ece967123b7ea5a479b64d61c6dc",
+      "size": 2372,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/3b489740a758ece967123b7ea5a479b64d61c6dc"
+    },
+    {
+      "path": "B_ref/scalers/fold_04.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb989b398de6a07f5cf24caa610d6b6ab3b79fb4",
+      "size": 2370,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/cb989b398de6a07f5cf24caa610d6b6ab3b79fb4"
+    },
+    {
+      "path": "B_ref/scalers/fold_05.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33f54b3c3be9d518c467e068d11847ad8374f7ed",
+      "size": 2369,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/33f54b3c3be9d518c467e068d11847ad8374f7ed"
+    },
+    {
+      "path": "B_ref/training_activity.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8945b962b38381b5725f844dfec77ea78fa55305",
+      "size": 554,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/8945b962b38381b5725f844dfec77ea78fa55305"
+    },
+    {
+      "path": "B_ref/training_history/fold_01_Student_Direct.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d5b0021d78602db581cf956fd30033f6acf8b04",
+      "size": 8867,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/8d5b0021d78602db581cf956fd30033f6acf8b04"
+    },
+    {
+      "path": "B_ref/training_history/fold_01_Student_Direct.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4b517974e857e111f288b9f4dfb8dd984d3c49b",
+      "size": 21438,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/d4b517974e857e111f288b9f4dfb8dd984d3c49b"
+    },
+    {
+      "path": "B_ref/training_history/fold_01_Student_KD.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "994bae302868e2cb4d10c974ea35e20198519147",
+      "size": 29280,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/994bae302868e2cb4d10c974ea35e20198519147"
+    },
+    {
+      "path": "B_ref/training_history/fold_01_Student_KD.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f4b26a35da98fd08c417e3fa22e73a54b5416b2",
+      "size": 73720,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/4f4b26a35da98fd08c417e3fa22e73a54b5416b2"
+    },
+    {
+      "path": "B_ref/training_history/fold_01_Teacher.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94a0b1837d528c327618c057424ddf7ae52654ae",
+      "size": 7638,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/94a0b1837d528c327618c057424ddf7ae52654ae"
+    },
+    {
+      "path": "B_ref/training_history/fold_01_Teacher.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "443ea0768bad56736beffca0ec116ce1b149faed",
+      "size": 18367,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/443ea0768bad56736beffca0ec116ce1b149faed"
+    },
+    {
+      "path": "B_ref/training_history/fold_02_Student_Direct.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6da17ac5d57507ae7045287b71b771a6289e54a4",
+      "size": 13912,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/6da17ac5d57507ae7045287b71b771a6289e54a4"
+    },
+    {
+      "path": "B_ref/training_history/fold_02_Student_Direct.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df4f37c1565c637fc781633cf16bf0302c11213b",
+      "size": 33850,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/df4f37c1565c637fc781633cf16bf0302c11213b"
+    },
+    {
+      "path": "B_ref/training_history/fold_02_Student_KD.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9b0f68651cd92188f959ea7885c9dd6c4165ec2",
+      "size": 21322,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/d9b0f68651cd92188f959ea7885c9dd6c4165ec2"
+    },
+    {
+      "path": "B_ref/training_history/fold_02_Student_KD.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "667063192b62a152d3a9bfc091fff0cf3e8133cd",
+      "size": 53693,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/667063192b62a152d3a9bfc091fff0cf3e8133cd"
+    },
+    {
+      "path": "B_ref/training_history/fold_02_Teacher.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a78a5aadbc9720f5a127f346ba2ed03add59d06",
+      "size": 6951,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/2a78a5aadbc9720f5a127f346ba2ed03add59d06"
+    },
+    {
+      "path": "B_ref/training_history/fold_02_Teacher.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91e04f1ca029c5f3545beb0e227cb0a8d5cc68be",
+      "size": 16757,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/91e04f1ca029c5f3545beb0e227cb0a8d5cc68be"
+    },
+    {
+      "path": "B_ref/training_history/fold_03_Student_Direct.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98691d3127c8292975291eec952062e00320a6d9",
+      "size": 7980,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/98691d3127c8292975291eec952062e00320a6d9"
+    },
+    {
+      "path": "B_ref/training_history/fold_03_Student_Direct.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a894ab33928c08635cbbed1115e52c5b4270b00a",
+      "size": 19323,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a894ab33928c08635cbbed1115e52c5b4270b00a"
+    },
+    {
+      "path": "B_ref/training_history/fold_03_Student_KD.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9336b3ff2266c6ebbdb5505de2b7ba9892cba8c",
+      "size": 17693,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/b9336b3ff2266c6ebbdb5505de2b7ba9892cba8c"
+    },
+    {
+      "path": "B_ref/training_history/fold_03_Student_KD.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "de8e78e8a34ecb5e4e8a33d31e519c965c3a98f3",
+      "size": 44383,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/de8e78e8a34ecb5e4e8a33d31e519c965c3a98f3"
+    },
+    {
+      "path": "B_ref/training_history/fold_03_Teacher.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8adcad28b016ebc1c84622e574e86ebb3fbb9a33",
+      "size": 8652,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/8adcad28b016ebc1c84622e574e86ebb3fbb9a33"
+    },
+    {
+      "path": "B_ref/training_history/fold_03_Teacher.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87f2947e07af63a0d6fea0d90c1678a5cbd7defb",
+      "size": 20916,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/87f2947e07af63a0d6fea0d90c1678a5cbd7defb"
+    },
+    {
+      "path": "B_ref/training_history/fold_04_Student_Direct.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a92b3640a5d8ccc9188a01d3d1c42ea6f36648c",
+      "size": 6921,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/5a92b3640a5d8ccc9188a01d3d1c42ea6f36648c"
+    },
+    {
+      "path": "B_ref/training_history/fold_04_Student_Direct.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ba1b1c3fa34982dee741a1fb263c46c92e8f964",
+      "size": 16729,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/5ba1b1c3fa34982dee741a1fb263c46c92e8f964"
+    },
+    {
+      "path": "B_ref/training_history/fold_04_Student_KD.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "215008bb273339f9d0479658a8cca8ca276a5732",
+      "size": 14979,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/215008bb273339f9d0479658a8cca8ca276a5732"
+    },
+    {
+      "path": "B_ref/training_history/fold_04_Student_KD.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "268e6b5938a7e14dc9cc304a72efcc0087c4f718",
+      "size": 37410,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/268e6b5938a7e14dc9cc304a72efcc0087c4f718"
+    },
+    {
+      "path": "B_ref/training_history/fold_04_Teacher.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a36544814f8d9cbc391f56999c0aa6c31256f247",
+      "size": 5670,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a36544814f8d9cbc391f56999c0aa6c31256f247"
+    },
+    {
+      "path": "B_ref/training_history/fold_04_Teacher.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9cb23533760132751d8f038c434028108e953494",
+      "size": 13636,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/9cb23533760132751d8f038c434028108e953494"
+    },
+    {
+      "path": "B_ref/training_history/fold_05_Student_Direct.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b77fca6c1f2165a858ff7f71845e3d46733ea206",
+      "size": 5199,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/b77fca6c1f2165a858ff7f71845e3d46733ea206"
+    },
+    {
+      "path": "B_ref/training_history/fold_05_Student_Direct.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d55801983229cfdb72a15c13ec2313557332f3ac",
+      "size": 12549,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/d55801983229cfdb72a15c13ec2313557332f3ac"
+    },
+    {
+      "path": "B_ref/training_history/fold_05_Student_KD.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb8397c7c014e4fa4910b98c153fc2b5b31684a1",
+      "size": 20870,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/cb8397c7c014e4fa4910b98c153fc2b5b31684a1"
+    },
+    {
+      "path": "B_ref/training_history/fold_05_Student_KD.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "501e3fa99d19013df06000227773fb4d895199b4",
+      "size": 52530,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/501e3fa99d19013df06000227773fb4d895199b4"
+    },
+    {
+      "path": "B_ref/training_history/fold_05_Teacher.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ebbc3163f5dfc37f35ddf42d032088dd83db2eed",
+      "size": 6725,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/ebbc3163f5dfc37f35ddf42d032088dd83db2eed"
+    },
+    {
+      "path": "B_ref/training_history/fold_05_Teacher.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0fd34f7345b552092e00d0d560ca702c016d35c6",
+      "size": 16226,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/0fd34f7345b552092e00d0d560ca702c016d35c6"
+    },
+    {
+      "path": "B_ref/trial_manifest.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "853b0c8d797394ffd904eb122aff8ed2918dc7e0",
+      "size": 39079,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/853b0c8d797394ffd904eb122aff8ed2918dc7e0"
+    },
+    {
+      "path": "B_ref/v3_cohort_probe.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "561a232b39e8e39ac0db7a0d3f70bb03230d20c6",
+      "size": 6619,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/561a232b39e8e39ac0db7a0d3f70bb03230d20c6"
+    },
+    {
+      "path": "B_ref/v3_dense_summary.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0ef492520ff08327acfc118e7e08340c1689bce",
+      "size": 1692,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/f0ef492520ff08327acfc118e7e08340c1689bce"
+    },
+    {
+      "path": "B_ref/v3_dense_trial_metrics.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "422f9ad828ede1f17a573e37c42eca30b49e9529",
+      "size": 227596,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/422f9ad828ede1f17a573e37c42eca30b49e9529"
+    },
+    {
+      "path": "B_ref/v3_distill_summary.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4eddfffabf6e31fe666ad915b2dc9c44f2167d3",
+      "size": 171677,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/b4eddfffabf6e31fe666ad915b2dc9c44f2167d3"
+    },
+    {
+      "path": "B_ref/v3_hybrid_readout_summary.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "538e77af5d7f901b1789f2a640007d634a152dd3",
+      "size": 405,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/538e77af5d7f901b1789f2a640007d634a152dd3"
+    },
+    {
+      "path": "B_ref/v3_lca_predictions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a852e33bf755badbd8060a1e0211a65f18b1ad4",
+      "size": 24155,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/0a852e33bf755badbd8060a1e0211a65f18b1ad4"
+    },
+    {
+      "path": "B_ref/v3_trial_predictions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b7892a4ecfc619eb052689bdd91493e38df278c",
+      "size": 612722,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/1b7892a4ecfc619eb052689bdd91493e38df278c"
+    },
+    {
+      "path": "B_ref/v3_trial_summary.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0fcd957714824057f9c47f24db852681b846615f",
+      "size": 3796,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/0fcd957714824057f9c47f24db852681b846615f"
+    },
+    {
+      "path": "EMG_gain/COMPLETED.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b7d223ac7481c8c5725da748a568b7efceb6861",
+      "size": 247,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/3b7d223ac7481c8c5725da748a568b7efceb6861"
+    },
+    {
+      "path": "EMG_gain/artifact_manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "866e4b1cba6aa6aacb1128b8363e343e62e4ebb8",
+      "size": 57276,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/866e4b1cba6aa6aacb1128b8363e343e62e4ebb8"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_001.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96145102f58a4584df9b145653c9a71cd18a6dee",
+      "size": 167567,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/96145102f58a4584df9b145653c9a71cd18a6dee"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_002.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5992a57f75b7f9bba2f065398facfc1409066b8",
+      "size": 168194,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/e5992a57f75b7f9bba2f065398facfc1409066b8"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_003.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "331ff7ba863e877f706b748802325979528df8b4",
+      "size": 170727,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/331ff7ba863e877f706b748802325979528df8b4"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_004.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0e44112d749e8ce6df8f4a684b4a37815e0eaeb",
+      "size": 170179,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/f0e44112d749e8ce6df8f4a684b4a37815e0eaeb"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_005.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19ec70848ab643bd70f81bf8440c486a7aeaf91d",
+      "size": 169223,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/19ec70848ab643bd70f81bf8440c486a7aeaf91d"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_006.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bdaa38d94775fb27e468170c53907cb3b57f2449",
+      "size": 169144,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/bdaa38d94775fb27e468170c53907cb3b57f2449"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_007.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b15645c19641b0bfd25864b8bc8d72c4dd41684c",
+      "size": 168945,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/b15645c19641b0bfd25864b8bc8d72c4dd41684c"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_008.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6baa5a334aa70a16af40d73d73ec06b82c69dd1",
+      "size": 169656,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/c6baa5a334aa70a16af40d73d73ec06b82c69dd1"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_009.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5fdbf61c08f1efdf06f0c82386a2fb5635e4e83",
+      "size": 169818,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/b5fdbf61c08f1efdf06f0c82386a2fb5635e4e83"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_010.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72f12e997e182063b1bab557201364409a1664d6",
+      "size": 168548,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/72f12e997e182063b1bab557201364409a1664d6"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_011.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45582e169b1a03bb93bd943926f4838fae6f1971",
+      "size": 170429,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/45582e169b1a03bb93bd943926f4838fae6f1971"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_012.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e45364f0447b83b13a651634a8f46992e3b3f9d4",
+      "size": 169077,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/e45364f0447b83b13a651634a8f46992e3b3f9d4"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_013.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c425860fac8762abb0ea0527cfe1e556d4fec20",
+      "size": 168993,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/2c425860fac8762abb0ea0527cfe1e556d4fec20"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_014.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1fcd61fd6b793761eeb77565aeea2ad3d60f1d85",
+      "size": 169318,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/1fcd61fd6b793761eeb77565aeea2ad3d60f1d85"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_015.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f521c8a5476635f72b584ca3019eacd5ad5a648",
+      "size": 169656,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/4f521c8a5476635f72b584ca3019eacd5ad5a648"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_016.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b64a80a77e90b18a70868b172d63ef1c3cad32d2",
+      "size": 169996,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/b64a80a77e90b18a70868b172d63ef1c3cad32d2"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_017.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e6db992a411916718c920a7736eb7a14073f601e",
+      "size": 169083,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/e6db992a411916718c920a7736eb7a14073f601e"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_018.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01616e9d2a6b4028105c89f98a544f4837072608",
+      "size": 168843,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/01616e9d2a6b4028105c89f98a544f4837072608"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_019.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "acd69f1f2013935e3b8eca102c14c25dce3ae639",
+      "size": 169384,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/acd69f1f2013935e3b8eca102c14c25dce3ae639"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_020.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99f16e37e2fbb0ea9ee1a780c05b85361915138c",
+      "size": 169136,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/99f16e37e2fbb0ea9ee1a780c05b85361915138c"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_021.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9eb8b2c200902cf9fa46a51ea9d010c3390e9e7",
+      "size": 168970,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/d9eb8b2c200902cf9fa46a51ea9d010c3390e9e7"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_022.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4fb23988916e8cc54a5c6f1073c3ad97079b7402",
+      "size": 169324,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/4fb23988916e8cc54a5c6f1073c3ad97079b7402"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_023.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a259ff69a7bcab3f51b38bd58b42f3995c5442c2",
+      "size": 170911,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a259ff69a7bcab3f51b38bd58b42f3995c5442c2"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_024.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69728e56af1688e566593349f928f6010b3da00",
+      "size": 169998,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/e69728e56af1688e566593349f928f6010b3da00"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_025.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4000fbb1387399914b10d0fe296590b94b77be40",
+      "size": 167631,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/4000fbb1387399914b10d0fe296590b94b77be40"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_026.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d651ea4dbd5bd03f706a4999b946797ea80292f1",
+      "size": 168791,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/d651ea4dbd5bd03f706a4999b946797ea80292f1"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_027.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bfa9f76e80ac62c94dd3fb4465cdfd73b68f7c1",
+      "size": 170086,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/6bfa9f76e80ac62c94dd3fb4465cdfd73b68f7c1"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_028.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ed28b02c5660184cd92506ae16b2accb3232958",
+      "size": 168973,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/8ed28b02c5660184cd92506ae16b2accb3232958"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_029.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "871230a39074d58e955492f75d876ad6bf53e7e6",
+      "size": 170257,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/871230a39074d58e955492f75d876ad6bf53e7e6"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_030.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f367227849cf8c7d561c9164a88c949018497c1",
+      "size": 169889,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/6f367227849cf8c7d561c9164a88c949018497c1"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_031.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a551df387ca7882f7b9bd37b8bdef7c2d59ef165",
+      "size": 169860,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a551df387ca7882f7b9bd37b8bdef7c2d59ef165"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_032.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "324350b2e18e87777ae038ab1a6e357f3bacf268",
+      "size": 169356,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/324350b2e18e87777ae038ab1a6e357f3bacf268"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_033.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df01a980bb76b4118fc1e9d3235af6e8bba20a69",
+      "size": 168235,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/df01a980bb76b4118fc1e9d3235af6e8bba20a69"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_034.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1874343babae80cf546e8ff3bbd9e57b3d418013",
+      "size": 170116,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/1874343babae80cf546e8ff3bbd9e57b3d418013"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/epoch_035.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3904f7e1d1012caef5e150717b157748727f3bdb",
+      "size": 169978,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/3904f7e1d1012caef5e150717b157748727f3bdb"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_01/manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac0793f26b9e4c03fd18e0d5b8f5d1f3eb6febe2",
+      "size": 3048,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/ac0793f26b9e4c03fd18e0d5b8f5d1f3eb6febe2"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_001.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a082b949e4ecb78824f7b5b60141c2ef60179c89",
+      "size": 167824,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a082b949e4ecb78824f7b5b60141c2ef60179c89"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_002.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2a5aad7f5b7f0388d8b85763ee8ef9ee6f0e4e2",
+      "size": 167399,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/c2a5aad7f5b7f0388d8b85763ee8ef9ee6f0e4e2"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_003.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "497235cb5ec6008e0b2ece65f6804802fe2ab478",
+      "size": 167790,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/497235cb5ec6008e0b2ece65f6804802fe2ab478"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_004.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "100cec545e15c9934f27184e8141c97f4e168271",
+      "size": 168041,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/100cec545e15c9934f27184e8141c97f4e168271"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_005.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bcd5c1a613a4c0476595b3b3b31115aa92e97902",
+      "size": 167391,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/bcd5c1a613a4c0476595b3b3b31115aa92e97902"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_006.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09637ab49d09b4583a868804c6f5cd35849c40b0",
+      "size": 167289,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/09637ab49d09b4583a868804c6f5cd35849c40b0"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_007.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96612da347240c6a57377f62e95296468971fcee",
+      "size": 168226,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/96612da347240c6a57377f62e95296468971fcee"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_008.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "03a49680add76664194d11ff26c6365a06dcc5b9",
+      "size": 167937,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/03a49680add76664194d11ff26c6365a06dcc5b9"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_009.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd88434d80953c4f1a8bea59064b2c0c378e0aad",
+      "size": 168200,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/dd88434d80953c4f1a8bea59064b2c0c378e0aad"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_010.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83a3c8e0a4bf043d7512e2e10dcbf39096a8cb26",
+      "size": 167292,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/83a3c8e0a4bf043d7512e2e10dcbf39096a8cb26"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_011.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "078cd1402d73499be31dba78503060edc17f156c",
+      "size": 167767,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/078cd1402d73499be31dba78503060edc17f156c"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_012.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ce2bfcffc807393bd2d4a30865f29a4d41eabbc7",
+      "size": 168791,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/ce2bfcffc807393bd2d4a30865f29a4d41eabbc7"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_013.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6e678442d0b9c353ba8d0b4118236e1ab5c582c",
+      "size": 167270,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/b6e678442d0b9c353ba8d0b4118236e1ab5c582c"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_014.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "12b4a5ca66a2846a857ab68d50ab28d3eb10bf83",
+      "size": 167804,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/12b4a5ca66a2846a857ab68d50ab28d3eb10bf83"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_015.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bab8289af7d9da45c999ec084edf1cc698dd7db",
+      "size": 168736,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/6bab8289af7d9da45c999ec084edf1cc698dd7db"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_016.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02087fdbf4935b3999d7b9da167368e5d43c8317",
+      "size": 167817,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/02087fdbf4935b3999d7b9da167368e5d43c8317"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_017.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70d8ecc200c5527779e013a423e39b590b00e967",
+      "size": 168608,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/70d8ecc200c5527779e013a423e39b590b00e967"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_018.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "240342535b9b5a0e0ef350815b9ec90cb60f2265",
+      "size": 168607,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/240342535b9b5a0e0ef350815b9ec90cb60f2265"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_019.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "066d546cea5e3f923a268693ec5242dfa0bddaa1",
+      "size": 168428,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/066d546cea5e3f923a268693ec5242dfa0bddaa1"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_020.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab6bde38b165804b3c00a05b175360c80590d6dd",
+      "size": 168914,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/ab6bde38b165804b3c00a05b175360c80590d6dd"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_021.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0842ed3225443614194d7dd140b36bf3ef54c5a9",
+      "size": 168829,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/0842ed3225443614194d7dd140b36bf3ef54c5a9"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_022.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "442ef6b4fd81df96308058fd812dd5a2411c648e",
+      "size": 167787,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/442ef6b4fd81df96308058fd812dd5a2411c648e"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_023.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d9e83b66c9bc726cefa04e96673a0077a1e02f3",
+      "size": 166386,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/9d9e83b66c9bc726cefa04e96673a0077a1e02f3"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_024.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5aa201d992e72d7c85e07d8c02d200a36ee01393",
+      "size": 168573,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/5aa201d992e72d7c85e07d8c02d200a36ee01393"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_025.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ed7aef5d804aa9c408d924c9b6f626f89d84718",
+      "size": 167585,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/9ed7aef5d804aa9c408d924c9b6f626f89d84718"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_026.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "641429fbe95984a9db7b624a1205fa4c45512d87",
+      "size": 167163,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/641429fbe95984a9db7b624a1205fa4c45512d87"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_027.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54168a3a67f92cbab460df8efcdd932be6d352e4",
+      "size": 167422,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/54168a3a67f92cbab460df8efcdd932be6d352e4"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_028.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0520ffea87f775228548ce61e806f26520474c4a",
+      "size": 168346,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/0520ffea87f775228548ce61e806f26520474c4a"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/epoch_029.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29ddd7ea30196e3e949a81f06241635868f597f9",
+      "size": 166925,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/29ddd7ea30196e3e949a81f06241635868f597f9"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_02/manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3abaa7b4f99f01d3a5bc7f4fc29a54064602639a",
+      "size": 2526,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/3abaa7b4f99f01d3a5bc7f4fc29a54064602639a"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_001.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c452e42ed916c4db8ab67ac9272c5ac4b8d4aeba",
+      "size": 169503,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/c452e42ed916c4db8ab67ac9272c5ac4b8d4aeba"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_002.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ca8ebc5da69a9bacf747f58a6a0954681ebb751",
+      "size": 168158,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/9ca8ebc5da69a9bacf747f58a6a0954681ebb751"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_003.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65fad938b207a1f790947157aa40486a5cf5a7f5",
+      "size": 168919,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/65fad938b207a1f790947157aa40486a5cf5a7f5"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_004.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ac4b117eefcdc2e87766f5d9ed0c8ed5f368297",
+      "size": 168664,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/8ac4b117eefcdc2e87766f5d9ed0c8ed5f368297"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_005.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf8a49f43eb36ec8039f2d9d5f0b47c473a8f68e",
+      "size": 168554,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/cf8a49f43eb36ec8039f2d9d5f0b47c473a8f68e"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_006.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f4ef7f2d2de1a2ed53bdecd73cdc59dee1c9d49b",
+      "size": 169352,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/f4ef7f2d2de1a2ed53bdecd73cdc59dee1c9d49b"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_007.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79e342a738a7b39c607c29693cc094fe5f7d664d",
+      "size": 169458,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/79e342a738a7b39c607c29693cc094fe5f7d664d"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_008.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7816609a8c8bee4379ccd3a056663f5453d827eb",
+      "size": 170401,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/7816609a8c8bee4379ccd3a056663f5453d827eb"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_009.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cdb4705ecf8de1059722c239f041cc0653c24b86",
+      "size": 168702,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/cdb4705ecf8de1059722c239f041cc0653c24b86"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_010.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "145288411fb0e4fefc37a4dea0aaa39ba92004f9",
+      "size": 169780,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/145288411fb0e4fefc37a4dea0aaa39ba92004f9"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_011.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a394b243616e6a543520043dcb6dc92513f96781",
+      "size": 170473,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a394b243616e6a543520043dcb6dc92513f96781"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_012.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0b893af170069100a4d2123e976cbde0fc20fe7",
+      "size": 169408,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/c0b893af170069100a4d2123e976cbde0fc20fe7"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_013.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aaa418d30b3c7e536ab0ab89ebf114149ec3f736",
+      "size": 168777,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/aaa418d30b3c7e536ab0ab89ebf114149ec3f736"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_014.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78b63c37572a91b9855fa30774a66308c668fbb5",
+      "size": 168837,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/78b63c37572a91b9855fa30774a66308c668fbb5"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_015.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0e92f9aaf5104f2d8127e786eb65b605182b802",
+      "size": 170391,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/e0e92f9aaf5104f2d8127e786eb65b605182b802"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_016.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5320360e797f3dd82f19f245a885dddcf507a922",
+      "size": 169783,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/5320360e797f3dd82f19f245a885dddcf507a922"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_017.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06afd3611c9fcdadd129f439d34d6367e9ca04d7",
+      "size": 170360,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/06afd3611c9fcdadd129f439d34d6367e9ca04d7"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_018.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9cb532ad7193054a3fc2fd63c5ce711fc05fde7",
+      "size": 169924,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/b9cb532ad7193054a3fc2fd63c5ce711fc05fde7"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_019.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34555dcadc106e057544e39e5e232bfce7685e34",
+      "size": 168644,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/34555dcadc106e057544e39e5e232bfce7685e34"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_020.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f9a5ae92f7bd6e03a497a9f2461c737c9b2e96e",
+      "size": 169949,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/0f9a5ae92f7bd6e03a497a9f2461c737c9b2e96e"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_021.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd41f2c9492e4faaf68edd68ac815b98ce69f75b",
+      "size": 169057,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/fd41f2c9492e4faaf68edd68ac815b98ce69f75b"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_022.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a608f332a1cbc6e07ab6855b3e3ee86f71667ac",
+      "size": 168799,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/9a608f332a1cbc6e07ab6855b3e3ee86f71667ac"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_023.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ac9b75243dc0870a91aaf7d60067a19cc6a9e07",
+      "size": 169324,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/3ac9b75243dc0870a91aaf7d60067a19cc6a9e07"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_024.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74dd7fe111440a80b642d185148bbd55b56eb96a",
+      "size": 169449,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/74dd7fe111440a80b642d185148bbd55b56eb96a"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_025.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa1e62746770a9df79c1059775c365cdcff99581",
+      "size": 170361,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/fa1e62746770a9df79c1059775c365cdcff99581"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_026.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30ef5f07be690a6cca606beb347551df7d7ef50a",
+      "size": 168485,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/30ef5f07be690a6cca606beb347551df7d7ef50a"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_027.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e68b0c354692e5aaecf2061a609d1b9c7b6fa54e",
+      "size": 169338,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/e68b0c354692e5aaecf2061a609d1b9c7b6fa54e"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_028.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0a08514b3a255fee62dacac7d24c820f2877bfb",
+      "size": 170638,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/c0a08514b3a255fee62dacac7d24c820f2877bfb"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_029.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b57b903b70a504b26f4d4c196d53187418261a14",
+      "size": 170231,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/b57b903b70a504b26f4d4c196d53187418261a14"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_030.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e328367221ec2c42f3070adb06a6aeae9b7c174a",
+      "size": 169232,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/e328367221ec2c42f3070adb06a6aeae9b7c174a"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_031.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "75515849dbaed0cb1c9f2e7e0f80d7579f12331c",
+      "size": 169005,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/75515849dbaed0cb1c9f2e7e0f80d7579f12331c"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_032.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "889a6585408547cdf7c8aa60d7e341fab2dd505c",
+      "size": 169911,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/889a6585408547cdf7c8aa60d7e341fab2dd505c"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_033.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f02e3b2b44cc0fdc3a57033e9029159b8833ff23",
+      "size": 170385,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/f02e3b2b44cc0fdc3a57033e9029159b8833ff23"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_034.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9494b2d15dd3a99d59c5d2acf311c1d99ffe3c73",
+      "size": 169101,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/9494b2d15dd3a99d59c5d2acf311c1d99ffe3c73"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_035.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8322c84782886c52054b4f5ffec8255f67b7f5d9",
+      "size": 169426,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/8322c84782886c52054b4f5ffec8255f67b7f5d9"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_036.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b15423ca40a7ba58f7a28dfeed9e225fa26a8c8",
+      "size": 169559,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/1b15423ca40a7ba58f7a28dfeed9e225fa26a8c8"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_037.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1efb9c72769aeae8138596e3c8d3634d49f77592",
+      "size": 170029,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/1efb9c72769aeae8138596e3c8d3634d49f77592"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_038.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5164b8b662b9730e2bf07348aa1ce36485fca0d6",
+      "size": 170704,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/5164b8b662b9730e2bf07348aa1ce36485fca0d6"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_039.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd0b663596d4d1b3f0cace6fa129a9823e7d109c",
+      "size": 169326,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/dd0b663596d4d1b3f0cace6fa129a9823e7d109c"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_040.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "190bce0b5c7de2ac7312a46b02f08084f6906e12",
+      "size": 170200,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/190bce0b5c7de2ac7312a46b02f08084f6906e12"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_041.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a8dfc48e34f09ce6f6bab1961eced755f2a5c49",
+      "size": 168462,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/3a8dfc48e34f09ce6f6bab1961eced755f2a5c49"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_042.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99d88a3d2dea7756d4325f207412d0e828e2daf4",
+      "size": 170333,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/99d88a3d2dea7756d4325f207412d0e828e2daf4"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_043.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "559aca2ff52da52903c50496aa4040a4ad7190aa",
+      "size": 170937,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/559aca2ff52da52903c50496aa4040a4ad7190aa"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_044.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "775b05f65160052ed5d1ad0cee5b919c152c1cf3",
+      "size": 170247,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/775b05f65160052ed5d1ad0cee5b919c152c1cf3"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_045.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "469158eb0e1cc522b4748590965a59a8019b98f2",
+      "size": 168947,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/469158eb0e1cc522b4748590965a59a8019b98f2"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_046.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21f13a8190152aa8c830f31c43cdd7b55c235ec2",
+      "size": 169173,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/21f13a8190152aa8c830f31c43cdd7b55c235ec2"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_047.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6136cd33cf63533c9b86a047d17f8a8e7d350775",
+      "size": 170230,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/6136cd33cf63533c9b86a047d17f8a8e7d350775"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/epoch_048.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b6706732f3de7aa5dce1d60bc4041520a73e52a",
+      "size": 168947,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/9b6706732f3de7aa5dce1d60bc4041520a73e52a"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_03/manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f160c3c7e8a489a21813e6d52244e20453729a1b",
+      "size": 4179,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/f160c3c7e8a489a21813e6d52244e20453729a1b"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_001.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5532baa040c52cd3c0b990985b6b6e53f8baf726",
+      "size": 170626,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/5532baa040c52cd3c0b990985b6b6e53f8baf726"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_002.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82b4bd81bbb9d45c9649193c96d16365fc7f22c0",
+      "size": 170326,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/82b4bd81bbb9d45c9649193c96d16365fc7f22c0"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_003.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a11df3401eb926b7407ddf4008c864e7c4242f52",
+      "size": 169481,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a11df3401eb926b7407ddf4008c864e7c4242f52"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_004.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0b1024a11d30b782f0f0f090dbc2bb29ae8db35",
+      "size": 168415,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/c0b1024a11d30b782f0f0f090dbc2bb29ae8db35"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_005.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff63b31266992ffa9587097744a19f6a125e1904",
+      "size": 169166,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/ff63b31266992ffa9587097744a19f6a125e1904"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_006.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8e49cdd88ed7255243713022c423c877f9c1608",
+      "size": 169234,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/f8e49cdd88ed7255243713022c423c877f9c1608"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_007.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "039f14505c903507eba9f506a9cefefc61445ab6",
+      "size": 170751,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/039f14505c903507eba9f506a9cefefc61445ab6"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_008.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb60502716ecaf9a32d08299e632dee32b5988e2",
+      "size": 169333,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/bb60502716ecaf9a32d08299e632dee32b5988e2"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_009.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3272f04e7735d7cf56f1bafe9b43050db47fb566",
+      "size": 170004,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/3272f04e7735d7cf56f1bafe9b43050db47fb566"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_010.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f66889448cdb471d47257185b289ddc95df15bb5",
+      "size": 170061,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/f66889448cdb471d47257185b289ddc95df15bb5"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_011.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f1367168963815359b7c8eb93a4cec036d42a5d",
+      "size": 171010,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/1f1367168963815359b7c8eb93a4cec036d42a5d"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_012.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8179e4ee603e18040cd3581ab7342e9b4002544e",
+      "size": 170039,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/8179e4ee603e18040cd3581ab7342e9b4002544e"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_013.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf550d758e66ab9104fa29db189e65cc2297e859",
+      "size": 168819,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/cf550d758e66ab9104fa29db189e65cc2297e859"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_014.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3653d24d52657466a70a4d4dbace61ef0e0602f",
+      "size": 169674,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a3653d24d52657466a70a4d4dbace61ef0e0602f"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_015.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d7816b925f896331d8e165991c8406e350bbf8d",
+      "size": 170358,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/9d7816b925f896331d8e165991c8406e350bbf8d"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_016.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ebccd9a7b4c2ec149b8ac7f2202943174fd9d2f1",
+      "size": 169912,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/ebccd9a7b4c2ec149b8ac7f2202943174fd9d2f1"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_017.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19a7f88fac741ca94a7f2559057e4cf8f7708a0e",
+      "size": 169584,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/19a7f88fac741ca94a7f2559057e4cf8f7708a0e"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_018.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f2a774cd980dd64247c382a84498ec6d02a1ac7",
+      "size": 169651,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/4f2a774cd980dd64247c382a84498ec6d02a1ac7"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_019.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7145bae651678eabdc6afda9e3fb9be74ef2fc6b",
+      "size": 168818,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/7145bae651678eabdc6afda9e3fb9be74ef2fc6b"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_020.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3dbf82d3b82d298a71fb21e7fb0a6a50a18e266",
+      "size": 169819,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/f3dbf82d3b82d298a71fb21e7fb0a6a50a18e266"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_021.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e10d5411ebf430f8792e86399db9e9d95869054c",
+      "size": 171039,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/e10d5411ebf430f8792e86399db9e9d95869054c"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_022.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c666276054c8bebd427b2bc1ef3d0a659d8bf98",
+      "size": 171186,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/5c666276054c8bebd427b2bc1ef3d0a659d8bf98"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_023.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd3f932f6eb19821ce07ae9601f3e71ca30b511d",
+      "size": 169724,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/fd3f932f6eb19821ce07ae9601f3e71ca30b511d"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_024.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e4c7d628639af1ba7b1a20bc7ed46f2959f36da",
+      "size": 169497,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/4e4c7d628639af1ba7b1a20bc7ed46f2959f36da"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_025.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c07dfd159379268ae905bd97d4141530f002b8fa",
+      "size": 169873,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/c07dfd159379268ae905bd97d4141530f002b8fa"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_026.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a174225c983c531ce6e8fd6a59de83315ce00e7",
+      "size": 169292,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/9a174225c983c531ce6e8fd6a59de83315ce00e7"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_027.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "558758a3c890ac866e19fb71787a50b6dd7be75a",
+      "size": 170885,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/558758a3c890ac866e19fb71787a50b6dd7be75a"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_028.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "420422fb57f59aea180d77854a331b4846b3f3b6",
+      "size": 169734,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/420422fb57f59aea180d77854a331b4846b3f3b6"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_029.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e02841bd14bd3c6ea279206164433ee6735cd033",
+      "size": 170754,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/e02841bd14bd3c6ea279206164433ee6735cd033"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_030.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d5f25062eca1c23e28ab3d318fe9c0a5730ede4",
+      "size": 170128,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/1d5f25062eca1c23e28ab3d318fe9c0a5730ede4"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_031.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf49e33bf1a32e425585fe73b56f8f4092e0df1a",
+      "size": 169230,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/bf49e33bf1a32e425585fe73b56f8f4092e0df1a"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_032.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "495e82c3b98628c1fe200be379083b51abad75d1",
+      "size": 168503,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/495e82c3b98628c1fe200be379083b51abad75d1"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_033.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd4700cc58c56d98090d3dd45bf9194b103e25ed",
+      "size": 171362,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/cd4700cc58c56d98090d3dd45bf9194b103e25ed"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_034.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "738cc2da799c06c6ad3dff8aa9736d194c6f1742",
+      "size": 169031,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/738cc2da799c06c6ad3dff8aa9736d194c6f1742"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_035.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d378b643b33e68aad2b6a17dcdfdf1d7573c696",
+      "size": 171195,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/8d378b643b33e68aad2b6a17dcdfdf1d7573c696"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_036.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b07812f3646bc4c511be96a825e77af6e122e35a",
+      "size": 171229,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/b07812f3646bc4c511be96a825e77af6e122e35a"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_037.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2749fd0a5d6f460ac655eef50a8c2835153640ff",
+      "size": 170662,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/2749fd0a5d6f460ac655eef50a8c2835153640ff"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_038.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9f636b88c95fdf246141b2a02caf2bad33a0815",
+      "size": 170732,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a9f636b88c95fdf246141b2a02caf2bad33a0815"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_039.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e8d45824a3e8e58ade6352080053787949fde6b",
+      "size": 169958,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/7e8d45824a3e8e58ade6352080053787949fde6b"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_040.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bccd098d028aeef2baec2678b6f147f03a13f842",
+      "size": 170398,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/bccd098d028aeef2baec2678b6f147f03a13f842"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_041.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd1db4fba5abb3769e43cb992309741f4f3ca3fe",
+      "size": 170234,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/fd1db4fba5abb3769e43cb992309741f4f3ca3fe"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_042.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8875764ead52844c4ea5addad3b4f32a164a6c89",
+      "size": 168096,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/8875764ead52844c4ea5addad3b4f32a164a6c89"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_043.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7498b95268fcb129403a75a3bbfa705bea36639e",
+      "size": 169975,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/7498b95268fcb129403a75a3bbfa705bea36639e"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_044.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "280ae7cb237311604645ee6d29199966c266a9e1",
+      "size": 170592,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/280ae7cb237311604645ee6d29199966c266a9e1"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_045.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8c0cc34b42b35256c1059841daadefc60a1aff7",
+      "size": 168809,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/c8c0cc34b42b35256c1059841daadefc60a1aff7"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/epoch_046.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e8ccdcc4e8aa728ff1ffbaec462feb45a3cacf2",
+      "size": 170865,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/5e8ccdcc4e8aa728ff1ffbaec462feb45a3cacf2"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_04/manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "558e7e0c4a6394ad79891508bcc05968692aef37",
+      "size": 4005,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/558e7e0c4a6394ad79891508bcc05968692aef37"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_001.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ca503927a25f502934e64968db68d6a77bee221",
+      "size": 168212,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/4ca503927a25f502934e64968db68d6a77bee221"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_002.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a05ef5eb606f621eee027dd17a45b4fef4692718",
+      "size": 170403,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a05ef5eb606f621eee027dd17a45b4fef4692718"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_003.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd93623f0744e7923d2eeaff4fa2959219402768",
+      "size": 170416,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/cd93623f0744e7923d2eeaff4fa2959219402768"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_004.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5ae9a595d75e22eed8ff64c966fd32e9889e7ea",
+      "size": 168300,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/d5ae9a595d75e22eed8ff64c966fd32e9889e7ea"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_005.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57be9a8ba30480af8104b420f28e5e0b3b3a95d1",
+      "size": 168974,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/57be9a8ba30480af8104b420f28e5e0b3b3a95d1"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_006.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5bb2794db7d796896876127c990cf598d8c5d42",
+      "size": 168604,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/b5bb2794db7d796896876127c990cf598d8c5d42"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_007.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3de4fe698be41b22d934fc98f9b51fed86bafdd7",
+      "size": 168477,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/3de4fe698be41b22d934fc98f9b51fed86bafdd7"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_008.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df488b02a0261baa3d4cd1c3c594fbd6f3dbbbc9",
+      "size": 169283,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/df488b02a0261baa3d4cd1c3c594fbd6f3dbbbc9"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_009.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8892c1ee751d7bb28a5a90847db5d44c85b1e434",
+      "size": 168501,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/8892c1ee751d7bb28a5a90847db5d44c85b1e434"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_010.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "abe903c3e7962f0174597f6de5791ddea8244f60",
+      "size": 170115,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/abe903c3e7962f0174597f6de5791ddea8244f60"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_011.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c0c2cd793a5e315ad7c641c4cad2b7455934bd6",
+      "size": 168112,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/0c0c2cd793a5e315ad7c641c4cad2b7455934bd6"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_012.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1414e7affc585752a94d383569fb7ca6d9b0d849",
+      "size": 169491,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/1414e7affc585752a94d383569fb7ca6d9b0d849"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_013.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "12fa2cbc6a322b780039dbc10ecb25cd966a13d6",
+      "size": 169477,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/12fa2cbc6a322b780039dbc10ecb25cd966a13d6"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_014.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7ef1bea37d9e751dda8b19239c4c60737637a06",
+      "size": 166975,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/b7ef1bea37d9e751dda8b19239c4c60737637a06"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_015.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60d391d14c7180d0fb945acf5d35c2731cd526ff",
+      "size": 170300,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/60d391d14c7180d0fb945acf5d35c2731cd526ff"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_016.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c0b8534fe4bfe51ee9076dff20ec76a8db4708b",
+      "size": 169557,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/4c0b8534fe4bfe51ee9076dff20ec76a8db4708b"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_017.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5c4ce655b46176d2a94687a586ff769969ab419",
+      "size": 168228,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/e5c4ce655b46176d2a94687a586ff769969ab419"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_018.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08ef8d2d3238326931148e696031a23b75f2b568",
+      "size": 168814,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/08ef8d2d3238326931148e696031a23b75f2b568"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_019.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "67cb54e7582ac84d26a32d164485658b546b79e7",
+      "size": 168820,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/67cb54e7582ac84d26a32d164485658b546b79e7"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_020.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6719c16681acf2077cb81e3cca6d7d3a5f38735c",
+      "size": 170433,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/6719c16681acf2077cb81e3cca6d7d3a5f38735c"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_021.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35905fd34fe4351d405dc48f6de36ed82d48220c",
+      "size": 169694,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/35905fd34fe4351d405dc48f6de36ed82d48220c"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_022.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad5ba85bf1ba394370bf1acbe9eaa6f9cfd08448",
+      "size": 167839,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/ad5ba85bf1ba394370bf1acbe9eaa6f9cfd08448"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_023.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b478a930864eecf32a6657b07b7e9ee20faf6f5",
+      "size": 168552,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/5b478a930864eecf32a6657b07b7e9ee20faf6f5"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_024.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "151b60168187bd2902f519e236fe946714295469",
+      "size": 169048,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/151b60168187bd2902f519e236fe946714295469"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_025.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f30df11063e78245e5f9419bd528b63d9233f36f",
+      "size": 168458,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/f30df11063e78245e5f9419bd528b63d9233f36f"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_026.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52dccee1a6909c745bfa498af905db1da0623dac",
+      "size": 168324,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/52dccee1a6909c745bfa498af905db1da0623dac"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_027.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d89c27e065bac9a7d0887c6c12662393d894f511",
+      "size": 167929,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/d89c27e065bac9a7d0887c6c12662393d894f511"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_028.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5201c749697980b4cf60441d85a92401b0165d3e",
+      "size": 170531,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/5201c749697980b4cf60441d85a92401b0165d3e"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/epoch_029.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "897dce09ac24cc8d33ed35ecb4be46bfc477959a",
+      "size": 167506,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/897dce09ac24cc8d33ed35ecb4be46bfc477959a"
+    },
+    {
+      "path": "EMG_gain/augmentation/fold_05/manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6cca0a77b80fbad47491f4ed5fb2907313265bff",
+      "size": 2526,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/6cca0a77b80fbad47491f4ed5fb2907313265bff"
+    },
+    {
+      "path": "EMG_gain/best_epochs.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6927d83072ed444a2d46541e17f27a43a4f84ba0",
+      "size": 763,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/6927d83072ed444a2d46541e17f27a43a4f84ba0"
+    },
+    {
+      "path": "EMG_gain/calibration_parameters.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d1202c91f801c1b3be7f4eddf3308a66e68c3ad",
+      "size": 3401,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/2d1202c91f801c1b3be7f4eddf3308a66e68c3ad"
+    },
+    {
+      "path": "EMG_gain/comparison_protocol.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a0f5a6a303afe5a3257fad63c26cc7680896fc5f",
+      "size": 302175,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a0f5a6a303afe5a3257fad63c26cc7680896fc5f"
+    },
+    {
+      "path": "EMG_gain/diagnostics/fold_01_B_ref_clean_fit_val.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5616edbed0d32f91dea017823f3a1ef60b84063",
+      "size": 5344,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/f5616edbed0d32f91dea017823f3a1ef60b84063"
+    },
+    {
+      "path": "EMG_gain/diagnostics/fold_01_EMG_gain_clean_fit_val.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d484bdf18ffe8ba2b2185ac73ff59e73094001c2",
+      "size": 5434,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/d484bdf18ffe8ba2b2185ac73ff59e73094001c2"
+    },
+    {
+      "path": "EMG_gain/diagnostics/fold_02_B_ref_clean_fit_val.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a988c7d926154941582a52aa78199f5f02261038",
+      "size": 5491,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a988c7d926154941582a52aa78199f5f02261038"
+    },
+    {
+      "path": "EMG_gain/diagnostics/fold_02_EMG_gain_clean_fit_val.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e6f769d39ebfe7cac4b9bdf69ce18d4ec3b33b6a",
+      "size": 5592,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/e6f769d39ebfe7cac4b9bdf69ce18d4ec3b33b6a"
+    },
+    {
+      "path": "EMG_gain/diagnostics/fold_03_B_ref_clean_fit_val.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c44f85b891f989ed68c6a735e42f254dee836abc",
+      "size": 5509,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/c44f85b891f989ed68c6a735e42f254dee836abc"
+    },
+    {
+      "path": "EMG_gain/diagnostics/fold_03_EMG_gain_clean_fit_val.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac33af522e72c243c1013863b6f51e4e3b52efa3",
+      "size": 5602,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/ac33af522e72c243c1013863b6f51e4e3b52efa3"
+    },
+    {
+      "path": "EMG_gain/diagnostics/fold_04_B_ref_clean_fit_val.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4bc692183f2cc38c5b1151689a07ee91627c35a9",
+      "size": 5484,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/4bc692183f2cc38c5b1151689a07ee91627c35a9"
+    },
+    {
+      "path": "EMG_gain/diagnostics/fold_04_EMG_gain_clean_fit_val.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8fd9b3753a74eab18c06c6cb23f590d1ead4d5cf",
+      "size": 5588,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/8fd9b3753a74eab18c06c6cb23f590d1ead4d5cf"
+    },
+    {
+      "path": "EMG_gain/diagnostics/fold_05_B_ref_clean_fit_val.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9dff43ddc44401a7cd55b9a1dfb190fb28ad545b",
+      "size": 5320,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/9dff43ddc44401a7cd55b9a1dfb190fb28ad545b"
+    },
+    {
+      "path": "EMG_gain/diagnostics/fold_05_EMG_gain_clean_fit_val.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c21017abfb2640eacccba5a12de14ff4ed8ef41",
+      "size": 5413,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/4c21017abfb2640eacccba5a12de14ff4ed8ef41"
+    },
+    {
+      "path": "EMG_gain/executed_sources.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47ed4572a6d7c6176bae6c9d6b58ac380f20cf2f",
+      "size": 85291,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/47ed4572a6d7c6176bae6c9d6b58ac380f20cf2f"
+    },
+    {
+      "path": "EMG_gain/experiment_manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cfc96edbc278638fff81d80465f6499d3be60cb3",
+      "size": 11487,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/cfc96edbc278638fff81d80465f6499d3be60cb3"
+    },
+    {
+      "path": "EMG_gain/fold_01.pt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff0175513c11656c8da69ee2569a35c3eb89624a",
+      "size": 490021,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/ff0175513c11656c8da69ee2569a35c3eb89624a"
+    },
+    {
+      "path": "EMG_gain/fold_02.pt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df413db7b87918be82ee420bab953b097d70d666",
+      "size": 491045,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/df413db7b87918be82ee420bab953b097d70d666"
+    },
+    {
+      "path": "EMG_gain/fold_03.pt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6c75a13e6951ac251b512cca5ce58d42080c261",
+      "size": 495973,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/f6c75a13e6951ac251b512cca5ce58d42080c261"
+    },
+    {
+      "path": "EMG_gain/fold_04.pt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c16c69113d0556c8be9a2573b8df0dab073eb560",
+      "size": 491749,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/c16c69113d0556c8be9a2573b8df0dab073eb560"
+    },
+    {
+      "path": "EMG_gain/fold_05.pt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a033fd3379a93456f3ebe117ea34e6a91f32f4ad",
+      "size": 483685,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a033fd3379a93456f3ebe117ea34e6a91f32f4ad"
+    },
+    {
+      "path": "EMG_gain/fold_assignments.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d1bdfdf35f2d912e7072d632d78c8c4ead59b3ea",
+      "size": 69074,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/d1bdfdf35f2d912e7072d632d78c8c4ead59b3ea"
+    },
+    {
+      "path": "EMG_gain/fold_splits.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc6972b32b5756d2b71e8b4eecfce6af8e25e381",
+      "size": 73948,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/fc6972b32b5756d2b71e8b4eecfce6af8e25e381"
+    },
+    {
+      "path": "EMG_gain/frame_predictions/fold_01_Student_Direct.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90a641cc6e4ca4c2ceee64e153fb808796f6af9a",
+      "size": 655262,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/90a641cc6e4ca4c2ceee64e153fb808796f6af9a"
+    },
+    {
+      "path": "EMG_gain/frame_predictions/fold_01_Student_KD.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c337a7392991c282f1b0b2dc12299efcb5ceba4",
+      "size": 654185,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/8c337a7392991c282f1b0b2dc12299efcb5ceba4"
+    },
+    {
+      "path": "EMG_gain/frame_predictions/fold_01_Teacher.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f56241e68c4aefddce581ada41fba7bfc786855e",
+      "size": 659342,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/f56241e68c4aefddce581ada41fba7bfc786855e"
+    },
+    {
+      "path": "EMG_gain/frame_predictions/fold_02_Student_Direct.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9225e4b31bd1f5be9a1228ed229bb3c7783718a2",
+      "size": 509576,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/9225e4b31bd1f5be9a1228ed229bb3c7783718a2"
+    },
+    {
+      "path": "EMG_gain/frame_predictions/fold_02_Student_KD.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01def4ec931a795b89aa0333feda4f9f5b170e4e",
+      "size": 511867,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/01def4ec931a795b89aa0333feda4f9f5b170e4e"
+    },
+    {
+      "path": "EMG_gain/frame_predictions/fold_02_Teacher.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d25e3167286b356a2f6690b8d971cc12cc3fa601",
+      "size": 516678,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/d25e3167286b356a2f6690b8d971cc12cc3fa601"
+    },
+    {
+      "path": "EMG_gain/frame_predictions/fold_03_Student_Direct.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e14f372915a65796fea128619050a7be4f6114de",
+      "size": 454110,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/e14f372915a65796fea128619050a7be4f6114de"
+    },
+    {
+      "path": "EMG_gain/frame_predictions/fold_03_Student_KD.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3220732a1387081434e63a844cb25e25749546bd",
+      "size": 450234,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/3220732a1387081434e63a844cb25e25749546bd"
+    },
+    {
+      "path": "EMG_gain/frame_predictions/fold_03_Teacher.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83034680789503693765f9e83fbd8c6a986b838a",
+      "size": 456244,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/83034680789503693765f9e83fbd8c6a986b838a"
+    },
+    {
+      "path": "EMG_gain/frame_predictions/fold_04_Student_Direct.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e4dd35f8547fbd5ebacc7bffe84cbff4ffdb0a6",
+      "size": 669673,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/4e4dd35f8547fbd5ebacc7bffe84cbff4ffdb0a6"
+    },
+    {
+      "path": "EMG_gain/frame_predictions/fold_04_Student_KD.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0fcbbfadd47078b15436454552ccbeaac00fc0c",
+      "size": 666357,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/b0fcbbfadd47078b15436454552ccbeaac00fc0c"
+    },
+    {
+      "path": "EMG_gain/frame_predictions/fold_04_Teacher.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ac8baae220d565ba88c6ac29b925f894f307994",
+      "size": 674273,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/0ac8baae220d565ba88c6ac29b925f894f307994"
+    },
+    {
+      "path": "EMG_gain/frame_predictions/fold_05_Student_Direct.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "885ad093d51e68d28216eb71eeb04607caab2d38",
+      "size": 501296,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/885ad093d51e68d28216eb71eeb04607caab2d38"
+    },
+    {
+      "path": "EMG_gain/frame_predictions/fold_05_Student_KD.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e70eb1a0722777bb26f3ff4232f5362d7bd22d83",
+      "size": 500280,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/e70eb1a0722777bb26f3ff4232f5362d7bd22d83"
+    },
+    {
+      "path": "EMG_gain/frame_predictions/fold_05_Teacher.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02ea0e2013b64e2927bbdb276608a199dd3b0c8b",
+      "size": 506667,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/02ea0e2013b64e2927bbdb276608a199dd3b0c8b"
+    },
+    {
+      "path": "EMG_gain/physical_predictions/fold_01_Student_Direct.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "11421de504b26e35a2dae802c28df3c634af2904",
+      "size": 50306,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/11421de504b26e35a2dae802c28df3c634af2904"
+    },
+    {
+      "path": "EMG_gain/physical_predictions/fold_01_Student_KD.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f3f96135a3181f7047b3b5bd0d91f8f4166f12f",
+      "size": 49560,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/7f3f96135a3181f7047b3b5bd0d91f8f4166f12f"
+    },
+    {
+      "path": "EMG_gain/physical_predictions/fold_01_Teacher.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "abb0b5a80eef9f9d1670e365f490a0b9ce25911a",
+      "size": 49148,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/abb0b5a80eef9f9d1670e365f490a0b9ce25911a"
+    },
+    {
+      "path": "EMG_gain/physical_predictions/fold_02_Student_Direct.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa59148bb23cf6d1160b9a30768b3b84ce28dc5e",
+      "size": 49276,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/aa59148bb23cf6d1160b9a30768b3b84ce28dc5e"
+    },
+    {
+      "path": "EMG_gain/physical_predictions/fold_02_Student_KD.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36380e65ac1e142ef74317d7846ecdb1fff0c189",
+      "size": 48488,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/36380e65ac1e142ef74317d7846ecdb1fff0c189"
+    },
+    {
+      "path": "EMG_gain/physical_predictions/fold_02_Teacher.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c602d5648d16b8e9ea67c50cab609859bac3179",
+      "size": 48039,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/8c602d5648d16b8e9ea67c50cab609859bac3179"
+    },
+    {
+      "path": "EMG_gain/physical_predictions/fold_03_Student_Direct.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7095d08989ff40dcd701d903628268bac2f75214",
+      "size": 47562,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/7095d08989ff40dcd701d903628268bac2f75214"
+    },
+    {
+      "path": "EMG_gain/physical_predictions/fold_03_Student_KD.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfc15ae38c07af28954557d63115d483df1e8ea4",
+      "size": 46910,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/bfc15ae38c07af28954557d63115d483df1e8ea4"
+    },
+    {
+      "path": "EMG_gain/physical_predictions/fold_03_Teacher.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "addee47cfaee3f1afa0a8501457df7536c71a0f7",
+      "size": 46398,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/addee47cfaee3f1afa0a8501457df7536c71a0f7"
+    },
+    {
+      "path": "EMG_gain/physical_predictions/fold_04_Student_Direct.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ccfa163cc3589e983bd835c88d857d8d1bcf3d7",
+      "size": 47403,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/7ccfa163cc3589e983bd835c88d857d8d1bcf3d7"
+    },
+    {
+      "path": "EMG_gain/physical_predictions/fold_04_Student_KD.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e53865da2f72881e03e422e17ebee3e2538e4cd1",
+      "size": 46841,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/e53865da2f72881e03e422e17ebee3e2538e4cd1"
+    },
+    {
+      "path": "EMG_gain/physical_predictions/fold_04_Teacher.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5471a368c410e06df01063bb7c72ed38153276d7",
+      "size": 46350,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/5471a368c410e06df01063bb7c72ed38153276d7"
+    },
+    {
+      "path": "EMG_gain/physical_predictions/fold_05_Student_Direct.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a731559d17de561710ba5b0ff084bc2f6d74929d",
+      "size": 50278,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a731559d17de561710ba5b0ff084bc2f6d74929d"
+    },
+    {
+      "path": "EMG_gain/physical_predictions/fold_05_Student_KD.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff31ab9f2e79552b4f0f9260faf23cc804e39ef7",
+      "size": 49627,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/ff31ab9f2e79552b4f0f9260faf23cc804e39ef7"
+    },
+    {
+      "path": "EMG_gain/physical_predictions/fold_05_Teacher.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8f6c1235280b6b4ced156a3bd3adecd27fbee830",
+      "size": 49148,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/8f6c1235280b6b4ced156a3bd3adecd27fbee830"
+    },
+    {
+      "path": "EMG_gain/physical_readout_predictions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1004c53c468d129ede3d4c00f852993efd801897",
+      "size": 694324,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/1004c53c468d129ede3d4c00f852993efd801897"
+    },
+    {
+      "path": "EMG_gain/physical_readout_summary.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "daa978870c11caf585d2ebeb0ae2014fbbf8dd8f",
+      "size": 13669,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/daa978870c11caf585d2ebeb0ae2014fbbf8dd8f"
+    },
+    {
+      "path": "EMG_gain/raw_source_manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2928c31a7e7254a16e1f1f8c312797ba02b5ad44",
+      "size": 2743,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/2928c31a7e7254a16e1f1f8c312797ba02b5ad44"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_01_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76c200c2c465dbf7b6da1dce29f3b3f61987d0e1",
+      "size": 4257,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/76c200c2c465dbf7b6da1dce29f3b3f61987d0e1"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_01_Hybrid_Direct_plus_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e186b74066c124511e2629d17283c57dc78cab33",
+      "size": 3593,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/e186b74066c124511e2629d17283c57dc78cab33"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_01_Hybrid_KD_plus_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47ff21474c2a348cd7ab3d1fb542eaef7d0925a3",
+      "size": 4257,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/47ff21474c2a348cd7ab3d1fb542eaef7d0925a3"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_01_Hybrid_KD_plus_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0bea217c2fd8ef6f4569ca6ddefd9b4da948a431",
+      "size": 3593,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/0bea217c2fd8ef6f4569ca6ddefd9b4da948a431"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_01_InFold_Ridge_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4022bd1332c9e6e59efce57a5ce7676f2f2cc14",
+      "size": 1953,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/c4022bd1332c9e6e59efce57a5ce7676f2f2cc14"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_01_InFold_Ridge_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d1208db2ed534919d328a011d453554fb63403cf",
+      "size": 1577,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/d1208db2ed534919d328a011d453554fb63403cf"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_01_Student_Direct_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a12733c6d39f7b43d19eeb2301f9f5e44f682f1",
+      "size": 3665,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/7a12733c6d39f7b43d19eeb2301f9f5e44f682f1"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_01_Student_Direct_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a0ae69acaf1136096df785aaea2f2a09591d335",
+      "size": 3085,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/4a0ae69acaf1136096df785aaea2f2a09591d335"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_01_Student_KD_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bdff6ff4f86ac7c7052ff09135bedff8b59df28d",
+      "size": 3665,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/bdff6ff4f86ac7c7052ff09135bedff8b59df28d"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_01_Student_KD_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0aab9f473cd81123459d2f79ba62654001be116",
+      "size": 3085,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/b0aab9f473cd81123459d2f79ba62654001be116"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_01_Teacher_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99447882afe9dd6b0afe9ccc7dd95651ecfa4abb",
+      "size": 4433,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/99447882afe9dd6b0afe9ccc7dd95651ecfa4abb"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_01_Teacher_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52af7ee1e6c0154213f284f080641078972194f3",
+      "size": 3757,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/52af7ee1e6c0154213f284f080641078972194f3"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_02_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "422a83e91c0928bf632537fc1a051f6a739da227",
+      "size": 4257,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/422a83e91c0928bf632537fc1a051f6a739da227"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_02_Hybrid_Direct_plus_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b08461fcc78d154c0574d4f4388c2ff87e1687e",
+      "size": 3593,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/3b08461fcc78d154c0574d4f4388c2ff87e1687e"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_02_Hybrid_KD_plus_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbf717ac7e2d30d0ed50f578b071e0b1492e0d65",
+      "size": 4257,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/bbf717ac7e2d30d0ed50f578b071e0b1492e0d65"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_02_Hybrid_KD_plus_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b1ee7a44bb5a9ed112089a3d37372382be68ce4",
+      "size": 3593,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/6b1ee7a44bb5a9ed112089a3d37372382be68ce4"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_02_InFold_Ridge_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "356fd2b227bfc29595b610fcc9bfd691f028f100",
+      "size": 1953,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/356fd2b227bfc29595b610fcc9bfd691f028f100"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_02_InFold_Ridge_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31bc3ac3fc830ff81df426dc049807cf6d02af33",
+      "size": 1577,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/31bc3ac3fc830ff81df426dc049807cf6d02af33"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_02_Student_Direct_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c0a1126b68f40cb8b6e2165f100235e2756b266",
+      "size": 3665,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/4c0a1126b68f40cb8b6e2165f100235e2756b266"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_02_Student_Direct_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "518f01381000cb9d41857e22adcdaedff692c8d5",
+      "size": 3085,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/518f01381000cb9d41857e22adcdaedff692c8d5"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_02_Student_KD_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5029543c80cf144a04a2cf5f0c6f6ae7f58d77a0",
+      "size": 3665,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/5029543c80cf144a04a2cf5f0c6f6ae7f58d77a0"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_02_Student_KD_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b97b32d9371257fe45e1712d098d6401c2205257",
+      "size": 3085,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/b97b32d9371257fe45e1712d098d6401c2205257"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_02_Teacher_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "863b748f90be639efc3cb692c45b95e919baaa0e",
+      "size": 4433,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/863b748f90be639efc3cb692c45b95e919baaa0e"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_02_Teacher_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37a1dad1d6a262fc620b10aea0796b42525a6947",
+      "size": 3757,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/37a1dad1d6a262fc620b10aea0796b42525a6947"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_03_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "190c7890e6a8d0bf0ec4dc3a15ae70c52f2b71f6",
+      "size": 4257,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/190c7890e6a8d0bf0ec4dc3a15ae70c52f2b71f6"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_03_Hybrid_Direct_plus_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ebd6b982ae85b8632669419334cf2af0af4c769c",
+      "size": 3593,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/ebd6b982ae85b8632669419334cf2af0af4c769c"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_03_Hybrid_KD_plus_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7fbdcf7f7e17e634787218bfe73cbefea1d66cb3",
+      "size": 4257,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/7fbdcf7f7e17e634787218bfe73cbefea1d66cb3"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_03_Hybrid_KD_plus_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "511187ccf7469b958e4344f9ce66514bdfcea46f",
+      "size": 3593,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/511187ccf7469b958e4344f9ce66514bdfcea46f"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_03_InFold_Ridge_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e493e60f1cb44d5cfe85dcb5c8addaa7bf7657d",
+      "size": 1953,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/4e493e60f1cb44d5cfe85dcb5c8addaa7bf7657d"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_03_InFold_Ridge_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b29ab0713351103381157d7f7a34ac33ca59a922",
+      "size": 1577,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/b29ab0713351103381157d7f7a34ac33ca59a922"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_03_Student_Direct_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "748bac6c708da1ff3cff1a28dcdb8e46b0052520",
+      "size": 3665,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/748bac6c708da1ff3cff1a28dcdb8e46b0052520"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_03_Student_Direct_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54e74a563ad5b6df199319b46d0e6db598bef2bc",
+      "size": 3085,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/54e74a563ad5b6df199319b46d0e6db598bef2bc"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_03_Student_KD_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02787aa7a7c195f005e36470d524a32c97af54ac",
+      "size": 3665,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/02787aa7a7c195f005e36470d524a32c97af54ac"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_03_Student_KD_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e34c3bdb2483bf4641f0c809dc2ae709814f2e14",
+      "size": 3085,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/e34c3bdb2483bf4641f0c809dc2ae709814f2e14"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_03_Teacher_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54b481116ff17374f8dbda76951d01033c9bad99",
+      "size": 4433,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/54b481116ff17374f8dbda76951d01033c9bad99"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_03_Teacher_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d785dd132ad97cb5c3e99f05954562fedde0485e",
+      "size": 3757,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/d785dd132ad97cb5c3e99f05954562fedde0485e"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_04_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65c2a1880e7071177e8a99a4aeb85fde3c02899e",
+      "size": 4257,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/65c2a1880e7071177e8a99a4aeb85fde3c02899e"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_04_Hybrid_Direct_plus_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a146039ca8e4a02d522c33db8e42fe967932ac39",
+      "size": 3593,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a146039ca8e4a02d522c33db8e42fe967932ac39"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_04_Hybrid_KD_plus_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1dd10272c83b1d7ba91195e6f7f217b36c58d0c",
+      "size": 4257,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/b1dd10272c83b1d7ba91195e6f7f217b36c58d0c"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_04_Hybrid_KD_plus_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f448dac9d2bfe82f0e2f076108408e61dbcc55b",
+      "size": 3593,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/1f448dac9d2bfe82f0e2f076108408e61dbcc55b"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_04_InFold_Ridge_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "469561832f9cb4ad45cddb044634ff4ad56fa575",
+      "size": 1953,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/469561832f9cb4ad45cddb044634ff4ad56fa575"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_04_InFold_Ridge_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "956609cbc928f005688e413bac3915724e9f34b8",
+      "size": 1577,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/956609cbc928f005688e413bac3915724e9f34b8"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_04_Student_Direct_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dea4b9df3523fac74193fb5391f6d5349f007733",
+      "size": 3665,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/dea4b9df3523fac74193fb5391f6d5349f007733"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_04_Student_Direct_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f59aaf6a7f500725b07a8c3c0c07787450fb708",
+      "size": 3085,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/5f59aaf6a7f500725b07a8c3c0c07787450fb708"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_04_Student_KD_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5311eb8f97fdfd4fc606e3982bc4891add4cecd7",
+      "size": 3665,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/5311eb8f97fdfd4fc606e3982bc4891add4cecd7"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_04_Student_KD_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b3f032fbd9c904d175984666d4e4b359ab66b26",
+      "size": 3085,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/1b3f032fbd9c904d175984666d4e4b359ab66b26"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_04_Teacher_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89f08e3abd83b03efeb6e998716f953cbefd9163",
+      "size": 4433,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/89f08e3abd83b03efeb6e998716f953cbefd9163"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_04_Teacher_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17b36bc6df38d49d5f685b4146b3573d13775880",
+      "size": 3757,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/17b36bc6df38d49d5f685b4146b3573d13775880"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_05_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a3b33ad2732b88a66353c1de3dea3951208d0c3",
+      "size": 4257,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/7a3b33ad2732b88a66353c1de3dea3951208d0c3"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_05_Hybrid_Direct_plus_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "573256df05c15c86a931020cedefc817b7ebd651",
+      "size": 3593,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/573256df05c15c86a931020cedefc817b7ebd651"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_05_Hybrid_KD_plus_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5fe8c075f59f38acd56b7f4cdbcb1ebff72ab555",
+      "size": 4257,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/5fe8c075f59f38acd56b7f4cdbcb1ebff72ab555"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_05_Hybrid_KD_plus_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbd2b350945c12b75e870ba50967995c9e5a713b",
+      "size": 3593,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/bbd2b350945c12b75e870ba50967995c9e5a713b"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_05_InFold_Ridge_Phys_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "534ec4044ce955085ce1ad1271a11005e93d00e6",
+      "size": 1953,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/534ec4044ce955085ce1ad1271a11005e93d00e6"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_05_InFold_Ridge_Phys_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79d70deffc64a362302af450f6ce1f084f6f8370",
+      "size": 1577,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/79d70deffc64a362302af450f6ce1f084f6f8370"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_05_Student_Direct_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "982c0b95de471a9a4cfc7e3f56249ab16be48d7a",
+      "size": 3665,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/982c0b95de471a9a4cfc7e3f56249ab16be48d7a"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_05_Student_Direct_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f4742880590f2effe78a677945eadaf489c88e1",
+      "size": 3085,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/9f4742880590f2effe78a677945eadaf489c88e1"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_05_Student_KD_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "430ac12239ce15338ee82fd431b3b71083998c23",
+      "size": 3665,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/430ac12239ce15338ee82fd431b3b71083998c23"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_05_Student_KD_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ffc98afdc66c91c0036b77f248f482bfc163e676",
+      "size": 3085,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/ffc98afdc66c91c0036b77f248f482bfc163e676"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_05_Teacher_emb_cohort.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fffa549196a5f52352482505f950fba166fb3255",
+      "size": 4433,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/fffa549196a5f52352482505f950fba166fb3255"
+    },
+    {
+      "path": "EMG_gain/readouts/fold_05_Teacher_emb_lca.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "327845212c17c738f80e9c807eb39bcbd751fc7d",
+      "size": 3757,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/327845212c17c738f80e9c807eb39bcbd751fc7d"
+    },
+    {
+      "path": "EMG_gain/scalers/fold_01.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60bc0819341a3763e6bb7c4d4add61a7ec6af66e",
+      "size": 2370,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/60bc0819341a3763e6bb7c4d4add61a7ec6af66e"
+    },
+    {
+      "path": "EMG_gain/scalers/fold_02.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "baf9ee32a863f5fcbca10410bf0523fb1675e258",
+      "size": 2369,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/baf9ee32a863f5fcbca10410bf0523fb1675e258"
+    },
+    {
+      "path": "EMG_gain/scalers/fold_03.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b489740a758ece967123b7ea5a479b64d61c6dc",
+      "size": 2372,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/3b489740a758ece967123b7ea5a479b64d61c6dc"
+    },
+    {
+      "path": "EMG_gain/scalers/fold_04.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb989b398de6a07f5cf24caa610d6b6ab3b79fb4",
+      "size": 2370,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/cb989b398de6a07f5cf24caa610d6b6ab3b79fb4"
+    },
+    {
+      "path": "EMG_gain/scalers/fold_05.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33f54b3c3be9d518c467e068d11847ad8374f7ed",
+      "size": 2369,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/33f54b3c3be9d518c467e068d11847ad8374f7ed"
+    },
+    {
+      "path": "EMG_gain/training_activity.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b65976fefb8eb87e7337156e520dc7baa07346ca",
+      "size": 639,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/b65976fefb8eb87e7337156e520dc7baa07346ca"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_01_Student_Direct.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d5b0021d78602db581cf956fd30033f6acf8b04",
+      "size": 8867,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/8d5b0021d78602db581cf956fd30033f6acf8b04"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_01_Student_Direct.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4b517974e857e111f288b9f4dfb8dd984d3c49b",
+      "size": 21438,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/d4b517974e857e111f288b9f4dfb8dd984d3c49b"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_01_Student_KD.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "578bae0f028df96a289cf43dcb0421615e4f54a9",
+      "size": 20380,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/578bae0f028df96a289cf43dcb0421615e4f54a9"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_01_Student_KD.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a653f6fd5ad0f224cf5cb1aa152fc797c9199692",
+      "size": 55006,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a653f6fd5ad0f224cf5cb1aa152fc797c9199692"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_01_Teacher.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94a0b1837d528c327618c057424ddf7ae52654ae",
+      "size": 7638,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/94a0b1837d528c327618c057424ddf7ae52654ae"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_01_Teacher.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "443ea0768bad56736beffca0ec116ce1b149faed",
+      "size": 18367,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/443ea0768bad56736beffca0ec116ce1b149faed"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_02_Student_Direct.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6da17ac5d57507ae7045287b71b771a6289e54a4",
+      "size": 13912,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/6da17ac5d57507ae7045287b71b771a6289e54a4"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_02_Student_Direct.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df4f37c1565c637fc781633cf16bf0302c11213b",
+      "size": 33850,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/df4f37c1565c637fc781633cf16bf0302c11213b"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_02_Student_KD.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9692aa619ae6910a30b2e98975b3a92f2aa61e5",
+      "size": 16921,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a9692aa619ae6910a30b2e98975b3a92f2aa61e5"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_02_Student_KD.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3849eac5215af287401a262d9b27d8b58a09b702",
+      "size": 45524,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/3849eac5215af287401a262d9b27d8b58a09b702"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_02_Teacher.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a78a5aadbc9720f5a127f346ba2ed03add59d06",
+      "size": 6951,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/2a78a5aadbc9720f5a127f346ba2ed03add59d06"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_02_Teacher.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91e04f1ca029c5f3545beb0e227cb0a8d5cc68be",
+      "size": 16757,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/91e04f1ca029c5f3545beb0e227cb0a8d5cc68be"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_03_Student_Direct.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98691d3127c8292975291eec952062e00320a6d9",
+      "size": 7980,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/98691d3127c8292975291eec952062e00320a6d9"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_03_Student_Direct.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a894ab33928c08635cbbed1115e52c5b4270b00a",
+      "size": 19323,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a894ab33928c08635cbbed1115e52c5b4270b00a"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_03_Student_KD.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d17ea2ef0482abc3a8adda978668903f493be6e1",
+      "size": 27656,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/d17ea2ef0482abc3a8adda978668903f493be6e1"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_03_Student_KD.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b166beccb076a1132783dfff132b42fac90b96a5",
+      "size": 75334,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/b166beccb076a1132783dfff132b42fac90b96a5"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_03_Teacher.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8adcad28b016ebc1c84622e574e86ebb3fbb9a33",
+      "size": 8652,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/8adcad28b016ebc1c84622e574e86ebb3fbb9a33"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_03_Teacher.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87f2947e07af63a0d6fea0d90c1678a5cbd7defb",
+      "size": 20916,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/87f2947e07af63a0d6fea0d90c1678a5cbd7defb"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_04_Student_Direct.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a92b3640a5d8ccc9188a01d3d1c42ea6f36648c",
+      "size": 6921,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/5a92b3640a5d8ccc9188a01d3d1c42ea6f36648c"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_04_Student_Direct.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ba1b1c3fa34982dee741a1fb263c46c92e8f964",
+      "size": 16729,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/5ba1b1c3fa34982dee741a1fb263c46c92e8f964"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_04_Student_KD.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efe78cf4815b260f790ebce8eedb2110ff41df57",
+      "size": 26508,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/efe78cf4815b260f790ebce8eedb2110ff41df57"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_04_Student_KD.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c88ae2bfe5c28ab31238c7b8f54c1f2e221e52ff",
+      "size": 72178,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/c88ae2bfe5c28ab31238c7b8f54c1f2e221e52ff"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_04_Teacher.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a36544814f8d9cbc391f56999c0aa6c31256f247",
+      "size": 5670,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a36544814f8d9cbc391f56999c0aa6c31256f247"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_04_Teacher.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9cb23533760132751d8f038c434028108e953494",
+      "size": 13636,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/9cb23533760132751d8f038c434028108e953494"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_05_Student_Direct.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b77fca6c1f2165a858ff7f71845e3d46733ea206",
+      "size": 5199,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/b77fca6c1f2165a858ff7f71845e3d46733ea206"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_05_Student_Direct.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d55801983229cfdb72a15c13ec2313557332f3ac",
+      "size": 12549,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/d55801983229cfdb72a15c13ec2313557332f3ac"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_05_Student_KD.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a21e38caf33183c5b874b44a1dc6caf366fe5acf",
+      "size": 16872,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a21e38caf33183c5b874b44a1dc6caf366fe5acf"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_05_Student_KD.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1874601590989d2fe3773c1133668cd363a0835c",
+      "size": 45474,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/1874601590989d2fe3773c1133668cd363a0835c"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_05_Teacher.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ebbc3163f5dfc37f35ddf42d032088dd83db2eed",
+      "size": 6725,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/ebbc3163f5dfc37f35ddf42d032088dd83db2eed"
+    },
+    {
+      "path": "EMG_gain/training_history/fold_05_Teacher.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0fd34f7345b552092e00d0d560ca702c016d35c6",
+      "size": 16226,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/0fd34f7345b552092e00d0d560ca702c016d35c6"
+    },
+    {
+      "path": "EMG_gain/trial_manifest.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "853b0c8d797394ffd904eb122aff8ed2918dc7e0",
+      "size": 39079,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/853b0c8d797394ffd904eb122aff8ed2918dc7e0"
+    },
+    {
+      "path": "EMG_gain/v3_cohort_probe.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b6253e1a0effdd86b46cc3b64ed1d5f1eabd9f0",
+      "size": 6614,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/8b6253e1a0effdd86b46cc3b64ed1d5f1eabd9f0"
+    },
+    {
+      "path": "EMG_gain/v3_dense_summary.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dbb78dd0d46eb913ab506513cdab59b76340dcac",
+      "size": 1692,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/dbb78dd0d46eb913ab506513cdab59b76340dcac"
+    },
+    {
+      "path": "EMG_gain/v3_dense_trial_metrics.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8d2466280e251c2f00b605b82ef176ea3ba6600",
+      "size": 227578,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a8d2466280e251c2f00b605b82ef176ea3ba6600"
+    },
+    {
+      "path": "EMG_gain/v3_distill_summary.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5bb391a8e23a71ccf65c3b559db785571ec615b0",
+      "size": 171503,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/5bb391a8e23a71ccf65c3b559db785571ec615b0"
+    },
+    {
+      "path": "EMG_gain/v3_hybrid_readout_summary.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6d496d70de7e6870529aee58d6e2b47d4443fb8",
+      "size": 389,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/d6d496d70de7e6870529aee58d6e2b47d4443fb8"
+    },
+    {
+      "path": "EMG_gain/v3_lca_predictions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e3744a1946a0e05c7af4437ec15d9818d86c5c3",
+      "size": 24152,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/4e3744a1946a0e05c7af4437ec15d9818d86c5c3"
+    },
+    {
+      "path": "EMG_gain/v3_trial_predictions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7dbd74b50895ab29516486044a13f2c1b4ce72a1",
+      "size": 612730,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/7dbd74b50895ab29516486044a13f2c1b4ce72a1"
+    },
+    {
+      "path": "EMG_gain/v3_trial_summary.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7e4b34c3abb93087abffc3555f2030790c46f3a",
+      "size": 3796,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/f7e4b34c3abb93087abffc3555f2030790c46f3a"
+    },
+    {
+      "path": "TWO_VARIANTS_COMPLETED.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bc2bf32c7dcd3b23f3ede5149bdf4ac414c7b04",
+      "size": 913,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/6bc2bf32c7dcd3b23f3ede5149bdf4ac414c7b04"
+    },
+    {
+      "path": "batch_manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab09f70bccf565a8d070b9ff538f77a15ccc9b60",
+      "size": 9222,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/ab09f70bccf565a8d070b9ff538f77a15ccc9b60"
+    },
+    {
+      "path": "comparison/curve_phase_comparison.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8723b250910aff56e8789584f1493e3e2be4cce9",
+      "size": 7267,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/8723b250910aff56e8789584f1493e3e2be4cce9"
+    },
+    {
+      "path": "comparison/exploratory_readout_comparison.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac4b6e1bad834574e40ba210a17b60ca18325a85",
+      "size": 1611,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/ac4b6e1bad834574e40ba210a17b60ca18325a85"
+    },
+    {
+      "path": "comparison/physical_comparison.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1db7b939a45f4336da0cb63abd6f0afc9e91fac9",
+      "size": 12949,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/1db7b939a45f4336da0cb63abd6f0afc9e91fac9"
+    },
+    {
+      "path": "comparison/primary_result.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0643ca5bdc40c03374e236c6324435493fb4722c",
+      "size": 488,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/0643ca5bdc40c03374e236c6324435493fb4722c"
+    },
+    {
+      "path": "comparison/scalar_safeguards.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a846046a566342c1f36e63fd1a04f299181a167",
+      "size": 5747,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/3a846046a566342c1f36e63fd1a04f299181a167"
+    },
+    {
+      "path": "comparison/subject_physical_deltas.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5391c453a98fe1a971cf4211fa42f80e5abcf3c",
+      "size": 157397,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/d5391c453a98fe1a971cf4211fa42f80e5abcf3c"
+    },
+    {
+      "path": "comparison/subject_scalar_deltas.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f5182b23aa2fe2d612eb1ab88adfb824438cac4",
+      "size": 70742,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/9f5182b23aa2fe2d612eb1ab88adfb824438cac4"
+    },
+    {
+      "path": "comparison_protocol.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a0f5a6a303afe5a3257fad63c26cc7680896fc5f",
+      "size": 302175,
+      "url": "https://api.github.com/repos/FrankPan-30/MyoKin-UL/git/blobs/a0f5a6a303afe5a3257fad63c26cc7680896fc5f"
+    }
+  ]
+}

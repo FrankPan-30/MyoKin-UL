@@ -1,0 +1,7 @@
+﻿figure,task,trial_id,subject,group,selection_rule
+typical,BA,ST01_BA_affected_LX_04,ST01,affected,Affected trial nearest median B signed Apex error within task
+typical,HM,ST03_HM_affected_LX_02,ST03,affected,Affected trial nearest median B signed Apex error within task
+typical,HH,ST09_HH_affected_LX_02,ST09,affected,Affected trial nearest median B signed Apex error within task
+large_apex_bias,BA,ST02_BA_affected_LX_05,ST02,affected,Affected trial with maximum positive B Apex error within task
+large_apex_bias,HM,ST01_HM_affected_LX_03,ST01,affected,Affected trial with maximum positive B Apex error within task
+large_apex_bias,HH,ST02_HH_affected_LX_03,ST02,affected,Affected trial with maximum positive B Apex error within task

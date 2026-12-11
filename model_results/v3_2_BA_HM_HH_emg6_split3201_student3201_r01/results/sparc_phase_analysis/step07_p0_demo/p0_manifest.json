@@ -1,0 +1,23 @@
+{
+  "script": "Code/v3_2/p0_benchmark_and_demo_export.py",
+  "script_sha256": "bc3d024bd8ba53b3342e809ffc78cec7f44421a1bc2ededde699988623745fb3",
+  "core_module": "Code/v3_2/p0_fk_smoothness.py",
+  "core_sha256": "7d895d8ba891156f8562109f38b034a78e9e5afb8ee2d1b59292c387e670ffac",
+  "alpha_winter2009": 0.785,
+  "nominal_lua_m": 0.316,
+  "new_training": false,
+  "demo_html": "p0_ba_smoothness_demo.html",
+  "outputs": [
+    "p0_affected_pair_predictions.csv",
+    "p0_all_trials_phase_sparc.csv",
+    "p0_ba_smoothness_demo.html",
+    "p0_gyro_vs_diff_imu_sim.csv",
+    "p0_manifest.json",
+    "p0_paired_contrasts_ba_outward.csv",
+    "p0_summary_all_cohorts_tasks_phases.csv",
+    "step07_p0_st03_case_comparison.pdf",
+    "step07_p0_st03_case_comparison.png",
+    "step07_p0_vs_baselines_and_gyro.pdf",
+    "step07_p0_vs_baselines_and_gyro.png"
+  ]
+}

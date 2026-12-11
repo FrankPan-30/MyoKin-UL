@@ -1,0 +1,8 @@
+﻿condition,dyn_noise_deg,static_bias_deg,lowpass_hz,ba_outward_all,ba_outward_stable40
+Clean optical-derived common9,0.0,0.0,0.0,0.8400000000000001,0.9317460317460318
+Static 10 deg mounting bias only,0.0,10.0,0.0,0.8140000000000001,0.9174603174603175
+1 deg dyn noise (unfiltered),1.0,0.0,0.0,0.576,0.6371428571428572
+1 deg dyn noise + 6 Hz lowpass,1.0,0.0,6.0,0.7020000000000001,0.8077777777777777
+2 deg dyn noise + 6 Hz lowpass,2.0,0.0,6.0,0.5980000000000001,0.6817460317460318
+3 deg dyn noise + 6 Hz lowpass,3.0,0.0,6.0,0.592,0.6595238095238095
+2 deg dyn + 10 deg static + 6 Hz LP,2.0,10.0,6.0,0.5719999999999998,0.5546031746031745

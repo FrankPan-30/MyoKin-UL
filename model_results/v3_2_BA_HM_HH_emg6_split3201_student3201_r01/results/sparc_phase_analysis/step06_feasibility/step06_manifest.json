@@ -1,0 +1,30 @@
+{
+  "script": "Code/v3_2/analyze_sparc_feasibility_and_bottlenecks.py",
+  "script_sha256": "3a926d64a8e14e560247f36f159f99fe5ba0299f7f48d893f46614f0c9bc455f",
+  "winter_forearm_upperarm_ratio": 0.785,
+  "bootstrap_resamples": 4000,
+  "bootstrap_seed": 3201,
+  "new_training": false,
+  "outputs": [
+    "audit_ba_outward_per_patient.csv",
+    "audit_ba_outward_summary.csv",
+    "bottleneck_2x2_neural_decomposition.csv",
+    "bottleneck_ba_spectral_boundary_summary.csv",
+    "bottleneck_neural_trial_diagnostics.csv",
+    "common9_fk_all_tasks_summary.csv",
+    "common9_fk_alpha_sensitivity.csv",
+    "common9_fk_imu_noise_stress_test.csv",
+    "common9_fk_selective_curve.csv",
+    "common9_fk_trunk_compensation_per_patient.csv",
+    "confidence_monotonicity_summary.csv",
+    "dev_pairs_direct_A.csv",
+    "internal_val_per_patient_confidence.csv",
+    "replay_verification_direct_A.csv",
+    "selective_accuracy_coverage_all_models.csv",
+    "step06_bottleneck_discrimination.pdf",
+    "step06_bottleneck_discrimination.png",
+    "step06_feasibility_accuracy_coverage.pdf",
+    "step06_feasibility_accuracy_coverage.png",
+    "step06_manifest.json"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "target_trials": 100,
+  "same_predicted_bounds": 100,
+  "max_p10_difference": 5.062520503998358e-05,
+  "fixed": {
+    "pair_directions_changed": 0,
+    "pairs": 200,
+    "max_sparc_difference": 0.0012275562701575815
+  },
+  "auto": {
+    "pair_directions_changed": 0,
+    "pairs": 200,
+    "max_sparc_difference": 0.002617595440967957
+  }
+}

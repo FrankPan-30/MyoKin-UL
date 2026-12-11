@@ -1,0 +1,99 @@
+{
+  "methods": [
+    "Student_Direct",
+    "v3.2 A",
+    "v3.2 B"
+  ],
+  "trials_per_method": 438,
+  "subjects": 20,
+  "folds": 5,
+  "sampling_hz": 50,
+  "sparc": {
+    "cutoff_hz": 10,
+    "amplitude_threshold": 0.05,
+    "padlevel": 4,
+    "minimum_samples": 8
+  },
+  "predicted_boundary": "Longest contiguous argmax run for each phase; ties choose earliest. Other runs counted, never concatenated.",
+  "truth_comparison": "Every estimate compared to optical speed SPARC on the original optical interval.",
+  "aggregates": "Trials averaged within subject, then subjects equally weighted. Paired valid records across methods.",
+  "intervals": "4000 participant bootstrap resamples, seed 3201, conditional on saved five-fold models.",
+  "source_files": [
+    {
+      "method": "Student_Direct",
+      "path": "baseline/frame_predictions/fold_01_Student_Direct.npz",
+      "sha256": "759ba2e26d250b4e489bcf7746ce96613279fe39107099d200a894c637c24deb"
+    },
+    {
+      "method": "Student_Direct",
+      "path": "baseline/frame_predictions/fold_02_Student_Direct.npz",
+      "sha256": "9be77af7c8b5377a8293a5a1a2cb2ce96cfc9be65a13419adc45a6701ed3284a"
+    },
+    {
+      "method": "Student_Direct",
+      "path": "baseline/frame_predictions/fold_03_Student_Direct.npz",
+      "sha256": "d283e1b59d35c708d637e71d9f3cfe65b689aa44bba2a51508a2bffc76b447a1"
+    },
+    {
+      "method": "Student_Direct",
+      "path": "baseline/frame_predictions/fold_04_Student_Direct.npz",
+      "sha256": "ddab8dfbf2b2a644583114e722106743b599c98beca00a6d5c434a2ddc2e0739"
+    },
+    {
+      "method": "Student_Direct",
+      "path": "baseline/frame_predictions/fold_05_Student_Direct.npz",
+      "sha256": "42054cc0f1fe25050c7823de2a166c1fb360198c174018bd958ab3b3cce3522e"
+    },
+    {
+      "method": "v3.2 A",
+      "path": "baseline/frame_predictions/fold_01_Student_KD.npz",
+      "sha256": "e0617f81da9259db8c29fdb8fce3cc9bb3dad8ef3f02517a7b8e8d1a269811bb"
+    },
+    {
+      "method": "v3.2 A",
+      "path": "baseline/frame_predictions/fold_02_Student_KD.npz",
+      "sha256": "abb08adf526cacdb407905c3ae2552c0072f2f63cd2f41f352727bb267e72c2d"
+    },
+    {
+      "method": "v3.2 A",
+      "path": "baseline/frame_predictions/fold_03_Student_KD.npz",
+      "sha256": "1fda34089c19ff8283de75045be1dbb2120bfa88c96c7f7e646ae6300548bd51"
+    },
+    {
+      "method": "v3.2 A",
+      "path": "baseline/frame_predictions/fold_04_Student_KD.npz",
+      "sha256": "87b361674d453a899bce2692bd2f3f0403b4e9afb5fd7aa7d7a71bfa1249b519"
+    },
+    {
+      "method": "v3.2 A",
+      "path": "baseline/frame_predictions/fold_05_Student_KD.npz",
+      "sha256": "bd0b78a26d2a9864ae56a5c9153af4910c275ed32a159c6ff7da031f1021c955"
+    },
+    {
+      "method": "v3.2 B",
+      "path": "amplitude/frame_predictions/fold_01_Student_KD.npz",
+      "sha256": "a058dcff6213d622230592ed3b58befdc86f592a29194ae05cd7b0aa3d57f27e"
+    },
+    {
+      "method": "v3.2 B",
+      "path": "amplitude/frame_predictions/fold_02_Student_KD.npz",
+      "sha256": "632adb3293fdc54d3d24e39c7b7b1d754810847ffa2a686ace3f1d8ecc4b0294"
+    },
+    {
+      "method": "v3.2 B",
+      "path": "amplitude/frame_predictions/fold_03_Student_KD.npz",
+      "sha256": "2d05dcb049df3bc82d3c31e50eb61b6f5cf6d25b727e2498247a4fdb671f4133"
+    },
+    {
+      "method": "v3.2 B",
+      "path": "amplitude/frame_predictions/fold_04_Student_KD.npz",
+      "sha256": "d0a8870e81ef72d208c454c05d527ec7c074e78386b6b6509e9dde8845b8a22a"
+    },
+    {
+      "method": "v3.2 B",
+      "path": "amplitude/frame_predictions/fold_05_Student_KD.npz",
+      "sha256": "7bd29a028583da061e9720888acb8558a9e5bd45e09981a9d08e43a86e3fb3fd"
+    }
+  ],
+  "sparc_source_sha256": "9418f8445432c0eb94962d75d2a9c724e5666496b7de64751e413fca00df840b"
+}
