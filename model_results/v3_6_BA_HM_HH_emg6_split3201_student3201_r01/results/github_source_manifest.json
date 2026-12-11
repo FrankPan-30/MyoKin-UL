@@ -1,0 +1,2009 @@
+{
+  "repo_url": "https://github.com/FrankPan-30/MyoKin-UL",
+  "branch": "main",
+  "commit": "811853acf5757394104e868ad1d2796eb5f14d9b",
+  "commit_date": "2026-12-11T22:06:53+08:00",
+  "commit_subject": "Add ESP32 BLE acquisition for six EMG channels and three IMUs",
+  "root_path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01",
+  "blob_count": 333,
+  "blobs": [
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/COMPLETED.json",
+      "rel_path": "FK_v36/COMPLETED.json",
+      "git_blob_sha1": "cb3f2f0fada3ac659db38bb88f63aeed29635d32",
+      "size": 247
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/artifact_manifest.json",
+      "rel_path": "FK_v36/artifact_manifest.json",
+      "git_blob_sha1": "eeffdaad5d50017266aa864d7d399e83c46d65de",
+      "size": 26588
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/best_epochs.csv",
+      "rel_path": "FK_v36/best_epochs.csv",
+      "git_blob_sha1": "504713eedb330e85a8a5cdc25e60ecbdb6027247",
+      "size": 777
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/calibration_parameters.npz",
+      "rel_path": "FK_v36/calibration_parameters.npz",
+      "git_blob_sha1": "2d1202c91f801c1b3be7f4eddf3308a66e68c3ad",
+      "size": 3401
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/comparison_protocol.json",
+      "rel_path": "FK_v36/comparison_protocol.json",
+      "git_blob_sha1": "2e59e5d236d26b00f9e4109fe6509506ee127974",
+      "size": 649864
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/diagnostics/fold_01_FK_v36_clean_fit_val.csv",
+      "rel_path": "FK_v36/diagnostics/fold_01_FK_v36_clean_fit_val.csv",
+      "git_blob_sha1": "49c92e73bcd179ecbdcd9664362a4dc1814fc11b",
+      "size": 5390
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/diagnostics/fold_01_V35_ref_clean_fit_val.csv",
+      "rel_path": "FK_v36/diagnostics/fold_01_V35_ref_clean_fit_val.csv",
+      "git_blob_sha1": "41cd57696cae7f58fc40e59c8d0eac4f89a76000",
+      "size": 5426
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/diagnostics/fold_02_FK_v36_clean_fit_val.csv",
+      "rel_path": "FK_v36/diagnostics/fold_02_FK_v36_clean_fit_val.csv",
+      "git_blob_sha1": "cfb33e1b98c01b3082503b4e0d968083e8349486",
+      "size": 5532
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/diagnostics/fold_02_V35_ref_clean_fit_val.csv",
+      "rel_path": "FK_v36/diagnostics/fold_02_V35_ref_clean_fit_val.csv",
+      "git_blob_sha1": "0507285f289bd59246206252a8d765677a25c93f",
+      "size": 5583
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/diagnostics/fold_03_FK_v36_clean_fit_val.csv",
+      "rel_path": "FK_v36/diagnostics/fold_03_FK_v36_clean_fit_val.csv",
+      "git_blob_sha1": "f47bcbd42294754821b035abcb7643ed45986dd5",
+      "size": 5546
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/diagnostics/fold_03_V35_ref_clean_fit_val.csv",
+      "rel_path": "FK_v36/diagnostics/fold_03_V35_ref_clean_fit_val.csv",
+      "git_blob_sha1": "943abad00a3ff5dfa563de4753461fa89cbb9ac7",
+      "size": 5599
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/diagnostics/fold_04_FK_v36_clean_fit_val.csv",
+      "rel_path": "FK_v36/diagnostics/fold_04_FK_v36_clean_fit_val.csv",
+      "git_blob_sha1": "a82648941a35980f1f3b78349136bd16f1766ead",
+      "size": 5550
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/diagnostics/fold_04_V35_ref_clean_fit_val.csv",
+      "rel_path": "FK_v36/diagnostics/fold_04_V35_ref_clean_fit_val.csv",
+      "git_blob_sha1": "bae7de7c356d6bffcf0ad1522c63a2f4e7e2b0f1",
+      "size": 5558
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/diagnostics/fold_05_FK_v36_clean_fit_val.csv",
+      "rel_path": "FK_v36/diagnostics/fold_05_FK_v36_clean_fit_val.csv",
+      "git_blob_sha1": "c5e18386e015bfaa18f65c950f1f7bb69243a75d",
+      "size": 5378
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/diagnostics/fold_05_V35_ref_clean_fit_val.csv",
+      "rel_path": "FK_v36/diagnostics/fold_05_V35_ref_clean_fit_val.csv",
+      "git_blob_sha1": "7f72804ec6766e22a2a9ba38b86e8ea52c489b5b",
+      "size": 5404
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/environment_records/4c62dacf629413bf34bb3ec7669debf9680024714fdc48557d8436889ad44800.json",
+      "rel_path": "FK_v36/environment_records/4c62dacf629413bf34bb3ec7669debf9680024714fdc48557d8436889ad44800.json",
+      "git_blob_sha1": "085081a8df2b15394f97a80a05e766df8b8c7cb1",
+      "size": 311
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/executed_sources.json",
+      "rel_path": "FK_v36/executed_sources.json",
+      "git_blob_sha1": "dfb90ff8dfd9bc3cdfbeb837f04f9f41a539f876",
+      "size": 89308
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/experiment_manifest.json",
+      "rel_path": "FK_v36/experiment_manifest.json",
+      "git_blob_sha1": "91fbd8ae0f1d18e7609c5c2e4cf2394c942e5474",
+      "size": 358842
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/fold_01.pt",
+      "rel_path": "FK_v36/fold_01.pt",
+      "git_blob_sha1": "6f4c608c51ace132723ada9b422ccc0a1eca4f87",
+      "size": 501943
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/fold_02.pt",
+      "rel_path": "FK_v36/fold_02.pt",
+      "git_blob_sha1": "3cdcb509efb1787303b227194bcbfc0c4dc438bf",
+      "size": 499831
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/fold_03.pt",
+      "rel_path": "FK_v36/fold_03.pt",
+      "git_blob_sha1": "7133e126c4900eccde66062625e0a2fb7c528122",
+      "size": 497079
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/fold_04.pt",
+      "rel_path": "FK_v36/fold_04.pt",
+      "git_blob_sha1": "7e985c7d7bfa664857718678c46100f39db142cb",
+      "size": 501111
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/fold_05.pt",
+      "rel_path": "FK_v36/fold_05.pt",
+      "git_blob_sha1": "cc8f917b9d88ce1c93d7041ca9a28973ccc67a28",
+      "size": 495927
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/fold_assignments.csv",
+      "rel_path": "FK_v36/fold_assignments.csv",
+      "git_blob_sha1": "d1bdfdf35f2d912e7072d632d78c8c4ead59b3ea",
+      "size": 69074
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/fold_splits.json",
+      "rel_path": "FK_v36/fold_splits.json",
+      "git_blob_sha1": "fc6972b32b5756d2b71e8b4eecfce6af8e25e381",
+      "size": 73948
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/frame_predictions/fold_01_Student_Direct.npz",
+      "rel_path": "FK_v36/frame_predictions/fold_01_Student_Direct.npz",
+      "git_blob_sha1": "ebec5e9dfc89c937193c0e923754f0cc255ec205",
+      "size": 655239
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/frame_predictions/fold_01_Student_KD.npz",
+      "rel_path": "FK_v36/frame_predictions/fold_01_Student_KD.npz",
+      "git_blob_sha1": "81890054a0e36fad2cdea3931e370166af27c6b7",
+      "size": 534961
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/frame_predictions/fold_01_Teacher.npz",
+      "rel_path": "FK_v36/frame_predictions/fold_01_Teacher.npz",
+      "git_blob_sha1": "4eb055d206097d66e292c24ca729bb0b5802b1ab",
+      "size": 659330
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/frame_predictions/fold_02_Student_Direct.npz",
+      "rel_path": "FK_v36/frame_predictions/fold_02_Student_Direct.npz",
+      "git_blob_sha1": "6630e240d035731d4b6463b61e59fcbb9f4dcc7e",
+      "size": 509636
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/frame_predictions/fold_02_Student_KD.npz",
+      "rel_path": "FK_v36/frame_predictions/fold_02_Student_KD.npz",
+      "git_blob_sha1": "a747c1653c1f54590dae1abde9d7655ede84f9cf",
+      "size": 415420
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/frame_predictions/fold_02_Teacher.npz",
+      "rel_path": "FK_v36/frame_predictions/fold_02_Teacher.npz",
+      "git_blob_sha1": "d8a8b8604ad5f89509c9bb4b5b3f807599cdc758",
+      "size": 516685
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/frame_predictions/fold_03_Student_Direct.npz",
+      "rel_path": "FK_v36/frame_predictions/fold_03_Student_Direct.npz",
+      "git_blob_sha1": "0a4539890b8acb836cb954dd4d507ce47afe562d",
+      "size": 454038
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/frame_predictions/fold_03_Student_KD.npz",
+      "rel_path": "FK_v36/frame_predictions/fold_03_Student_KD.npz",
+      "git_blob_sha1": "9aa0d8ea3af9feff57c1c2ad93c5ba297467292d",
+      "size": 364872
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/frame_predictions/fold_03_Teacher.npz",
+      "rel_path": "FK_v36/frame_predictions/fold_03_Teacher.npz",
+      "git_blob_sha1": "2ac15e3ae133099adfce283f779062e27521ae8b",
+      "size": 456184
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/frame_predictions/fold_04_Student_Direct.npz",
+      "rel_path": "FK_v36/frame_predictions/fold_04_Student_Direct.npz",
+      "git_blob_sha1": "3c0fa8aaf19861836b8b3efaab5c72b83a7abd08",
+      "size": 669702
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/frame_predictions/fold_04_Student_KD.npz",
+      "rel_path": "FK_v36/frame_predictions/fold_04_Student_KD.npz",
+      "git_blob_sha1": "f30cf17ab63b0b6a28b2ab112ae5bb6122ca4cf8",
+      "size": 559556
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/frame_predictions/fold_04_Teacher.npz",
+      "rel_path": "FK_v36/frame_predictions/fold_04_Teacher.npz",
+      "git_blob_sha1": "f432d3315f42b5a18915f4fd2c3be2dc12f99725",
+      "size": 674093
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/frame_predictions/fold_05_Student_Direct.npz",
+      "rel_path": "FK_v36/frame_predictions/fold_05_Student_Direct.npz",
+      "git_blob_sha1": "5034a5c07ffcfe2318678ab3efc1f2cac8ad53c3",
+      "size": 501391
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/frame_predictions/fold_05_Student_KD.npz",
+      "rel_path": "FK_v36/frame_predictions/fold_05_Student_KD.npz",
+      "git_blob_sha1": "34f96b20c41cc89670784fc4e97dad3125a3eb3a",
+      "size": 409019
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/frame_predictions/fold_05_Teacher.npz",
+      "rel_path": "FK_v36/frame_predictions/fold_05_Teacher.npz",
+      "git_blob_sha1": "18b019c76b1e19d6db1dfbfebb08e5378c1d3911",
+      "size": 506633
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/physical_predictions/fold_01_Student_Direct.csv",
+      "rel_path": "FK_v36/physical_predictions/fold_01_Student_Direct.csv",
+      "git_blob_sha1": "64ac9a6c4910d5edc525d9948bccbd43914d50bc",
+      "size": 50273
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/physical_predictions/fold_01_Student_KD.csv",
+      "rel_path": "FK_v36/physical_predictions/fold_01_Student_KD.csv",
+      "git_blob_sha1": "0a5be7ac9fcb26ac128bc13e25c2d80bb1aacf95",
+      "size": 49736
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/physical_predictions/fold_01_Teacher.csv",
+      "rel_path": "FK_v36/physical_predictions/fold_01_Teacher.csv",
+      "git_blob_sha1": "59808b691e50820d1345bcd2e7c126f71c033b6a",
+      "size": 49097
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/physical_predictions/fold_02_Student_Direct.csv",
+      "rel_path": "FK_v36/physical_predictions/fold_02_Student_Direct.csv",
+      "git_blob_sha1": "17399e388bbfbd69c3695ef6532c9d92ca3a98e8",
+      "size": 49218
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/physical_predictions/fold_02_Student_KD.csv",
+      "rel_path": "FK_v36/physical_predictions/fold_02_Student_KD.csv",
+      "git_blob_sha1": "b93db2b744c72365298576c4e8fb912ff9ab1d22",
+      "size": 48639
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/physical_predictions/fold_02_Teacher.csv",
+      "rel_path": "FK_v36/physical_predictions/fold_02_Teacher.csv",
+      "git_blob_sha1": "927b5063b26569caebbcc1a402bcfb9a42a45765",
+      "size": 48030
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/physical_predictions/fold_03_Student_Direct.csv",
+      "rel_path": "FK_v36/physical_predictions/fold_03_Student_Direct.csv",
+      "git_blob_sha1": "a683d3388ed9da5275bee3c2a7000135f553570b",
+      "size": 47503
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/physical_predictions/fold_03_Student_KD.csv",
+      "rel_path": "FK_v36/physical_predictions/fold_03_Student_KD.csv",
+      "git_blob_sha1": "ce1757318fe0708f79078228fff2496d73e67783",
+      "size": 47018
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/physical_predictions/fold_03_Teacher.csv",
+      "rel_path": "FK_v36/physical_predictions/fold_03_Teacher.csv",
+      "git_blob_sha1": "301c100bfe669cee37a4dc57b540e960db84c8b1",
+      "size": 46428
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/physical_predictions/fold_04_Student_Direct.csv",
+      "rel_path": "FK_v36/physical_predictions/fold_04_Student_Direct.csv",
+      "git_blob_sha1": "ee4e4323357bb6b048d313d9170bd8ea78bbcefc",
+      "size": 47409
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/physical_predictions/fold_04_Student_KD.csv",
+      "rel_path": "FK_v36/physical_predictions/fold_04_Student_KD.csv",
+      "git_blob_sha1": "ce12d264c968eff42acdd14545dd39be3f1c38bf",
+      "size": 47017
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/physical_predictions/fold_04_Teacher.csv",
+      "rel_path": "FK_v36/physical_predictions/fold_04_Teacher.csv",
+      "git_blob_sha1": "febd371c1f16865cc3f29480a8790bdec9e0cf42",
+      "size": 46364
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/physical_predictions/fold_05_Student_Direct.csv",
+      "rel_path": "FK_v36/physical_predictions/fold_05_Student_Direct.csv",
+      "git_blob_sha1": "5f3df28570d8caec6a6f843ac5e90519eaa59240",
+      "size": 50265
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/physical_predictions/fold_05_Student_KD.csv",
+      "rel_path": "FK_v36/physical_predictions/fold_05_Student_KD.csv",
+      "git_blob_sha1": "a974f9c59b5dca85dfaea67f6c77ca07ad9f6028",
+      "size": 49757
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/physical_predictions/fold_05_Teacher.csv",
+      "rel_path": "FK_v36/physical_predictions/fold_05_Teacher.csv",
+      "git_blob_sha1": "4164d13d2db55cbc2ed9ca6787c4b00d1d292a1b",
+      "size": 49240
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/physical_readout_predictions.csv",
+      "rel_path": "FK_v36/physical_readout_predictions.csv",
+      "git_blob_sha1": "0cf2ff92e9acaea812aad2b2cbf0e51c31a9f83a",
+      "size": 694375
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/physical_readout_summary.csv",
+      "rel_path": "FK_v36/physical_readout_summary.csv",
+      "git_blob_sha1": "b0b276d7c5bd6b2b78a3d5ab9b18d6149ffb1f61",
+      "size": 13705
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/raw_source_manifest.json",
+      "rel_path": "FK_v36/raw_source_manifest.json",
+      "git_blob_sha1": "2928c31a7e7254a16e1f1f8c312797ba02b5ad44",
+      "size": 2743
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_01_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_01_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "git_blob_sha1": "6c3119497cbf92794f84d1eb684270091a19430a",
+      "size": 4257
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_01_Hybrid_Direct_plus_Phys_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_01_Hybrid_Direct_plus_Phys_lca.joblib",
+      "git_blob_sha1": "845cc240db7e82a75ff6a008dc46e78099d92299",
+      "size": 3593
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_01_Hybrid_KD_plus_Phys_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_01_Hybrid_KD_plus_Phys_cohort.joblib",
+      "git_blob_sha1": "534f52bafbfb5bb922a6cd7b24b398cf1afe78a1",
+      "size": 4257
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_01_Hybrid_KD_plus_Phys_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_01_Hybrid_KD_plus_Phys_lca.joblib",
+      "git_blob_sha1": "d9627c3dfcc1ab79b83255c3696e15691cdb05bc",
+      "size": 3593
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_01_InFold_Ridge_Phys_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_01_InFold_Ridge_Phys_cohort.joblib",
+      "git_blob_sha1": "c4022bd1332c9e6e59efce57a5ce7676f2f2cc14",
+      "size": 1953
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_01_InFold_Ridge_Phys_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_01_InFold_Ridge_Phys_lca.joblib",
+      "git_blob_sha1": "d1208db2ed534919d328a011d453554fb63403cf",
+      "size": 1577
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_01_Student_Direct_emb_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_01_Student_Direct_emb_cohort.joblib",
+      "git_blob_sha1": "8d1886db7eef26e1c6d711c2865b5d531ebf3357",
+      "size": 3665
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_01_Student_Direct_emb_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_01_Student_Direct_emb_lca.joblib",
+      "git_blob_sha1": "7053e62087516e700c3e60325a8087e7c0357ab5",
+      "size": 3085
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_01_Student_KD_emb_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_01_Student_KD_emb_cohort.joblib",
+      "git_blob_sha1": "0f7a1cb031b7e0d460987dde041dbc5b18688064",
+      "size": 3665
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_01_Student_KD_emb_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_01_Student_KD_emb_lca.joblib",
+      "git_blob_sha1": "ca6568e4a925d57a21e899f424af27a140423a61",
+      "size": 3085
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_01_Teacher_emb_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_01_Teacher_emb_cohort.joblib",
+      "git_blob_sha1": "0a8c7b4847ee730db9028b55319647f003816dbf",
+      "size": 4433
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_01_Teacher_emb_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_01_Teacher_emb_lca.joblib",
+      "git_blob_sha1": "cc318a867d19b13181193187928e9140a5c35427",
+      "size": 3757
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_02_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_02_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "git_blob_sha1": "1c9b6056796fe78ec3960f1c9e273c26b8428cab",
+      "size": 4257
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_02_Hybrid_Direct_plus_Phys_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_02_Hybrid_Direct_plus_Phys_lca.joblib",
+      "git_blob_sha1": "2136fb354dbfcc2fc58660e73430039fb631bc2f",
+      "size": 3593
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_02_Hybrid_KD_plus_Phys_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_02_Hybrid_KD_plus_Phys_cohort.joblib",
+      "git_blob_sha1": "8b3e5323531d78fc2e94a6424db04f5ead13988b",
+      "size": 4257
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_02_Hybrid_KD_plus_Phys_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_02_Hybrid_KD_plus_Phys_lca.joblib",
+      "git_blob_sha1": "d63443407f6cce3b007d8c88eb70aec074fef550",
+      "size": 3593
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_02_InFold_Ridge_Phys_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_02_InFold_Ridge_Phys_cohort.joblib",
+      "git_blob_sha1": "356fd2b227bfc29595b610fcc9bfd691f028f100",
+      "size": 1953
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_02_InFold_Ridge_Phys_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_02_InFold_Ridge_Phys_lca.joblib",
+      "git_blob_sha1": "31bc3ac3fc830ff81df426dc049807cf6d02af33",
+      "size": 1577
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_02_Student_Direct_emb_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_02_Student_Direct_emb_cohort.joblib",
+      "git_blob_sha1": "d8c4549d38a3883a51f2b1233016599ed83ffcb7",
+      "size": 3665
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_02_Student_Direct_emb_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_02_Student_Direct_emb_lca.joblib",
+      "git_blob_sha1": "427ddcd267ab42b091882bab651fb571339bffdc",
+      "size": 3085
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_02_Student_KD_emb_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_02_Student_KD_emb_cohort.joblib",
+      "git_blob_sha1": "17738e9f5826384f3f61f1a1019a409cf4449a46",
+      "size": 3665
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_02_Student_KD_emb_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_02_Student_KD_emb_lca.joblib",
+      "git_blob_sha1": "78637141ddce3b0420647465f8ebb71a4d4eee9e",
+      "size": 3085
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_02_Teacher_emb_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_02_Teacher_emb_cohort.joblib",
+      "git_blob_sha1": "549d237065f026e8d386f74179f04401fc239ecb",
+      "size": 4433
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_02_Teacher_emb_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_02_Teacher_emb_lca.joblib",
+      "git_blob_sha1": "f72057f9e672a9b72b23f1648c94ced2e4f35770",
+      "size": 3757
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_03_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_03_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "git_blob_sha1": "78d09f986ea7ebb2a5f2ebb984e1536a7b7d4ee7",
+      "size": 4257
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_03_Hybrid_Direct_plus_Phys_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_03_Hybrid_Direct_plus_Phys_lca.joblib",
+      "git_blob_sha1": "4ad85c9fcefb32bd98c60922987237d9e3caacc4",
+      "size": 3593
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_03_Hybrid_KD_plus_Phys_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_03_Hybrid_KD_plus_Phys_cohort.joblib",
+      "git_blob_sha1": "22d15c4b1f7864fab3ba50597a2a3f4c607f9d49",
+      "size": 4257
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_03_Hybrid_KD_plus_Phys_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_03_Hybrid_KD_plus_Phys_lca.joblib",
+      "git_blob_sha1": "7dde7c97b83a1d2c8222e8b9c4107f90ca8ae4f6",
+      "size": 3593
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_03_InFold_Ridge_Phys_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_03_InFold_Ridge_Phys_cohort.joblib",
+      "git_blob_sha1": "4e493e60f1cb44d5cfe85dcb5c8addaa7bf7657d",
+      "size": 1953
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_03_InFold_Ridge_Phys_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_03_InFold_Ridge_Phys_lca.joblib",
+      "git_blob_sha1": "b29ab0713351103381157d7f7a34ac33ca59a922",
+      "size": 1577
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_03_Student_Direct_emb_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_03_Student_Direct_emb_cohort.joblib",
+      "git_blob_sha1": "22816d74e36d8fffa44043002f79e37f8aafe056",
+      "size": 3665
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_03_Student_Direct_emb_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_03_Student_Direct_emb_lca.joblib",
+      "git_blob_sha1": "1d85592828bfcbd018b255c189ce75d32775aa0b",
+      "size": 3085
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_03_Student_KD_emb_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_03_Student_KD_emb_cohort.joblib",
+      "git_blob_sha1": "74a2dd0aa01901892bc4cbde3d6e19cc61c19c1b",
+      "size": 3665
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_03_Student_KD_emb_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_03_Student_KD_emb_lca.joblib",
+      "git_blob_sha1": "3f0dac2a467125bc2dfd348d926bf63824c18dc4",
+      "size": 3085
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_03_Teacher_emb_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_03_Teacher_emb_cohort.joblib",
+      "git_blob_sha1": "518e0bac8342adfd38c27d575f778adcee35e449",
+      "size": 4433
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_03_Teacher_emb_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_03_Teacher_emb_lca.joblib",
+      "git_blob_sha1": "97eea48f3140c585b9535b112521972a88d0ffff",
+      "size": 3757
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_04_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_04_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "git_blob_sha1": "2845145c40dc3729830dafe36f8b7994dc2ddf0d",
+      "size": 4257
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_04_Hybrid_Direct_plus_Phys_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_04_Hybrid_Direct_plus_Phys_lca.joblib",
+      "git_blob_sha1": "54c188a64493050d20611e1a4a796bae066b95c7",
+      "size": 3593
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_04_Hybrid_KD_plus_Phys_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_04_Hybrid_KD_plus_Phys_cohort.joblib",
+      "git_blob_sha1": "9adbbb62adae761ad107e9e2eed332b290daf80f",
+      "size": 4257
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_04_Hybrid_KD_plus_Phys_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_04_Hybrid_KD_plus_Phys_lca.joblib",
+      "git_blob_sha1": "d063844951ee51780152d693e7b31f07c0ad2671",
+      "size": 3593
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_04_InFold_Ridge_Phys_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_04_InFold_Ridge_Phys_cohort.joblib",
+      "git_blob_sha1": "469561832f9cb4ad45cddb044634ff4ad56fa575",
+      "size": 1953
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_04_InFold_Ridge_Phys_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_04_InFold_Ridge_Phys_lca.joblib",
+      "git_blob_sha1": "956609cbc928f005688e413bac3915724e9f34b8",
+      "size": 1577
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_04_Student_Direct_emb_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_04_Student_Direct_emb_cohort.joblib",
+      "git_blob_sha1": "33afbc2146cd2405dcdf42defd7f4a8e1d6ff1d7",
+      "size": 3665
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_04_Student_Direct_emb_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_04_Student_Direct_emb_lca.joblib",
+      "git_blob_sha1": "3c97b96a50b2b4db62becbfa7326761986bc3ca1",
+      "size": 3085
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_04_Student_KD_emb_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_04_Student_KD_emb_cohort.joblib",
+      "git_blob_sha1": "00c5bd13773d4794cde2a4e3adea4c1950b9985a",
+      "size": 3665
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_04_Student_KD_emb_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_04_Student_KD_emb_lca.joblib",
+      "git_blob_sha1": "1afd2278e8c7089871738087009072bfac0fc789",
+      "size": 3085
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_04_Teacher_emb_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_04_Teacher_emb_cohort.joblib",
+      "git_blob_sha1": "02072f07338d9223b171e97288a0d1eee419202b",
+      "size": 4433
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_04_Teacher_emb_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_04_Teacher_emb_lca.joblib",
+      "git_blob_sha1": "3635f80241fc6a19ea2c11e43edada658718b5e7",
+      "size": 3757
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_05_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_05_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "git_blob_sha1": "a8b317b396dab8727815df996ab925ac1d0cb1fd",
+      "size": 4257
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_05_Hybrid_Direct_plus_Phys_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_05_Hybrid_Direct_plus_Phys_lca.joblib",
+      "git_blob_sha1": "7e17fb616d308625cca82704192095f1608e7237",
+      "size": 3593
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_05_Hybrid_KD_plus_Phys_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_05_Hybrid_KD_plus_Phys_cohort.joblib",
+      "git_blob_sha1": "b3d86d7487a28000a94899976eec251192d0cb4f",
+      "size": 4257
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_05_Hybrid_KD_plus_Phys_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_05_Hybrid_KD_plus_Phys_lca.joblib",
+      "git_blob_sha1": "b26366e0b9cce4503bf308c5f06b618a5e70514d",
+      "size": 3593
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_05_InFold_Ridge_Phys_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_05_InFold_Ridge_Phys_cohort.joblib",
+      "git_blob_sha1": "534ec4044ce955085ce1ad1271a11005e93d00e6",
+      "size": 1953
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_05_InFold_Ridge_Phys_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_05_InFold_Ridge_Phys_lca.joblib",
+      "git_blob_sha1": "79d70deffc64a362302af450f6ce1f084f6f8370",
+      "size": 1577
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_05_Student_Direct_emb_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_05_Student_Direct_emb_cohort.joblib",
+      "git_blob_sha1": "05d88676efa38f08edfff64c8c79c21852e2be8c",
+      "size": 3665
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_05_Student_Direct_emb_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_05_Student_Direct_emb_lca.joblib",
+      "git_blob_sha1": "24290d9115f6800ac254b247a95feb239eb52517",
+      "size": 3085
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_05_Student_KD_emb_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_05_Student_KD_emb_cohort.joblib",
+      "git_blob_sha1": "b79447c4f41dd86878a4f7d4ca322b3e0813745c",
+      "size": 3665
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_05_Student_KD_emb_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_05_Student_KD_emb_lca.joblib",
+      "git_blob_sha1": "a2e173b843d60058a3d8dd1971e572412177d362",
+      "size": 3085
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_05_Teacher_emb_cohort.joblib",
+      "rel_path": "FK_v36/readouts/fold_05_Teacher_emb_cohort.joblib",
+      "git_blob_sha1": "da616934872bc42ae588007dc4d64d3920b53eb1",
+      "size": 4433
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/readouts/fold_05_Teacher_emb_lca.joblib",
+      "rel_path": "FK_v36/readouts/fold_05_Teacher_emb_lca.joblib",
+      "git_blob_sha1": "e5506f04c6e72f18979bc7b05b9fc72685e50afa",
+      "size": 3757
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/scalers/fold_01.npz",
+      "rel_path": "FK_v36/scalers/fold_01.npz",
+      "git_blob_sha1": "4efbe1ffea1c8d1a0c35121a137c61d7c7a69c87",
+      "size": 3250
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/scalers/fold_02.npz",
+      "rel_path": "FK_v36/scalers/fold_02.npz",
+      "git_blob_sha1": "61d9dc0c33000f4c83cc60013187545ac6e7cabe",
+      "size": 3249
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/scalers/fold_03.npz",
+      "rel_path": "FK_v36/scalers/fold_03.npz",
+      "git_blob_sha1": "6c32ffbafd096552a4f69b30cbb41ad501544cce",
+      "size": 3252
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/scalers/fold_04.npz",
+      "rel_path": "FK_v36/scalers/fold_04.npz",
+      "git_blob_sha1": "d95ff01c02a0b5e0e529b6212878b7fe72465d8a",
+      "size": 3250
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/scalers/fold_05.npz",
+      "rel_path": "FK_v36/scalers/fold_05.npz",
+      "git_blob_sha1": "68e3da85fc7ae56eb65cb346d501d4d22277316a",
+      "size": 3249
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_activity.csv",
+      "rel_path": "FK_v36/training_activity.csv",
+      "git_blob_sha1": "5f5e59b7f1805825ff890ed5b5b92bd7dee9bd8f",
+      "size": 639
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_01_Student_Direct.csv",
+      "rel_path": "FK_v36/training_history/fold_01_Student_Direct.csv",
+      "git_blob_sha1": "8d5b0021d78602db581cf956fd30033f6acf8b04",
+      "size": 8867
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_01_Student_Direct.json",
+      "rel_path": "FK_v36/training_history/fold_01_Student_Direct.json",
+      "git_blob_sha1": "d4b517974e857e111f288b9f4dfb8dd984d3c49b",
+      "size": 21438
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_01_Student_KD.csv",
+      "rel_path": "FK_v36/training_history/fold_01_Student_KD.csv",
+      "git_blob_sha1": "8cba1220890fec359a1b14f669e4ce865a6d8877",
+      "size": 21156
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_01_Student_KD.json",
+      "rel_path": "FK_v36/training_history/fold_01_Student_KD.json",
+      "git_blob_sha1": "df5579ef2f786b55d939026a0e8246d0f422e4d6",
+      "size": 53616
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_01_Teacher.csv",
+      "rel_path": "FK_v36/training_history/fold_01_Teacher.csv",
+      "git_blob_sha1": "94a0b1837d528c327618c057424ddf7ae52654ae",
+      "size": 7638
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_01_Teacher.json",
+      "rel_path": "FK_v36/training_history/fold_01_Teacher.json",
+      "git_blob_sha1": "443ea0768bad56736beffca0ec116ce1b149faed",
+      "size": 18367
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_02_Student_Direct.csv",
+      "rel_path": "FK_v36/training_history/fold_02_Student_Direct.csv",
+      "git_blob_sha1": "6da17ac5d57507ae7045287b71b771a6289e54a4",
+      "size": 13912
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_02_Student_Direct.json",
+      "rel_path": "FK_v36/training_history/fold_02_Student_Direct.json",
+      "git_blob_sha1": "df4f37c1565c637fc781633cf16bf0302c11213b",
+      "size": 33850
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_02_Student_KD.csv",
+      "rel_path": "FK_v36/training_history/fold_02_Student_KD.csv",
+      "git_blob_sha1": "97bc0382ee9be33a1b233a13e3e77a932893ca1f",
+      "size": 13523
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_02_Student_KD.json",
+      "rel_path": "FK_v36/training_history/fold_02_Student_KD.json",
+      "git_blob_sha1": "5822b40d0b4eb9e7a6d2a5ca0c8860572501bed2",
+      "size": 33983
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_02_Teacher.csv",
+      "rel_path": "FK_v36/training_history/fold_02_Teacher.csv",
+      "git_blob_sha1": "2a78a5aadbc9720f5a127f346ba2ed03add59d06",
+      "size": 6951
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_02_Teacher.json",
+      "rel_path": "FK_v36/training_history/fold_02_Teacher.json",
+      "git_blob_sha1": "91e04f1ca029c5f3545beb0e227cb0a8d5cc68be",
+      "size": 16757
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_03_Student_Direct.csv",
+      "rel_path": "FK_v36/training_history/fold_03_Student_Direct.csv",
+      "git_blob_sha1": "98691d3127c8292975291eec952062e00320a6d9",
+      "size": 7980
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_03_Student_Direct.json",
+      "rel_path": "FK_v36/training_history/fold_03_Student_Direct.json",
+      "git_blob_sha1": "a894ab33928c08635cbbed1115e52c5b4270b00a",
+      "size": 19323
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_03_Student_KD.csv",
+      "rel_path": "FK_v36/training_history/fold_03_Student_KD.csv",
+      "git_blob_sha1": "70f0b38f61debcd92a1498e23ec0a57eb94a08aa",
+      "size": 14487
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_03_Student_KD.json",
+      "rel_path": "FK_v36/training_history/fold_03_Student_KD.json",
+      "git_blob_sha1": "2915925bc09b3498cb1d0503f86d975e611f16b2",
+      "size": 36547
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_03_Teacher.csv",
+      "rel_path": "FK_v36/training_history/fold_03_Teacher.csv",
+      "git_blob_sha1": "8adcad28b016ebc1c84622e574e86ebb3fbb9a33",
+      "size": 8652
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_03_Teacher.json",
+      "rel_path": "FK_v36/training_history/fold_03_Teacher.json",
+      "git_blob_sha1": "87f2947e07af63a0d6fea0d90c1678a5cbd7defb",
+      "size": 20916
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_04_Student_Direct.csv",
+      "rel_path": "FK_v36/training_history/fold_04_Student_Direct.csv",
+      "git_blob_sha1": "5a92b3640a5d8ccc9188a01d3d1c42ea6f36648c",
+      "size": 6921
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_04_Student_Direct.json",
+      "rel_path": "FK_v36/training_history/fold_04_Student_Direct.json",
+      "git_blob_sha1": "5ba1b1c3fa34982dee741a1fb263c46c92e8f964",
+      "size": 16729
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_04_Student_KD.csv",
+      "rel_path": "FK_v36/training_history/fold_04_Student_KD.csv",
+      "git_blob_sha1": "426de28be29f42b6e93a6930a4b15a5225ddaac4",
+      "size": 23987
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_04_Student_KD.json",
+      "rel_path": "FK_v36/training_history/fold_04_Student_KD.json",
+      "git_blob_sha1": "2c2481687c25a1059fc6d5a9dabe73f04b33e277",
+      "size": 61247
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_04_Teacher.csv",
+      "rel_path": "FK_v36/training_history/fold_04_Teacher.csv",
+      "git_blob_sha1": "a36544814f8d9cbc391f56999c0aa6c31256f247",
+      "size": 5670
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_04_Teacher.json",
+      "rel_path": "FK_v36/training_history/fold_04_Teacher.json",
+      "git_blob_sha1": "9cb23533760132751d8f038c434028108e953494",
+      "size": 13636
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_05_Student_Direct.csv",
+      "rel_path": "FK_v36/training_history/fold_05_Student_Direct.csv",
+      "git_blob_sha1": "b77fca6c1f2165a858ff7f71845e3d46733ea206",
+      "size": 5199
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_05_Student_Direct.json",
+      "rel_path": "FK_v36/training_history/fold_05_Student_Direct.json",
+      "git_blob_sha1": "d55801983229cfdb72a15c13ec2313557332f3ac",
+      "size": 12549
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_05_Student_KD.csv",
+      "rel_path": "FK_v36/training_history/fold_05_Student_KD.csv",
+      "git_blob_sha1": "63d6d3971f60ead6d2614641ab6cf340759d0042",
+      "size": 17972
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_05_Student_KD.json",
+      "rel_path": "FK_v36/training_history/fold_05_Student_KD.json",
+      "git_blob_sha1": "bb076f05202448cff1fdab7ac5f6d7b956cc0254",
+      "size": 45632
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_05_Teacher.csv",
+      "rel_path": "FK_v36/training_history/fold_05_Teacher.csv",
+      "git_blob_sha1": "ebbc3163f5dfc37f35ddf42d032088dd83db2eed",
+      "size": 6725
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/training_history/fold_05_Teacher.json",
+      "rel_path": "FK_v36/training_history/fold_05_Teacher.json",
+      "git_blob_sha1": "0fd34f7345b552092e00d0d560ca702c016d35c6",
+      "size": 16226
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/trial_manifest.csv",
+      "rel_path": "FK_v36/trial_manifest.csv",
+      "git_blob_sha1": "853b0c8d797394ffd904eb122aff8ed2918dc7e0",
+      "size": 39079
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/v3_cohort_probe.csv",
+      "rel_path": "FK_v36/v3_cohort_probe.csv",
+      "git_blob_sha1": "3ce7e6fe72302ccf34cb49674f3a39e4039e82ee",
+      "size": 6619
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/v3_dense_summary.csv",
+      "rel_path": "FK_v36/v3_dense_summary.csv",
+      "git_blob_sha1": "49193fe41940fe25360fe782f616fe286679494c",
+      "size": 1685
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/v3_dense_trial_metrics.csv",
+      "rel_path": "FK_v36/v3_dense_trial_metrics.csv",
+      "git_blob_sha1": "88b9b88521adc0900cc74cdbb7d3586d10dcc7cd",
+      "size": 225304
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/v3_distill_summary.png",
+      "rel_path": "FK_v36/v3_distill_summary.png",
+      "git_blob_sha1": "eb0fa8efde0004c4116cc7155d16d5496e6e1480",
+      "size": 176957
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/v3_hybrid_readout_summary.csv",
+      "rel_path": "FK_v36/v3_hybrid_readout_summary.csv",
+      "git_blob_sha1": "8eabb6fe63c68ec274dc9a8a037fb22d46105295",
+      "size": 408
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/v3_lca_predictions.csv",
+      "rel_path": "FK_v36/v3_lca_predictions.csv",
+      "git_blob_sha1": "ccd15b13cc2d8871acfdf904c934d96169ba7358",
+      "size": 24151
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/v3_trial_predictions.csv",
+      "rel_path": "FK_v36/v3_trial_predictions.csv",
+      "git_blob_sha1": "3a91854813f0a576d4e9791a6ba8c079648aa157",
+      "size": 612674
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/FK_v36/v3_trial_summary.csv",
+      "rel_path": "FK_v36/v3_trial_summary.csv",
+      "git_blob_sha1": "24e9985fe2ee7649bb20f6789f1728e66dc5525d",
+      "size": 3789
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/TWO_VARIANTS_COMPLETED.json",
+      "rel_path": "TWO_VARIANTS_COMPLETED.json",
+      "git_blob_sha1": "748c8f113dd4685ba55425b8ad61dc1e04a9fa8a",
+      "size": 1119
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/COMPLETED.json",
+      "rel_path": "V35_ref/COMPLETED.json",
+      "git_blob_sha1": "95091bf98c3aa5e799688227ca0c3aefff9e360b",
+      "size": 247
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/artifact_manifest.json",
+      "rel_path": "V35_ref/artifact_manifest.json",
+      "git_blob_sha1": "a3d430d2a5147b8c63e4b87338be2adc12d64a7b",
+      "size": 25742
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/best_epochs.csv",
+      "rel_path": "V35_ref/best_epochs.csv",
+      "git_blob_sha1": "f07b2d431e20d4215f5c836ab16c38488f831a71",
+      "size": 779
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/calibration_parameters.npz",
+      "rel_path": "V35_ref/calibration_parameters.npz",
+      "git_blob_sha1": "2d1202c91f801c1b3be7f4eddf3308a66e68c3ad",
+      "size": 3401
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/comparison_protocol.json",
+      "rel_path": "V35_ref/comparison_protocol.json",
+      "git_blob_sha1": "2e59e5d236d26b00f9e4109fe6509506ee127974",
+      "size": 649864
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/diagnostics/fold_01_V35_ref_clean_fit_val.csv",
+      "rel_path": "V35_ref/diagnostics/fold_01_V35_ref_clean_fit_val.csv",
+      "git_blob_sha1": "41cd57696cae7f58fc40e59c8d0eac4f89a76000",
+      "size": 5426
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/diagnostics/fold_02_V35_ref_clean_fit_val.csv",
+      "rel_path": "V35_ref/diagnostics/fold_02_V35_ref_clean_fit_val.csv",
+      "git_blob_sha1": "0507285f289bd59246206252a8d765677a25c93f",
+      "size": 5583
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/diagnostics/fold_03_V35_ref_clean_fit_val.csv",
+      "rel_path": "V35_ref/diagnostics/fold_03_V35_ref_clean_fit_val.csv",
+      "git_blob_sha1": "943abad00a3ff5dfa563de4753461fa89cbb9ac7",
+      "size": 5599
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/diagnostics/fold_04_V35_ref_clean_fit_val.csv",
+      "rel_path": "V35_ref/diagnostics/fold_04_V35_ref_clean_fit_val.csv",
+      "git_blob_sha1": "bae7de7c356d6bffcf0ad1522c63a2f4e7e2b0f1",
+      "size": 5558
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/diagnostics/fold_05_V35_ref_clean_fit_val.csv",
+      "rel_path": "V35_ref/diagnostics/fold_05_V35_ref_clean_fit_val.csv",
+      "git_blob_sha1": "7f72804ec6766e22a2a9ba38b86e8ea52c489b5b",
+      "size": 5404
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/environment_records/4c62dacf629413bf34bb3ec7669debf9680024714fdc48557d8436889ad44800.json",
+      "rel_path": "V35_ref/environment_records/4c62dacf629413bf34bb3ec7669debf9680024714fdc48557d8436889ad44800.json",
+      "git_blob_sha1": "085081a8df2b15394f97a80a05e766df8b8c7cb1",
+      "size": 311
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/executed_sources.json",
+      "rel_path": "V35_ref/executed_sources.json",
+      "git_blob_sha1": "dfb90ff8dfd9bc3cdfbeb837f04f9f41a539f876",
+      "size": 89308
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/experiment_manifest.json",
+      "rel_path": "V35_ref/experiment_manifest.json",
+      "git_blob_sha1": "9ad22787f82d59a8dc737cd8d00e9ac2bf7494a8",
+      "size": 358525
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/fold_01.pt",
+      "rel_path": "V35_ref/fold_01.pt",
+      "git_blob_sha1": "001209560beda56f6794471a3042f95864018745",
+      "size": 502327
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/fold_02.pt",
+      "rel_path": "V35_ref/fold_02.pt",
+      "git_blob_sha1": "3315eaecafa2261e25f9a337d48ba03f0910a569",
+      "size": 502583
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/fold_03.pt",
+      "rel_path": "V35_ref/fold_03.pt",
+      "git_blob_sha1": "d8d1cbcecea14e22d5993439f685e98b1ec4d626",
+      "size": 497783
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/fold_04.pt",
+      "rel_path": "V35_ref/fold_04.pt",
+      "git_blob_sha1": "e53319f0356a9b7f2b6d1bc8ef7964d3b16ee2f2",
+      "size": 487863
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/fold_05.pt",
+      "rel_path": "V35_ref/fold_05.pt",
+      "git_blob_sha1": "7ba81479e26281403cb8fa60d9d144df0030ab1f",
+      "size": 491447
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/fold_assignments.csv",
+      "rel_path": "V35_ref/fold_assignments.csv",
+      "git_blob_sha1": "d1bdfdf35f2d912e7072d632d78c8c4ead59b3ea",
+      "size": 69074
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/fold_splits.json",
+      "rel_path": "V35_ref/fold_splits.json",
+      "git_blob_sha1": "fc6972b32b5756d2b71e8b4eecfce6af8e25e381",
+      "size": 73948
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/frame_predictions/fold_01_Student_Direct.npz",
+      "rel_path": "V35_ref/frame_predictions/fold_01_Student_Direct.npz",
+      "git_blob_sha1": "ebec5e9dfc89c937193c0e923754f0cc255ec205",
+      "size": 655239
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/frame_predictions/fold_01_Student_KD.npz",
+      "rel_path": "V35_ref/frame_predictions/fold_01_Student_KD.npz",
+      "git_blob_sha1": "9513ee48f8520a868412712432b3c4a0a3c38f80",
+      "size": 644538
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/frame_predictions/fold_01_Teacher.npz",
+      "rel_path": "V35_ref/frame_predictions/fold_01_Teacher.npz",
+      "git_blob_sha1": "4eb055d206097d66e292c24ca729bb0b5802b1ab",
+      "size": 659330
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/frame_predictions/fold_02_Student_Direct.npz",
+      "rel_path": "V35_ref/frame_predictions/fold_02_Student_Direct.npz",
+      "git_blob_sha1": "6630e240d035731d4b6463b61e59fcbb9f4dcc7e",
+      "size": 509636
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/frame_predictions/fold_02_Student_KD.npz",
+      "rel_path": "V35_ref/frame_predictions/fold_02_Student_KD.npz",
+      "git_blob_sha1": "123c0980732f9e39d6b6070526f55b186c571227",
+      "size": 504603
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/frame_predictions/fold_02_Teacher.npz",
+      "rel_path": "V35_ref/frame_predictions/fold_02_Teacher.npz",
+      "git_blob_sha1": "d8a8b8604ad5f89509c9bb4b5b3f807599cdc758",
+      "size": 516685
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/frame_predictions/fold_03_Student_Direct.npz",
+      "rel_path": "V35_ref/frame_predictions/fold_03_Student_Direct.npz",
+      "git_blob_sha1": "0a4539890b8acb836cb954dd4d507ce47afe562d",
+      "size": 454038
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/frame_predictions/fold_03_Student_KD.npz",
+      "rel_path": "V35_ref/frame_predictions/fold_03_Student_KD.npz",
+      "git_blob_sha1": "7338deb99658cc2825b3ae3cbebfd763f32327d6",
+      "size": 446493
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/frame_predictions/fold_03_Teacher.npz",
+      "rel_path": "V35_ref/frame_predictions/fold_03_Teacher.npz",
+      "git_blob_sha1": "2ac15e3ae133099adfce283f779062e27521ae8b",
+      "size": 456184
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/frame_predictions/fold_04_Student_Direct.npz",
+      "rel_path": "V35_ref/frame_predictions/fold_04_Student_Direct.npz",
+      "git_blob_sha1": "3c0fa8aaf19861836b8b3efaab5c72b83a7abd08",
+      "size": 669702
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/frame_predictions/fold_04_Student_KD.npz",
+      "rel_path": "V35_ref/frame_predictions/fold_04_Student_KD.npz",
+      "git_blob_sha1": "da58d7362e86a501c9123c15ae3ff2512fc8c683",
+      "size": 663707
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/frame_predictions/fold_04_Teacher.npz",
+      "rel_path": "V35_ref/frame_predictions/fold_04_Teacher.npz",
+      "git_blob_sha1": "f432d3315f42b5a18915f4fd2c3be2dc12f99725",
+      "size": 674093
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/frame_predictions/fold_05_Student_Direct.npz",
+      "rel_path": "V35_ref/frame_predictions/fold_05_Student_Direct.npz",
+      "git_blob_sha1": "5034a5c07ffcfe2318678ab3efc1f2cac8ad53c3",
+      "size": 501391
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/frame_predictions/fold_05_Student_KD.npz",
+      "rel_path": "V35_ref/frame_predictions/fold_05_Student_KD.npz",
+      "git_blob_sha1": "838e20992c1e5800b9298b48058e5fec5ea7e86d",
+      "size": 496330
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/frame_predictions/fold_05_Teacher.npz",
+      "rel_path": "V35_ref/frame_predictions/fold_05_Teacher.npz",
+      "git_blob_sha1": "18b019c76b1e19d6db1dfbfebb08e5378c1d3911",
+      "size": 506633
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/physical_predictions/fold_01_Student_Direct.csv",
+      "rel_path": "V35_ref/physical_predictions/fold_01_Student_Direct.csv",
+      "git_blob_sha1": "64ac9a6c4910d5edc525d9948bccbd43914d50bc",
+      "size": 50273
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/physical_predictions/fold_01_Student_KD.csv",
+      "rel_path": "V35_ref/physical_predictions/fold_01_Student_KD.csv",
+      "git_blob_sha1": "ea83e64a0349ccfcf8e569f775190e5c381db05a",
+      "size": 49695
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/physical_predictions/fold_01_Teacher.csv",
+      "rel_path": "V35_ref/physical_predictions/fold_01_Teacher.csv",
+      "git_blob_sha1": "59808b691e50820d1345bcd2e7c126f71c033b6a",
+      "size": 49097
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/physical_predictions/fold_02_Student_Direct.csv",
+      "rel_path": "V35_ref/physical_predictions/fold_02_Student_Direct.csv",
+      "git_blob_sha1": "17399e388bbfbd69c3695ef6532c9d92ca3a98e8",
+      "size": 49218
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/physical_predictions/fold_02_Student_KD.csv",
+      "rel_path": "V35_ref/physical_predictions/fold_02_Student_KD.csv",
+      "git_blob_sha1": "a14ceaca1c06a8b868f39bc5304644ecbb908ab0",
+      "size": 48586
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/physical_predictions/fold_02_Teacher.csv",
+      "rel_path": "V35_ref/physical_predictions/fold_02_Teacher.csv",
+      "git_blob_sha1": "927b5063b26569caebbcc1a402bcfb9a42a45765",
+      "size": 48030
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/physical_predictions/fold_03_Student_Direct.csv",
+      "rel_path": "V35_ref/physical_predictions/fold_03_Student_Direct.csv",
+      "git_blob_sha1": "a683d3388ed9da5275bee3c2a7000135f553570b",
+      "size": 47503
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/physical_predictions/fold_03_Student_KD.csv",
+      "rel_path": "V35_ref/physical_predictions/fold_03_Student_KD.csv",
+      "git_blob_sha1": "56e85641c1fb978704d6b3cb7d07f9c636d076b0",
+      "size": 47005
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/physical_predictions/fold_03_Teacher.csv",
+      "rel_path": "V35_ref/physical_predictions/fold_03_Teacher.csv",
+      "git_blob_sha1": "301c100bfe669cee37a4dc57b540e960db84c8b1",
+      "size": 46428
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/physical_predictions/fold_04_Student_Direct.csv",
+      "rel_path": "V35_ref/physical_predictions/fold_04_Student_Direct.csv",
+      "git_blob_sha1": "ee4e4323357bb6b048d313d9170bd8ea78bbcefc",
+      "size": 47409
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/physical_predictions/fold_04_Student_KD.csv",
+      "rel_path": "V35_ref/physical_predictions/fold_04_Student_KD.csv",
+      "git_blob_sha1": "5f4feed1f2d0e2a5503dc33d6e0b4f0f6f4e7e26",
+      "size": 46891
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/physical_predictions/fold_04_Teacher.csv",
+      "rel_path": "V35_ref/physical_predictions/fold_04_Teacher.csv",
+      "git_blob_sha1": "febd371c1f16865cc3f29480a8790bdec9e0cf42",
+      "size": 46364
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/physical_predictions/fold_05_Student_Direct.csv",
+      "rel_path": "V35_ref/physical_predictions/fold_05_Student_Direct.csv",
+      "git_blob_sha1": "5f3df28570d8caec6a6f843ac5e90519eaa59240",
+      "size": 50265
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/physical_predictions/fold_05_Student_KD.csv",
+      "rel_path": "V35_ref/physical_predictions/fold_05_Student_KD.csv",
+      "git_blob_sha1": "ee1579226c0538ece4516f1bc970fca158f699ba",
+      "size": 49819
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/physical_predictions/fold_05_Teacher.csv",
+      "rel_path": "V35_ref/physical_predictions/fold_05_Teacher.csv",
+      "git_blob_sha1": "4164d13d2db55cbc2ed9ca6787c4b00d1d292a1b",
+      "size": 49240
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/physical_readout_predictions.csv",
+      "rel_path": "V35_ref/physical_readout_predictions.csv",
+      "git_blob_sha1": "04b704f38f4532dfea396b7bcfeb111638cb950d",
+      "size": 694375
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/physical_readout_summary.csv",
+      "rel_path": "V35_ref/physical_readout_summary.csv",
+      "git_blob_sha1": "7bb1b29aa09ad3b205d85c9087126e9a7096bb31",
+      "size": 13712
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/raw_source_manifest.json",
+      "rel_path": "V35_ref/raw_source_manifest.json",
+      "git_blob_sha1": "2928c31a7e7254a16e1f1f8c312797ba02b5ad44",
+      "size": 2743
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_01_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_01_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "git_blob_sha1": "6c3119497cbf92794f84d1eb684270091a19430a",
+      "size": 4257
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_01_Hybrid_Direct_plus_Phys_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_01_Hybrid_Direct_plus_Phys_lca.joblib",
+      "git_blob_sha1": "845cc240db7e82a75ff6a008dc46e78099d92299",
+      "size": 3593
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_01_Hybrid_KD_plus_Phys_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_01_Hybrid_KD_plus_Phys_cohort.joblib",
+      "git_blob_sha1": "78e8b8866d89578dd002beca3ad40362f34bc115",
+      "size": 4257
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_01_Hybrid_KD_plus_Phys_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_01_Hybrid_KD_plus_Phys_lca.joblib",
+      "git_blob_sha1": "d237ee158288ac0b69da27fcdd90380e7fb79fa6",
+      "size": 3593
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_01_InFold_Ridge_Phys_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_01_InFold_Ridge_Phys_cohort.joblib",
+      "git_blob_sha1": "c4022bd1332c9e6e59efce57a5ce7676f2f2cc14",
+      "size": 1953
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_01_InFold_Ridge_Phys_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_01_InFold_Ridge_Phys_lca.joblib",
+      "git_blob_sha1": "d1208db2ed534919d328a011d453554fb63403cf",
+      "size": 1577
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_01_Student_Direct_emb_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_01_Student_Direct_emb_cohort.joblib",
+      "git_blob_sha1": "8d1886db7eef26e1c6d711c2865b5d531ebf3357",
+      "size": 3665
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_01_Student_Direct_emb_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_01_Student_Direct_emb_lca.joblib",
+      "git_blob_sha1": "7053e62087516e700c3e60325a8087e7c0357ab5",
+      "size": 3085
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_01_Student_KD_emb_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_01_Student_KD_emb_cohort.joblib",
+      "git_blob_sha1": "6c915d91973b9923b58c99d7b2a230ed8c2631b1",
+      "size": 3665
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_01_Student_KD_emb_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_01_Student_KD_emb_lca.joblib",
+      "git_blob_sha1": "e151c1e2d899f37a49ec5dae523eddee68791dd6",
+      "size": 3085
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_01_Teacher_emb_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_01_Teacher_emb_cohort.joblib",
+      "git_blob_sha1": "0a8c7b4847ee730db9028b55319647f003816dbf",
+      "size": 4433
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_01_Teacher_emb_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_01_Teacher_emb_lca.joblib",
+      "git_blob_sha1": "cc318a867d19b13181193187928e9140a5c35427",
+      "size": 3757
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_02_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_02_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "git_blob_sha1": "1c9b6056796fe78ec3960f1c9e273c26b8428cab",
+      "size": 4257
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_02_Hybrid_Direct_plus_Phys_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_02_Hybrid_Direct_plus_Phys_lca.joblib",
+      "git_blob_sha1": "2136fb354dbfcc2fc58660e73430039fb631bc2f",
+      "size": 3593
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_02_Hybrid_KD_plus_Phys_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_02_Hybrid_KD_plus_Phys_cohort.joblib",
+      "git_blob_sha1": "b2eba4561e81924b807c70ce924ac1b45a8a6afa",
+      "size": 4257
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_02_Hybrid_KD_plus_Phys_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_02_Hybrid_KD_plus_Phys_lca.joblib",
+      "git_blob_sha1": "40716e89133b992a9ee7ceabd09b3287ceb2bb53",
+      "size": 3593
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_02_InFold_Ridge_Phys_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_02_InFold_Ridge_Phys_cohort.joblib",
+      "git_blob_sha1": "356fd2b227bfc29595b610fcc9bfd691f028f100",
+      "size": 1953
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_02_InFold_Ridge_Phys_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_02_InFold_Ridge_Phys_lca.joblib",
+      "git_blob_sha1": "31bc3ac3fc830ff81df426dc049807cf6d02af33",
+      "size": 1577
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_02_Student_Direct_emb_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_02_Student_Direct_emb_cohort.joblib",
+      "git_blob_sha1": "d8c4549d38a3883a51f2b1233016599ed83ffcb7",
+      "size": 3665
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_02_Student_Direct_emb_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_02_Student_Direct_emb_lca.joblib",
+      "git_blob_sha1": "427ddcd267ab42b091882bab651fb571339bffdc",
+      "size": 3085
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_02_Student_KD_emb_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_02_Student_KD_emb_cohort.joblib",
+      "git_blob_sha1": "a6f7f45689b94099d18e6c15b4d5d3b809f5084e",
+      "size": 3665
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_02_Student_KD_emb_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_02_Student_KD_emb_lca.joblib",
+      "git_blob_sha1": "8c76849364c0374a59b315eb7f30a699a4fd27b6",
+      "size": 3085
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_02_Teacher_emb_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_02_Teacher_emb_cohort.joblib",
+      "git_blob_sha1": "549d237065f026e8d386f74179f04401fc239ecb",
+      "size": 4433
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_02_Teacher_emb_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_02_Teacher_emb_lca.joblib",
+      "git_blob_sha1": "f72057f9e672a9b72b23f1648c94ced2e4f35770",
+      "size": 3757
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_03_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_03_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "git_blob_sha1": "78d09f986ea7ebb2a5f2ebb984e1536a7b7d4ee7",
+      "size": 4257
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_03_Hybrid_Direct_plus_Phys_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_03_Hybrid_Direct_plus_Phys_lca.joblib",
+      "git_blob_sha1": "4ad85c9fcefb32bd98c60922987237d9e3caacc4",
+      "size": 3593
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_03_Hybrid_KD_plus_Phys_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_03_Hybrid_KD_plus_Phys_cohort.joblib",
+      "git_blob_sha1": "719a55d80e9cf2938ab5b97146b5270d7dfe78cb",
+      "size": 4257
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_03_Hybrid_KD_plus_Phys_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_03_Hybrid_KD_plus_Phys_lca.joblib",
+      "git_blob_sha1": "3dd19a09a1bacd5453766455901b098fef57755a",
+      "size": 3593
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_03_InFold_Ridge_Phys_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_03_InFold_Ridge_Phys_cohort.joblib",
+      "git_blob_sha1": "4e493e60f1cb44d5cfe85dcb5c8addaa7bf7657d",
+      "size": 1953
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_03_InFold_Ridge_Phys_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_03_InFold_Ridge_Phys_lca.joblib",
+      "git_blob_sha1": "b29ab0713351103381157d7f7a34ac33ca59a922",
+      "size": 1577
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_03_Student_Direct_emb_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_03_Student_Direct_emb_cohort.joblib",
+      "git_blob_sha1": "22816d74e36d8fffa44043002f79e37f8aafe056",
+      "size": 3665
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_03_Student_Direct_emb_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_03_Student_Direct_emb_lca.joblib",
+      "git_blob_sha1": "1d85592828bfcbd018b255c189ce75d32775aa0b",
+      "size": 3085
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_03_Student_KD_emb_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_03_Student_KD_emb_cohort.joblib",
+      "git_blob_sha1": "b8325ef53235473df99101ccd43433af1ea5bad4",
+      "size": 3665
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_03_Student_KD_emb_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_03_Student_KD_emb_lca.joblib",
+      "git_blob_sha1": "a2900d22186278b725ae46193958e7042146a005",
+      "size": 3085
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_03_Teacher_emb_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_03_Teacher_emb_cohort.joblib",
+      "git_blob_sha1": "518e0bac8342adfd38c27d575f778adcee35e449",
+      "size": 4433
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_03_Teacher_emb_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_03_Teacher_emb_lca.joblib",
+      "git_blob_sha1": "97eea48f3140c585b9535b112521972a88d0ffff",
+      "size": 3757
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_04_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_04_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "git_blob_sha1": "2845145c40dc3729830dafe36f8b7994dc2ddf0d",
+      "size": 4257
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_04_Hybrid_Direct_plus_Phys_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_04_Hybrid_Direct_plus_Phys_lca.joblib",
+      "git_blob_sha1": "54c188a64493050d20611e1a4a796bae066b95c7",
+      "size": 3593
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_04_Hybrid_KD_plus_Phys_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_04_Hybrid_KD_plus_Phys_cohort.joblib",
+      "git_blob_sha1": "08091d089aef9c8a81febe160ce2f1ef04feadb7",
+      "size": 4257
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_04_Hybrid_KD_plus_Phys_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_04_Hybrid_KD_plus_Phys_lca.joblib",
+      "git_blob_sha1": "f4143fbb88a85dbeeede6b54c0937f6c0dd8fca4",
+      "size": 3593
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_04_InFold_Ridge_Phys_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_04_InFold_Ridge_Phys_cohort.joblib",
+      "git_blob_sha1": "469561832f9cb4ad45cddb044634ff4ad56fa575",
+      "size": 1953
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_04_InFold_Ridge_Phys_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_04_InFold_Ridge_Phys_lca.joblib",
+      "git_blob_sha1": "956609cbc928f005688e413bac3915724e9f34b8",
+      "size": 1577
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_04_Student_Direct_emb_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_04_Student_Direct_emb_cohort.joblib",
+      "git_blob_sha1": "33afbc2146cd2405dcdf42defd7f4a8e1d6ff1d7",
+      "size": 3665
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_04_Student_Direct_emb_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_04_Student_Direct_emb_lca.joblib",
+      "git_blob_sha1": "3c97b96a50b2b4db62becbfa7326761986bc3ca1",
+      "size": 3085
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_04_Student_KD_emb_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_04_Student_KD_emb_cohort.joblib",
+      "git_blob_sha1": "f71b9facd8a3315c806d5199b255894efc7f6547",
+      "size": 3665
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_04_Student_KD_emb_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_04_Student_KD_emb_lca.joblib",
+      "git_blob_sha1": "7d3e9e3bf8e8976ae366257486382e0660544971",
+      "size": 3085
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_04_Teacher_emb_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_04_Teacher_emb_cohort.joblib",
+      "git_blob_sha1": "02072f07338d9223b171e97288a0d1eee419202b",
+      "size": 4433
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_04_Teacher_emb_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_04_Teacher_emb_lca.joblib",
+      "git_blob_sha1": "3635f80241fc6a19ea2c11e43edada658718b5e7",
+      "size": 3757
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_05_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_05_Hybrid_Direct_plus_Phys_cohort.joblib",
+      "git_blob_sha1": "a8b317b396dab8727815df996ab925ac1d0cb1fd",
+      "size": 4257
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_05_Hybrid_Direct_plus_Phys_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_05_Hybrid_Direct_plus_Phys_lca.joblib",
+      "git_blob_sha1": "7e17fb616d308625cca82704192095f1608e7237",
+      "size": 3593
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_05_Hybrid_KD_plus_Phys_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_05_Hybrid_KD_plus_Phys_cohort.joblib",
+      "git_blob_sha1": "c553949c36c0603024b049469cbf30072ecf81ac",
+      "size": 4257
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_05_Hybrid_KD_plus_Phys_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_05_Hybrid_KD_plus_Phys_lca.joblib",
+      "git_blob_sha1": "c2a6e01fb289e7d7c76e4777afa35f7b2f7430e5",
+      "size": 3593
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_05_InFold_Ridge_Phys_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_05_InFold_Ridge_Phys_cohort.joblib",
+      "git_blob_sha1": "534ec4044ce955085ce1ad1271a11005e93d00e6",
+      "size": 1953
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_05_InFold_Ridge_Phys_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_05_InFold_Ridge_Phys_lca.joblib",
+      "git_blob_sha1": "79d70deffc64a362302af450f6ce1f084f6f8370",
+      "size": 1577
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_05_Student_Direct_emb_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_05_Student_Direct_emb_cohort.joblib",
+      "git_blob_sha1": "05d88676efa38f08edfff64c8c79c21852e2be8c",
+      "size": 3665
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_05_Student_Direct_emb_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_05_Student_Direct_emb_lca.joblib",
+      "git_blob_sha1": "24290d9115f6800ac254b247a95feb239eb52517",
+      "size": 3085
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_05_Student_KD_emb_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_05_Student_KD_emb_cohort.joblib",
+      "git_blob_sha1": "583f32eecfda49669cffdb5b126a17ef877c9886",
+      "size": 3665
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_05_Student_KD_emb_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_05_Student_KD_emb_lca.joblib",
+      "git_blob_sha1": "e695bb3866fb2726b1b7bfb9d17256219468ea76",
+      "size": 3085
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_05_Teacher_emb_cohort.joblib",
+      "rel_path": "V35_ref/readouts/fold_05_Teacher_emb_cohort.joblib",
+      "git_blob_sha1": "da616934872bc42ae588007dc4d64d3920b53eb1",
+      "size": 4433
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/readouts/fold_05_Teacher_emb_lca.joblib",
+      "rel_path": "V35_ref/readouts/fold_05_Teacher_emb_lca.joblib",
+      "git_blob_sha1": "e5506f04c6e72f18979bc7b05b9fc72685e50afa",
+      "size": 3757
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/scalers/fold_01.npz",
+      "rel_path": "V35_ref/scalers/fold_01.npz",
+      "git_blob_sha1": "29289925b7677d46d22aa5cd7a297e48e734c6a6",
+      "size": 3180
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/scalers/fold_02.npz",
+      "rel_path": "V35_ref/scalers/fold_02.npz",
+      "git_blob_sha1": "f672333d4c90e4129ea469b73105fe52a6e77d41",
+      "size": 3179
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/scalers/fold_03.npz",
+      "rel_path": "V35_ref/scalers/fold_03.npz",
+      "git_blob_sha1": "5340499deec608f6812678fa14c946e85ab1b07e",
+      "size": 3182
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/scalers/fold_04.npz",
+      "rel_path": "V35_ref/scalers/fold_04.npz",
+      "git_blob_sha1": "bfb85674d6d5d4ab9d5fd5c2be28a3827863a866",
+      "size": 3180
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/scalers/fold_05.npz",
+      "rel_path": "V35_ref/scalers/fold_05.npz",
+      "git_blob_sha1": "dccb7cdad93121f397171dee9fc88d8ce9596b1a",
+      "size": 3179
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_activity.csv",
+      "rel_path": "V35_ref/training_activity.csv",
+      "git_blob_sha1": "042105e01cd9f6224ac15e0eb138dd39cc3254b2",
+      "size": 619
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_01_Student_Direct.csv",
+      "rel_path": "V35_ref/training_history/fold_01_Student_Direct.csv",
+      "git_blob_sha1": "8d5b0021d78602db581cf956fd30033f6acf8b04",
+      "size": 8867
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_01_Student_Direct.json",
+      "rel_path": "V35_ref/training_history/fold_01_Student_Direct.json",
+      "git_blob_sha1": "d4b517974e857e111f288b9f4dfb8dd984d3c49b",
+      "size": 21438
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_01_Student_KD.csv",
+      "rel_path": "V35_ref/training_history/fold_01_Student_KD.csv",
+      "git_blob_sha1": "e8de9da3808f6e4c41fbbc82b121a52889e48ce7",
+      "size": 23814
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_01_Student_KD.json",
+      "rel_path": "V35_ref/training_history/fold_01_Student_KD.json",
+      "git_blob_sha1": "a914254c213897455558daa64809f355a5e04c24",
+      "size": 60725
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_01_Teacher.csv",
+      "rel_path": "V35_ref/training_history/fold_01_Teacher.csv",
+      "git_blob_sha1": "94a0b1837d528c327618c057424ddf7ae52654ae",
+      "size": 7638
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_01_Teacher.json",
+      "rel_path": "V35_ref/training_history/fold_01_Teacher.json",
+      "git_blob_sha1": "443ea0768bad56736beffca0ec116ce1b149faed",
+      "size": 18367
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_02_Student_Direct.csv",
+      "rel_path": "V35_ref/training_history/fold_02_Student_Direct.csv",
+      "git_blob_sha1": "6da17ac5d57507ae7045287b71b771a6289e54a4",
+      "size": 13912
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_02_Student_Direct.json",
+      "rel_path": "V35_ref/training_history/fold_02_Student_Direct.json",
+      "git_blob_sha1": "df4f37c1565c637fc781633cf16bf0302c11213b",
+      "size": 33850
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_02_Student_KD.csv",
+      "rel_path": "V35_ref/training_history/fold_02_Student_KD.csv",
+      "git_blob_sha1": "03dbe3854d0743c7f6b7c6e52d455bc049f24f44",
+      "size": 19076
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_02_Student_KD.json",
+      "rel_path": "V35_ref/training_history/fold_02_Student_KD.json",
+      "git_blob_sha1": "8c1a3f0577a27777b642d880ad033313c71a3afd",
+      "size": 48682
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_02_Teacher.csv",
+      "rel_path": "V35_ref/training_history/fold_02_Teacher.csv",
+      "git_blob_sha1": "2a78a5aadbc9720f5a127f346ba2ed03add59d06",
+      "size": 6951
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_02_Teacher.json",
+      "rel_path": "V35_ref/training_history/fold_02_Teacher.json",
+      "git_blob_sha1": "91e04f1ca029c5f3545beb0e227cb0a8d5cc68be",
+      "size": 16757
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_03_Student_Direct.csv",
+      "rel_path": "V35_ref/training_history/fold_03_Student_Direct.csv",
+      "git_blob_sha1": "98691d3127c8292975291eec952062e00320a6d9",
+      "size": 7980
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_03_Student_Direct.json",
+      "rel_path": "V35_ref/training_history/fold_03_Student_Direct.json",
+      "git_blob_sha1": "a894ab33928c08635cbbed1115e52c5b4270b00a",
+      "size": 19323
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_03_Student_KD.csv",
+      "rel_path": "V35_ref/training_history/fold_03_Student_KD.csv",
+      "git_blob_sha1": "0532e04eb107ed7659793d1bb0bdba8d22033767",
+      "size": 17413
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_03_Student_KD.json",
+      "rel_path": "V35_ref/training_history/fold_03_Student_KD.json",
+      "git_blob_sha1": "2c8f30303911a63c6f6447362fd331870afe53f0",
+      "size": 44364
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_03_Teacher.csv",
+      "rel_path": "V35_ref/training_history/fold_03_Teacher.csv",
+      "git_blob_sha1": "8adcad28b016ebc1c84622e574e86ebb3fbb9a33",
+      "size": 8652
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_03_Teacher.json",
+      "rel_path": "V35_ref/training_history/fold_03_Teacher.json",
+      "git_blob_sha1": "87f2947e07af63a0d6fea0d90c1678a5cbd7defb",
+      "size": 20916
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_04_Student_Direct.csv",
+      "rel_path": "V35_ref/training_history/fold_04_Student_Direct.csv",
+      "git_blob_sha1": "5a92b3640a5d8ccc9188a01d3d1c42ea6f36648c",
+      "size": 6921
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_04_Student_Direct.json",
+      "rel_path": "V35_ref/training_history/fold_04_Student_Direct.json",
+      "git_blob_sha1": "5ba1b1c3fa34982dee741a1fb263c46c92e8f964",
+      "size": 16729
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_04_Student_KD.csv",
+      "rel_path": "V35_ref/training_history/fold_04_Student_KD.csv",
+      "git_blob_sha1": "efdc6d4a54fcffb95aa15a4074b1f78cd8d4296a",
+      "size": 8706
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_04_Student_KD.json",
+      "rel_path": "V35_ref/training_history/fold_04_Student_KD.json",
+      "git_blob_sha1": "1fcfeecf60460850090a1f27acc68242a7ac9ab8",
+      "size": 21712
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_04_Teacher.csv",
+      "rel_path": "V35_ref/training_history/fold_04_Teacher.csv",
+      "git_blob_sha1": "a36544814f8d9cbc391f56999c0aa6c31256f247",
+      "size": 5670
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_04_Teacher.json",
+      "rel_path": "V35_ref/training_history/fold_04_Teacher.json",
+      "git_blob_sha1": "9cb23533760132751d8f038c434028108e953494",
+      "size": 13636
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_05_Student_Direct.csv",
+      "rel_path": "V35_ref/training_history/fold_05_Student_Direct.csv",
+      "git_blob_sha1": "b77fca6c1f2165a858ff7f71845e3d46733ea206",
+      "size": 5199
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_05_Student_Direct.json",
+      "rel_path": "V35_ref/training_history/fold_05_Student_Direct.json",
+      "git_blob_sha1": "d55801983229cfdb72a15c13ec2313557332f3ac",
+      "size": 12549
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_05_Student_KD.csv",
+      "rel_path": "V35_ref/training_history/fold_05_Student_KD.csv",
+      "git_blob_sha1": "17951967fa85240cc3550f7f2403a7e444b016ff",
+      "size": 14059
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_05_Student_KD.json",
+      "rel_path": "V35_ref/training_history/fold_05_Student_KD.json",
+      "git_blob_sha1": "5ca13039f8bfa1db4653daa142a8b166575c7d2e",
+      "size": 35697
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_05_Teacher.csv",
+      "rel_path": "V35_ref/training_history/fold_05_Teacher.csv",
+      "git_blob_sha1": "ebbc3163f5dfc37f35ddf42d032088dd83db2eed",
+      "size": 6725
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/training_history/fold_05_Teacher.json",
+      "rel_path": "V35_ref/training_history/fold_05_Teacher.json",
+      "git_blob_sha1": "0fd34f7345b552092e00d0d560ca702c016d35c6",
+      "size": 16226
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/trial_manifest.csv",
+      "rel_path": "V35_ref/trial_manifest.csv",
+      "git_blob_sha1": "853b0c8d797394ffd904eb122aff8ed2918dc7e0",
+      "size": 39079
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/v3_cohort_probe.csv",
+      "rel_path": "V35_ref/v3_cohort_probe.csv",
+      "git_blob_sha1": "de3b0fad9262793e17d948f29d7d45be7336648c",
+      "size": 6626
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/v3_dense_summary.csv",
+      "rel_path": "V35_ref/v3_dense_summary.csv",
+      "git_blob_sha1": "9501421bb39d775f380ab0618d4705e1c6bb0b46",
+      "size": 1689
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/v3_dense_trial_metrics.csv",
+      "rel_path": "V35_ref/v3_dense_trial_metrics.csv",
+      "git_blob_sha1": "eee532d800af41f99cf799d9feeac3ed695b95f6",
+      "size": 225236
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/v3_distill_summary.png",
+      "rel_path": "V35_ref/v3_distill_summary.png",
+      "git_blob_sha1": "bcabac8e7285feeda1188db7584b04bf9de02dac",
+      "size": 176490
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/v3_hybrid_readout_summary.csv",
+      "rel_path": "V35_ref/v3_hybrid_readout_summary.csv",
+      "git_blob_sha1": "3fd2952e1ac5da78773434e683229be4bd45e3e0",
+      "size": 407
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/v3_lca_predictions.csv",
+      "rel_path": "V35_ref/v3_lca_predictions.csv",
+      "git_blob_sha1": "45ae6a9a38789e0f0fe9717f56655b10ae3fc64d",
+      "size": 24153
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/v3_trial_predictions.csv",
+      "rel_path": "V35_ref/v3_trial_predictions.csv",
+      "git_blob_sha1": "7dd9f5b3e578aed4551a18ff08fc63812dc1d829",
+      "size": 612637
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/V35_ref/v3_trial_summary.csv",
+      "rel_path": "V35_ref/v3_trial_summary.csv",
+      "git_blob_sha1": "1e1a82bb8114d5e969ef65e03b550a54b9a2f3d1",
+      "size": 3791
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/batch_manifest.json",
+      "rel_path": "batch_manifest.json",
+      "git_blob_sha1": "04cebb71e2ab0aed6926bd3ecb403a017bd65ad8",
+      "size": 356612
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/comparison/curve_phase_comparison.csv",
+      "rel_path": "comparison/curve_phase_comparison.csv",
+      "git_blob_sha1": "f4966317e11561bc18877cf75122c83331e6a90a",
+      "size": 7242
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/comparison/exploratory_readout_comparison.csv",
+      "rel_path": "comparison/exploratory_readout_comparison.csv",
+      "git_blob_sha1": "5ac1fdc4df28fc320edeb519e81ac5452cd00f4c",
+      "size": 1633
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/comparison/physical_comparison.csv",
+      "rel_path": "comparison/physical_comparison.csv",
+      "git_blob_sha1": "578314078bd461e0a2e9a965b03b23c6a6ccda90",
+      "size": 13021
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/comparison/primary_result.json",
+      "rel_path": "comparison/primary_result.json",
+      "git_blob_sha1": "7d5369798355bea8958ca5068f84554a34b89f74",
+      "size": 11984
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/comparison/scalar_safeguards.csv",
+      "rel_path": "comparison/scalar_safeguards.csv",
+      "git_blob_sha1": "4ea93e032dbf011b808f21c9b40451b3814b5d8b",
+      "size": 5767
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/comparison/sparc_pair_predictions.csv",
+      "rel_path": "comparison/sparc_pair_predictions.csv",
+      "git_blob_sha1": "34eb04967a3b761919e2b283b23ec414ee182232",
+      "size": 386743
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/comparison/sparc_ranking_comparison.csv",
+      "rel_path": "comparison/sparc_ranking_comparison.csv",
+      "git_blob_sha1": "76b54acfda57a031dd8883269e44e1fc75f1664e",
+      "size": 17074
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/comparison/subject_physical_deltas.csv",
+      "rel_path": "comparison/subject_physical_deltas.csv",
+      "git_blob_sha1": "77315597741bca26ad95fb8f4c4aa779b770416c",
+      "size": 157818
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/comparison/subject_scalar_deltas.csv",
+      "rel_path": "comparison/subject_scalar_deltas.csv",
+      "git_blob_sha1": "0e9695bdbfe156585eb9dbb795ef0135beb16204",
+      "size": 70780
+    },
+    {
+      "path": "model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/comparison_protocol.json",
+      "rel_path": "comparison_protocol.json",
+      "git_blob_sha1": "2e59e5d236d26b00f9e4109fe6509506ee127974",
+      "size": 649864
+    }
+  ]
+}

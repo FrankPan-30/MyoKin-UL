@@ -1,0 +1,56 @@
+{
+  "status": "PASSED",
+  "github_commit": "811853acf5757394104e868ad1d2796eb5f14d9b",
+  "github_blobs_verified": 333,
+  "artifact_manifest_files_verified": 317,
+  "published_notebook_sha256": "2b30cc521654f541d1c7d5679e7aea7272c32f9049584bbdefff6d5b0dadb338",
+  "executed_cells_ast_match": true,
+  "v35_ref_matches_v35_fk_prior_weights_sha256": true,
+  "v35_ref_vs_archived_v35_numeric_parity": {
+    "trial_pred_median_abs_diff": 0.0,
+    "trial_pred_max_abs_diff": 0.0,
+    "curve_pred_median_abs_diff": 0.0,
+    "curve_pred_max_abs_diff": 0.0,
+    "note": "Bit-exact match against archived v3.5 FK_prior on identical Tesla T4 (cuDNN 92900, PyTorch 2.14.1+cu130)."
+  },
+  "shared_teacher_direct_ridge_invariant": true,
+  "recomputed_dense_trial_rows": 2628,
+  "recomputed_physical_curve_rows": 5256,
+  "sparc_ranking_recomputation_exact": true,
+  "remote_pickle_unpickled": false,
+  "actual_colab_environments": [
+    {
+      "python": "3.13.18",
+      "torch": "2.14.1+cu130",
+      "numpy": "2.4.6",
+      "scipy": "1.16.3",
+      "sklearn": "1.6.1",
+      "pandas": "2.2.3",
+      "device": "cuda",
+      "cuda": "13.0",
+      "cudnn_deterministic": false,
+      "cudnn_benchmark": false,
+      "deterministic_algorithms": false,
+      "cudnn": 92900,
+      "gpu": "Tesla T4"
+    }
+  ],
+  "reference_env_exact_match": true,
+  "reference_cache_exact_match": true,
+  "fk_phase_override_audit": {
+    "V35_ref": {
+      "trials_differing_from_fk_phase": 40,
+      "helped": 15,
+      "hurt": 20,
+      "tied": 5,
+      "ge5_frame_flips": 11
+    },
+    "FK_v36": {
+      "trials_differing_from_fk_phase": 0,
+      "helped": 0,
+      "hurt": 0,
+      "tied": 0,
+      "ge5_frame_flips": 0
+    }
+  }
+}

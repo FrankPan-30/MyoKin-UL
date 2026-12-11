@@ -13,8 +13,8 @@ The repository contains research code, experiment configurations, saved results,
 | Goal | Entry point |
 |---|---|
 | Understand the learning experiments | [Model experiment record](Code/EXPERIMENT.md) |
-| Run the current three-arm experiment | [v3.2 instructions](Code/v3_2/README.md) · [standalone notebook](Code/v3_2/Colab_Multitask_Distill_v3_2.ipynb) |
-| Inspect the latest saved comparisons | [v3.2 results](model_results/v3_2_BA_HM_HH_emg6_split3201_student3201_r01/) · [physical comparisons](model_results/v3_2_BA_HM_HH_emg6_split3201_student3201_r01/comparison/physical_comparison.csv) · [scalar safeguards](model_results/v3_2_BA_HM_HH_emg6_split3201_student3201_r01/comparison/scalar_safeguards.csv) |
+| Run the final frozen model (`v3.6`) | [v3.6 instructions](Code/v3_6/README.md) · [standalone notebook](Code/v3_6/Colab_Multitask_Distill_v3_6.ipynb) · [independent audit script](Code/v3_6/analyze_results.py) |
+| Inspect the final verified results | [V3.6 analysis report](model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/results/V3_6_ANALYSIS.md) · [saved v3.6 outputs](model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/) · [verification.json](model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/results/verification.json) |
 | Use the current acquisition prototype | [Hardware and acquisition overview](IMU/README.md) · [IMU Render Lab](IMU/Code/BME3201_IMU_Render_Lab/README.md) |
 | Explore the broader desktop interface | [Motion Lab](Code/motion-lab/README.md) |
 | Reproduce the original BA curation and replay | [Archived BA workflow](docs/BA_DATASET_WORKFLOW.md) · [replay HTML](ba_output/replay.html) |
@@ -65,17 +65,17 @@ Saved outputs cover:
 
 Evaluation uses **five participant-disjoint folds**. Training/validation/test assignments, normalization parameters, model checkpoints, predictions, training histories, and configuration/data fingerprints are retained with each experiment.
 
-### Current experiment snapshot: v3.2
+### Final frozen public-data model: v3.6 (`FK_v36`)
 
-| Arm | Change |
-|---|---|
-| A — baseline | Original student training objective |
-| B — amplitude | Additional supervision of curve-integrated wrist path and curve-derived peak trunk displacement |
-| C — amplitude + consistency | B plus a soft agreement term between curve-derived quantities and scalar outputs |
+Building on the `v3.2`–`v3.5` progression, **`v3.6 (FK_v36)`** is frozen as the final public-data model version (same 20 participants, 438 trials, 5 participant-disjoint folds, and wearable-corresponding `common9 + emg6` student inputs):
 
-For the saved single-seed run, subject-macro curve-integrated wrist-path MAE was **22.57 / 19.19 / 19.91 cm** for A/B/C. B improved this curve-derived measure, while the original scalar wrist-path MAE was **9.09 / 9.27 / 9.34 cm**. This is a trade-off rather than a uniform improvement. The amplitude-supervised variant is the current improvement direction; preserving scalar accuracy remains an explicit development target.
+| Version | Curve Wrist Path MAE (ALL / Aff) | Scalar Wrist Path MAE | 3-Phase Macro-F1 | BA Affected Outward SPARC (All / ±40 ms Stable) | BA Affected Return SPARC (All / Stable) | HH Affected Apex SPARC (All / Stable) |
+|---|---:|---:|---:|---:|---:|---:|
+| `v3.2 B` (amplitude) | 19.19 / 22.81 cm | 9.27 cm | 0.9376 | 55.0 / 58.0% | 56.0 / 60.3% | 56.7 / 69.6% |
+| `v3.5` (`FK_prior`) | 8.27 / 10.67 cm | 9.19 cm | 0.9894 | 83.0 / 93.2% | 67.0 / 64.8% | 80.0 / 89.2% |
+| **`v3.6` (`FK_v36`, Final)** | **7.97 / 9.61 cm** | **8.22 cm** | **0.9901** | **84.0 / 94.6%** | **72.0 / 75.8%** | **85.6 / 93.3%** |
 
-These values describe this recorded public-data experiment. They are not a clinical validation or an independent estimate of diagnostic performance. Detailed conditions and comparisons are available in the [saved results](model_results/v3_2_BA_HM_HH_emg6_split3201_student3201_r01/).
+All 9 affected task × phase SPARC cells improve or tie on ±40 ms stable pairs relative to `v3.5` (6 improved, 3 tied including 100.0% HM Apex, 0 regressed) at 100% coverage with zero skipped patients, while scalar wrist-path MAE improves by −0.97 cm [−1.73, −0.26] (14/20 participants). Full verification (333 Git blobs, 317 artifact SHA-256s, exact `V35_ref` parity, and 20,000-resample paired CIs) and limitations (single seed `3201`, optical-derived `common9`, anthropometric arm-length floor on `ST10`, and `HM` trunk-curve correlation trade-off) are documented in [V3_6_ANALYSIS.md](model_results/v3_6_BA_HM_HH_emg6_split3201_student3201_r01/results/V3_6_ANALYSIS.md). These values describe recorded public-data cross-validation rather than clinical validation.
 
 ### Keep protocol versions separate
 
@@ -91,6 +91,10 @@ Code/
   v2/                 Second-generation model experiments
   v3/                 v3 / v3.1 experiments and supporting analysis
   v3_2/               Curve-amplitude and physical-consistency experiments
+  v3_3/               Low-amplitude & guarded checkpoint selection experiments
+  v3_4/               Fit-only EMG gain augmentation experiments
+  v3_5/               Physics-prior residual student (FK_prior, prior baseline)
+  v3_6/               Final frozen model: boundary-gated phase & curve-coupled scalar head (FK_v36)
   motion-lab/         Desktop visualization and review interface
   runs/               Earlier pilot and feature-analysis outputs
   EXPERIMENT.md       Model-development history
@@ -114,7 +118,7 @@ git clone https://github.com/FrankPan-30/MyoKin-UL.git
 cd MyoKin-UL
 ```
 
-**Modeling:** open the [standalone v3.2 notebook](Code/v3_2/Colab_Multitask_Distill_v3_2.ipynb) in Colab and follow its [instructions](Code/v3_2/README.md). Confirm the data and reference-checkpoint paths before running. Compatible completed baselines can be reused; the notebook records when a new baseline is required.
+**Modeling:** open the [standalone v3.6 notebook](Code/v3_6/Colab_Multitask_Distill_v3_6.ipynb) in Colab and follow [Code/v3_6/README.md](Code/v3_6/README.md), or run `python3 Code/v3_6/analyze_results.py` to reproduce all verification checks and tables from the saved final artifacts. Historical `v3.2`–`v3.5` notebooks remain under `Code/`.
 
 **Acquisition:** follow [IMU Render Lab](IMU/Code/BME3201_IMU_Render_Lab/README.md). Its Node.js application, firmware protocol, sensor calibration, and timing documentation are maintained together.
 
