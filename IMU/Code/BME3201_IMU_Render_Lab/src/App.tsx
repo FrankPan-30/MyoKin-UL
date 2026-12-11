@@ -26,6 +26,7 @@ import type { EmgMode } from './imu/protocol.ts';
 import { liveDisplayPose } from './imu/displayPose.ts';
 import { forearmRotation, recordedRotations, rotationReference, rotationStyle } from './imu/forearmRotation.ts';
 import { createReplayRetention } from './sculpture/replayRetention.ts';
+import { WebBluetoothTransport } from './imu/bluetoothTransport.ts';
 
 const PoseScene = lazy(() => import('./components/PoseScene.tsx'));
 const names = ['Trunk', 'Upper arm', 'Forearm'];
@@ -115,7 +116,7 @@ export default function App() {
   const [notes, setNotes] = useState('');
   const [targetId, setTargetId] = useState('');
   const [motion, setMotion] = useState<VirtualMotion>('demo');
-  const [source, setSource] = useState<'usb' | 'virtual'>('usb');
+  const [source, setSource] = useState<'usb' | 'ble' | 'virtual'>('usb');
   const [notice, setNotice] = useState('');
   const [busy, setBusy] = useState(false);
   const [paint, setPaint] = useState(0);
@@ -267,6 +268,7 @@ export default function App() {
     try {
       const serialLines = file ? readVirtualCsv(await file.text()) : undefined;
       const transport = sourceType === 'usb' ? new WebSerialTransport()
+        : sourceType === 'ble' ? new WebBluetoothTransport()
         : new VirtualHardwareTransport({ side: () => lab.side, intrinsics: defaultIntrinsics, serialLines });
       if (transport instanceof VirtualHardwareTransport) transport.setMotion(motion);
       await lab.connect(transport);
@@ -360,7 +362,7 @@ export default function App() {
   const seek = (time: number) => { setPlaying(false); setCursor(time); };
   const replayStatus = trial.origin === 'virtual' ? trial.id === demo.id ? 'Synthetic example' : 'Virtual recording' : trial.origin === 'matlab-fixture' ? 'MATLAB fixture' :
     trial.origin === 'matlab-body' ? 'MATLAB body reference' : trial.origin === 'matlab-unverified' ? 'Reference unverified' :
-      trial.origin === 'serial' ? 'USB serial recording' : 'Imported trial';
+      trial.origin === 'serial' ? 'USB serial recording' : trial.origin === 'ble' ? 'Bluetooth LE recording' : 'Imported trial';
 
   return <div className="application" onDragOver={(event) => {
     if (tab === 'Annotate') return;
@@ -477,16 +479,22 @@ export default function App() {
         </Panel>
         <Panel title="Sensors" extra={live && <span className="rate"><Activity size={15} /> {lab.rate} Hz</span>} className="sensor-panel">
           {segmentIds.map((id, index) => <div key={id} className="sensor-row">
-            <span>{names[index]}</span><span className={'sensor-status ' + status[id]}><i className={'dot ' + status[id]} /> {status[id]}</span>
+            <span>{names[index]}</span><span className={'sensor-status ' + status[id]}
+              title={live && status[id] === 'missing' && lab.diagnostics?.configured[index] === false
+                ? 'Startup initialization failed; this sensor is not being polled. Use Recover IMUs under USB Serial diagnostics.' : undefined}>
+              <i className={'dot ' + status[id]} /> {live && status[id] === 'missing' && lab.diagnostics?.configured[index] === false ? 'init failed' : status[id]}</span>
             {live && <span className="sensor-errors" title="I²C failures / retries">{lab.diagnostics?.failures[index] ?? '—'} / {lab.diagnostics?.retries[index] ?? '—'}</span>}
           </div>)}
           {live && <div className="sensor-footer">
             <span>I²C failures / retries</span><span>Skipped {lab.counters.skipped} · Invalid {lab.counters.invalid}</span>
           </div>}
           {live && lab.paired && <details className="diagnostics"><summary>Serial diagnostics</summary>
-            <p>921600 baud · {lab.counters.resets} clock resets · shared ESP32 timestamps</p>
+            <p>{lab.connectionKind === 'ble' ? 'Bluetooth LE · binary v1' : lab.connectionKind === 'virtual' ? 'Virtual hardware' : '921600 baud'} · {lab.counters.resets} acquisition resets · shared ESP32 timestamps</p>
             <p>EMG {lab.emgRate} SPS · missing {lab.emgMissing} · invalid {lab.emgInvalid}</p>
             <p>Clipped readings {lab.counters.clipping.join(' / ')}</p>{lab.comment && <p>{lab.comment}</p>}
+            {lab.connectionKind === 'usb' && <button disabled={busy || locked || !lab.connected || !['T','N'].includes(lab.emgMode ?? '')}
+              title="Bench only. Reinitializes the IMUs; a new body reference is required."
+              onClick={() => { void lab.recoverImus().catch(fail); }}>Recover IMUs</button>}
           </details>}
         </Panel>
         {live && <Panel title="EMG input" className="emg-input-panel" extra={<span className="quiet">{lab.emgRate} SPS</span>}>
@@ -580,10 +588,11 @@ export default function App() {
 
     <dialog ref={sourceDialog} className="dialog">
       <header><h2>Connect source</h2><button className="icon-button" aria-label="Close" onClick={() => sourceDialog.current?.close()}><X size={18} /></button></header>
-      <label className="form-line"><span>Source</span><select value={source} onChange={(event) => setSource(event.target.value as 'usb' | 'virtual')}>
-        <option value="usb">ESP32 · USB serial</option><option value="virtual">Virtual hardware</option>
+      <label className="form-line"><span>Source</span><select value={source} onChange={(event) => setSource(event.target.value as 'usb' | 'ble' | 'virtual')}>
+        <option value="usb">ESP32 · USB serial</option><option value="ble">ESP32 · Bluetooth LE</option><option value="virtual">Virtual hardware</option>
       </select></label>
-      {source === 'usb' ? <p className="hint">Select the ESP32 COM port. The stream runs at 921600 baud.</p> :
+      {source === 'usb' ? <p className="hint">Select the ESP32 COM port. The stream runs at 921600 baud.</p> : source === 'ble' ?
+        <p className="hint">Select BME3201-xxxxxx. Six EMG channels + three IMUs use device timestamps. USB remains available.</p> :
         <label className="form-line"><span>Motion</span><select value={motion} onChange={(event) => setMotion(event.target.value as VirtualMotion)}>
           {Object.entries(virtualMotions).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
         </select></label>}

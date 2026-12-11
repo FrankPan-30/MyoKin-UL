@@ -1,3 +1,5 @@
+> 2026-12-11: **Connect → ESP32 · Bluetooth LE** is available alongside USB. See [BLE connection, protocol and timing](BLE.md). Use the matching V3 ESP32-S3 firmware in `../EMG_IMU_Combined/firmware/EMG_IMU_Combined`. Six-channel EMG and three IMUs retain ESP32 timestamps, native rates and explicit gaps. This update does not include the separate local palm/model changes.
+
 # BME3201 IMU Render Lab
 
 逐轮改动目标、验收和完成状态见 [每轮修改计划](MODIFICATION_PLAN.md)。

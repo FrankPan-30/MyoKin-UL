@@ -3,6 +3,7 @@ const fs = require('node:fs/promises');
 const path = require('node:path');
 const { pathToFileURL } = require('node:url');
 const { createSerialSelection } = require('./serial-selection.cjs');
+const { createBluetoothSelection } = require('./bluetooth-selection.cjs');
 
 const scheme = 'imurender';
 const origin = scheme + '://app';
@@ -43,12 +44,12 @@ async function serve(request) {
 function setupSerial(ses) {
   const selected = createSerialSelection();
   ses.setPermissionCheckHandler((contents, permission, requestingOrigin, details) => {
-    const allowed = permission === 'serial' && isLocal(requestingOrigin) && isLocal(contents?.getURL()) && details.isMainFrame !== false;
+    const allowed = ['serial', 'bluetooth'].includes(permission) && isLocal(requestingOrigin) && isLocal(contents?.getURL()) && details.isMainFrame !== false;
     serialTrace('check', { permission, requestingOrigin, frame: details.isMainFrame, allowed });
     return allowed;
   });
   ses.setPermissionRequestHandler((contents, permission, callback, details) => {
-    const allowed = permission === 'serial' && isLocal(contents?.getURL()) && isLocal(details.requestingUrl) && details.isMainFrame;
+    const allowed = ['serial', 'bluetooth'].includes(permission) && isLocal(contents?.getURL()) && isLocal(details.requestingUrl) && details.isMainFrame;
     serialTrace('request', { permission, requestingUrl: details.requestingUrl, frame: details.isMainFrame, allowed });
     callback(allowed);
   });
@@ -94,6 +95,14 @@ app.whenReady().then(async () => {
     webPreferences: { sandbox: true, contextIsolation: true, nodeIntegration: false, backgroundThrottling: false },
   });
   window.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));
+  const bluetooth = createBluetoothSelection(options => dialog.showMessageBox(window, options));
+  window.webContents.on('select-bluetooth-device', (event, devices, callback) => {
+    event.preventDefault();
+    if (!isLocal(window.webContents.getURL())) { callback(''); return; }
+    serialTrace('bluetooth-discovered', { devices });
+    bluetooth.update(devices, callback);
+  });
+  window.on('closed', () => bluetooth.cancel());
   window.webContents.on('will-navigate', (event, url) => { if (!isLocal(url)) event.preventDefault(); });
   const errors = [];
   window.webContents.on('console-message', (event) => {
@@ -106,6 +115,7 @@ app.whenReady().then(async () => {
       title: document.querySelector('h1')?.textContent,
       canvas: Boolean(document.querySelector('canvas')),
       serial: 'serial' in navigator, secure: isSecureContext,
+      bluetooth: 'bluetooth' in navigator,
       indexedDB: typeof indexedDB,
       fallback: document.querySelector('.scene-fallback')?.textContent ?? null
     })`);

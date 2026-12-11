@@ -7,11 +7,13 @@ export type EmgBlock = {
   block: number; adcIndex: number; spanUs: number; mode: EmgMode; mask: number; counts: number[]; channelCounts?: number[][];
 };
 export type ImuObservation = ImuPacket & { t: number; deviceUs: number; segment: number; hostRxMs: number };
+export type AcquisitionTransport = { kind: 'usb' | 'ble' | 'virtual'; protocol?: string; bootId?: number };
 export type Acquisition = {
   schema: 'emg-imu-acquisition/v1'; clock: 'ESP32 micros';
   origin: { event: 'first-recorded-imu'; deviceUs: number; segment: number };
   timing: { emg: 'linear interpolation between first/last DRDY timestamps'; imu: 'I2C polling-start timestamp'; host: 'diagnostic arrival time only' };
   emg: EmgBlock[]; imu: ImuObservation[]; interrupted?: string;
+  transport?: AcquisitionTransport;
 };
 export type EmgSample = { t: number; deviceUs: number; segment: number; counts: number; mode: EmgMode; adcIndex: number; channelCounts?: number[] };
 export function emgSamples(blocks: readonly EmgBlock[]): EmgSample[] {
@@ -61,6 +63,11 @@ export function readAcquisition(value: unknown): Acquisition | undefined {
       d.timing?.imu !== 'I2C polling-start timestamp' || d.timing?.host !== 'diagnostic arrival time only' ||
       (d.interrupted !== undefined && typeof d.interrupted !== 'string')) throw new Error('Invalid EMG/IMU acquisition metadata');
   let last = -Infinity;
+  if (d.transport && (!['usb', 'ble', 'virtual'].includes(d.transport.kind) ||
+      (d.transport.protocol !== undefined && typeof d.transport.protocol !== 'string') ||
+      (d.transport.bootId !== undefined && (!Number.isInteger(d.transport.bootId) || d.transport.bootId < 0 || d.transport.bootId > 0xffffffff)))) {
+    throw new Error('Invalid acquisition transport metadata');
+  }
   for (const b of d.emg) {
     if (!Number.isFinite(b.t) || b.t < last || !Number.isFinite(b.deviceUs) || !Number.isInteger(b.segment) ||
         !Number.isFinite(b.hostRxMs) || !Number.isInteger(b.block) || !Number.isInteger(b.adcIndex) ||

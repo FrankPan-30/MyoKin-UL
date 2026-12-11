@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-11",
+  "scope": "BLE acquisition and USB coexistence only; separate local palm/sculpture changes excluded",
+  "classification": "Software release checks plus explicitly separate historical real bench internal-test evidence; not physiological EMG",
+  "software": {
+    "testsPassed": 52,
+    "testsFailed": 0,
+    "typescript": "passed",
+    "productionBuild": "passed",
+    "isolatedElectronSmoke": {
+      "passed": true,
+      "bluetooth": true,
+      "secure": true,
+      "errors": []
+    },
+    "poseDomainFilesUnchanged": 7,
+    "sculptureAndCalibrationUnchanged": true
+  },
+  "firmware": {
+    "core": "3.3.12",
+    "fqbn": "esp32:esp32:esp32s3",
+    "compile": "passed",
+    "programBytes": 635105,
+    "globalBytes": 30416,
+    "sourceSha256": {
+      "EMG_IMU_Combined.ino": "6611068ea56513890e68340f39c7cf01f13d1e2e189518e7903df8ab9b7a9a92",
+      "IMUConcurrent.h": "33fdfdcb651983c7414e1a76e3c1d4d3b1c1b4aff1fb2f890124270cdf8ead4e",
+      "BleAcquisition.h": "c03ea20b773ce739917200bcfb8fd3e2f424e12d39a3237882578df16b440087",
+      "BleWire.h": "4d257c2411d324e81e8692ce3cd4b1c0468779da0e0f592c0ee3954da6de03d2"
+    },
+    "binarySha256": "60fcce2dbef9d4e4404b1efff29b6cf43412379b923fe12da01c392920fca7e5",
+    "flashedDuringThisUpload": false
+  },
+  "historicalThreeImuRetry": {
+    "report": "ble_20261210_retry1.json",
+    "separateCapture": true
+  },
+  "historicalLongBench": {
+    "firmwareProgramBytes": 634829,
+    "firmwareBinarySha256": "dcefb14b9c46b457e37379156a9bccef5f27fff733fd7abf93654b052ea46a6d",
+    "separateFromCurrentReleaseBuild": true,
+    "bootIds": [
+      3346125741
+    ],
+    "ble": {
+      "imuFrames": 61801,
+      "imuGaps": 0,
+      "emgSamples": 617671,
+      "emgGaps": 17,
+      "masks": {
+        "7": 61801
+      },
+      "modes": {
+        "T": 61777
+      },
+      "badPhysicalBursts": [
+        0,
+        0,
+        0
+      ],
+      "gyroMagnitudeMax": [
+        4.731371253292643,
+        4.070527450962222,
+        5.483318352576476
+      ],
+      "firstImuDeviceUs": 126531467,
+      "lastImuDeviceUs": 744532427,
+      "firstEmgDeviceUs": 126532308,
+      "lastEmgDeviceUs": 744539424,
+      "imuNativeSeconds": 618.00096,
+      "imuNativeHz": 99.99984466043549,
+      "emgNativeSeconds": 618.007116,
+      "emgNativeSps": 999.4545111354349
+    },
+    "crcErrors": 0,
+    "bleInvalid": 0,
+    "usbInvalid": 3,
+    "matchedEmgBlocks": 61775,
+    "matchedImuFrames": 61800,
+    "emgMismatches": 0,
+    "maxImuRepresentationDelta": 0.0004990000000000272,
+    "usb": {
+      "imuFrames": 61800,
+      "imuGaps": 1,
+      "emgSamples": 617651,
+      "emgGaps": 37,
+      "masks": {
+        "7": 61800
+      },
+      "modes": {
+        "T": 61775
+      },
+      "badPhysicalBursts": [
+        0,
+        0,
+        0
+      ],
+      "gyroMagnitudeMax": [
+        4.731052525601465,
+        4.070383765690896,
+        5.483599365380369
+      ],
+      "firstImuDeviceUs": 126531467,
+      "lastImuDeviceUs": 744532427,
+      "firstEmgDeviceUs": 126532308,
+      "lastEmgDeviceUs": 744539424,
+      "imuNativeSeconds": 618.00096,
+      "imuNativeHz": 99.99822653997172,
+      "emgNativeSeconds": 618.007116,
+      "emgNativeSps": 999.4221490485232
+    },
+    "windowsCommErrors": {
+      "FRAME": 1,
+      "OVERRUN": 1
+    }
+  },
+  "timing": "Match only same-device/same-boot native ADC block/index/DRDY endpoints or IMU sequence/poll-start timestamps. Preserve native rates, raw times, missing samples and clock segments. No arrival-time/index-position matching, no cross-reconnect matching and no gap filling. DRDY per-sample times are endpoint-interpolated; IMUs are polled sequentially.",
+  "limits": [
+    "Historical long BLE run retains 17 real ADC missing samples; USB additionally lost native records.",
+    "Intermittent IMU address/read non-response remains unresolved; stable windows do not establish a root cause or permanent repair.",
+    "No new hardware acquisition, human EMG, battery-only power, range or palm accuracy validation performed for this upload."
+  ],
+  "excluded": [
+    "Bulk raw sessions",
+    "Generated plots",
+    "Runtime dependencies",
+    "Compiled artifacts",
+    "Replacement IMU calibration profiles",
+    "Separate local palm/model changes"
+  ]
+}

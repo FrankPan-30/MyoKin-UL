@@ -281,3 +281,52 @@ test('serial bytes, reference capture, 100 Hz recording and event markers integr
   assert.deepEqual(trial.events.map((event) => event.phase), ['REST', 'LIFT_TRANSFER', 'MARK']);
   await station.disconnect();
 });
+
+test('explicit IMU maintenance cancels calibration, closes the old recording and starts a separate native clock segment', async () => {
+  const station=new Workstation();let sink!:import('../src/imu/transport.ts').TransportSink;
+  await station.connect({async connect(s){sink=s;s.state(true,'synthetic maintenance check');},async disconnect(){}});
+  const line=(s:string)=>sink.bytes(new TextEncoder().encode(s+'\n'));
+  const feed=(seq:number)=>line(synthetic(seq));
+  feed(0);station.mode='seated-N';station.beginCapture('reference');
+  for(let seq=1;seq<=301;seq++)feed(seq);
+  station.startRecording();feed(302);feed(303);
+  line('E,0,0,3030000,3034000,T,1,5,1,2,3,4,5');
+  const before=structuredClone(station.recording);
+  line('# IMU_MAINTENANCE BEGIN epoch=1 start_us=3040000 bus0_hz=50000 bus1_hz=100000 BENCH_ONLY');
+  assert.equal(station.reference,undefined);assert.equal(station.hasData,false);
+  assert.match(station.recording!.interrupted!,/maintenance/i);
+  feed(304);line('E,1,5,3040000,3044000,T,1,5,6,7,8,9,10');
+  assert.deepEqual(station.recording!.imu,before!.imu);
+  assert.deepEqual(station.recording!.emg,before!.emg);
+  line('# IMU_MAINTENANCE END epoch=1 start_us=3700000 bus0_hz=50000 bus1_hz=100000 configured=111 BENCH_ONLY');
+  feed(370);
+  assert.equal(station.reference,undefined);assert.match(station.message,/IMUs reinitialized/);
+  const oldTrial=station.makeTrial('qa','synthetic maintenance interruption');
+  assert.equal(oldTrial.acquisition!.imu.at(-1)!.startUs,3030000);
+  assert.match(oldTrial.acquisition!.interrupted!,/maintenance/i);
+  station.recording=undefined;station.beginCapture('reference');
+  for(let seq=371;seq<=673;seq++)feed(seq);
+  assert.ok(station.reference);station.startRecording();feed(674);feed(675);
+  const newTrial=station.makeTrial('qa','synthetic post-maintenance segment');
+  assert.equal(newTrial.acquisition!.imu[0].startUs,6740000);
+  assert.ok(newTrial.acquisition!.origin.segment>oldTrial.acquisition!.origin.segment);
+  station.recording=undefined;station.beginCapture('gyro');
+  line('# IMU_MAINTENANCE BEGIN epoch=2 start_us=6760000 bus0_hz=50000 bus1_hz=100000 BENCH_ONLY');
+  assert.equal(station.capture,undefined);assert.equal(station.reference,undefined);
+  await station.disconnect();
+});
+
+test('bench recovery is explicit USB-only, refuses external input and active recording or calibration', async () => {
+  const station=new Workstation();let sink!:import('../src/imu/transport.ts').TransportSink,count=0;
+  await assert.rejects(station.recoverImus(),/USB/);
+  await station.connect({async connect(s){sink=s;s.state(true,'synthetic USB');},async disconnect(){},async recoverImus(){count++;}});
+  const feed=(s:string)=>sink.bytes(new TextEncoder().encode(s+'\n'));
+  await assert.rejects(station.recoverImus(),/internal test/);
+  feed('E,0,0,0,4000,E,1,5,1,2,3,4,5');await assert.rejects(station.recoverImus(),/internal test/);
+  feed('E,1,5,5000,9000,T,1,5,1,2,3,4,5');await station.recoverImus();assert.equal(count,1);
+  feed(synthetic(1));station.beginCapture('gyro');await assert.rejects(station.recoverImus(),/calibration/);
+  station.capture=undefined;station.mode='seated-N';station.beginCapture('reference');
+  for(let i=2;i<=303;i++)feed(synthetic(i));
+  station.startRecording();await assert.rejects(station.recoverImus(),/recording/);assert.equal(count,1);
+  await station.disconnect();
+});

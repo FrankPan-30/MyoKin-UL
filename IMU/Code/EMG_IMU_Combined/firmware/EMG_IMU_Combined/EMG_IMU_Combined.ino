@@ -1,5 +1,6 @@
 #include <Arduino.h>
 #include <SPI.h>
+#include "BleAcquisition.h"
 #include "IMUConcurrent.h"
 
 // Six-channel bench acquisition only; not a validated human interface.
@@ -41,8 +42,10 @@ bool writeVerify(uint8_t reg,uint8_t value,uint8_t mask=0xFF){
 }
 void flushBlock(){
   if(!sampleCount)return;
+  const uint32_t sequence=blockSequence++;
+  bleEmg(sequence,firstEdge,firstUs,lastUs,currentMode,sampleCount,samples);
   char line[768];
-  int used=snprintf(line,sizeof(line),"E,%lu,%lu,%lu,%lu,%c,63,%u",(unsigned long)blockSequence++,
+  int used=snprintf(line,sizeof(line),"E,%lu,%lu,%lu,%lu,%c,63,%u",(unsigned long)sequence,
     (unsigned long)firstEdge,(unsigned long)firstUs,(unsigned long)lastUs,currentMode,sampleCount);
   for(uint8_t i=0;i<sampleCount;++i)for(uint8_t ch=0;ch<CHANNELS;++ch)
     used+=snprintf(line+used,sizeof(line)-used,",%ld",(long)samples[i][ch]);
@@ -68,6 +71,7 @@ void setMode(char mode){
   currentMode=mode;captured=0;missed=0;badStatus=0;droppedSamples=0;previousEdge=0;
   noInterrupts();drdyEdges=0;drdyTime=0;interrupts();handledEdges=0;
   Serial.printf("# MODE %c READY; adc_sps=%lu; active_mask=63; gain=6; ref=2.4; rld=OFF; BENCH_ONLY\n",mode,(unsigned long)RATE);
+  char bleMode[160];snprintf(bleMode,sizeof(bleMode),"# MODE %c READY; adc_sps=1000; active_mask=63; rld=OFF; BENCH_ONLY\n",mode);bleText(bleMode);
   Serial.println("# E,block_seq,first_adc_index,first_drdy_us,last_drdy_us,mode,active_mask,count,sample-major CH1..CH6 counts...");
   Serial.flush();command(0x10);digitalWrite(PIN_START,HIGH);running=true;lastSummary=millis();lastError=millis();
 }
@@ -87,13 +91,22 @@ void setup(){
   pinMode(PIN_CS,OUTPUT);digitalWrite(PIN_CS,HIGH);pinMode(PIN_START,OUTPUT);digitalWrite(PIN_START,LOW);
   pinMode(PIN_RESET,OUTPUT);digitalWrite(PIN_RESET,HIGH);pinMode(PIN_DRDY,INPUT);
   SPI.begin(PIN_SCLK,PIN_MISO,PIN_MOSI,PIN_CS);attachInterrupt(digitalPinToInterrupt(PIN_DRDY),onReady,FALLING);
-  Serial.println("# BME3201_EMG_IMU_V2; CH1..6 1kSPS + 3 IMUs 100Hz; UART921600; BENCH_ONLY");
-  Serial.println("# Commands: R=reboot, T=internal test, N=input short, E=external six-channel bench input");
-  initializeIMUs();initializeDevice();startIMUAcquisition();
+  Serial.println("# BME3201_EMG_IMU_V3; CH1..6 1kSPS + 3 IMUs 100Hz; UART921600 + BLE/v1; BENCH_ONLY");
+  Serial.println("# Commands: R=reboot, D=read-only IMU probe, C=rebuild IMU buses, L=bus0 50kHz, F=bus0 100kHz, T=internal test, N=input short, E=external six-channel bench input");
+  initializeBLE();initializeIMUs();initializeDevice();startIMUAcquisition();
 }
 void loop(){
+  char bleCommand;
+  while(bleNextCommand(bleCommand)){
+    if(bleCommand=='S'){bleStartSession(currentMode);printIMUStats();}
+    else if(bleCommand=='T'||bleCommand=='N'||bleCommand=='E')setMode(bleCommand);
+  }
   while(Serial.available()){
-    char c=Serial.read();if(c=='R')ESP.restart();else if(c=='T'||c=='N'||c=='E')setMode(c);
+    char c=Serial.read();if(c=='R')ESP.restart();else if(c=='D')requestIMUProbe();
+    else if(c=='C'||c=='L'||c=='F'){
+      if(currentMode=='E')Serial.println("# IMU_MAINTENANCE REJECTED EXTERNAL_MODE");
+      else requestIMUMaintenance(c=='L'?50000:c=='F'?100000:0);
+    }else if(c=='T'||c=='N'||c=='E')setMode(c);
   }
   if(!running){serviceIMUOutput();if(millis()-lastError>2000){lastError=millis();Serial.printf("# ERROR %s\n",errorText);}delay(1);return;}
   uint32_t edges,t;noInterrupts();edges=drdyEdges;t=drdyTime;interrupts();
@@ -110,6 +123,6 @@ void loop(){
   if(sampleCount==BLOCK)flushBlock();
   if(millis()-lastSummary>=2000){
     Serial.printf("# STATS mode=%c adc=%lu missed=%lu bad_status=%lu dropped=%lu\n",currentMode,(unsigned long)captured,
-      (unsigned long)missed,(unsigned long)badStatus,(unsigned long)droppedSamples);printIMUStats();lastSummary=millis();
+      (unsigned long)missed,(unsigned long)badStatus,(unsigned long)droppedSamples);printIMUStats();printBLEStats();lastSummary=millis();
   }
 }

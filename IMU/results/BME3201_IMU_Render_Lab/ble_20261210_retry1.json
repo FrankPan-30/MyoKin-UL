@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-10",
+  "classification": "real hardware bench; ADS internal test T; no physiological EMG",
+  "firmware": {
+    "core": "esp32 3.3.12",
+    "target": "esp32:esp32:esp32s3",
+    "flashed": true,
+    "defaultMode": "T",
+    "sha256": "e080e33d41cd9201d60181ebb1ef0fc35faf1e6c14654d2096c8285aadc7cd68",
+    "programBytes": 631525
+  },
+  "ble": {
+    "name": "BME3201-858428",
+    "protocol": "bme3201-ble/v1",
+    "mtu": 247,
+    "bootIds": [
+      950459485
+    ],
+    "notifications": 3982,
+    "invalidFragments": 0,
+    "statsObserved": 13,
+    "streamDrops": 0,
+    "failedNotifications": 0,
+    "disconnectedAfterTest": true
+  },
+  "native": {
+    "emgBlocks": 2602,
+    "emgSamplesPerChannel": 26017,
+    "emgRateHz": 999.4697758785497,
+    "imuFrames": 2705,
+    "imuRateHz": 100.00001109467578,
+    "emgMissing": 0,
+    "imuMissing": 0,
+    "clockRejected": 0,
+    "segmentResets": 0,
+    "modeIndexResets": 1,
+    "emgMasks": [
+      63
+    ],
+    "imuMasks": [
+      7
+    ]
+  },
+  "usbBleComparison": {
+    "method": "exact device indices and raw ESP32 timestamps; never host arrival",
+    "matchingEmgBlocks": 2101,
+    "emgCounts24BitIdentical": true,
+    "matchingImuFrames": 2203,
+    "maxImuValueDifference": 0.0004999999999999449,
+    "usbDecimalPlaces": 3,
+    "bleDecimalPlaces": 6
+  },
+  "serialClosed": {
+    "usbPowerAttached": true,
+    "bleContinued": true,
+    "emgBlocks": 501,
+    "imuFrames": 502
+  },
+  "postDisconnectDiagnostics": {
+    "imuConfigured": [true, true, true],
+    "imuReadFailures": [0, 0, 0],
+    "imuReadRetries": [0, 13, 0],
+    "adcMissed": 0,
+    "adcBadStatus": 0,
+    "usbDroppedSamples": 0,
+    "bleConnected": false,
+    "bleStreaming": false,
+    "note": "IMU 2 retries recovered. Post-disconnect discarded queued records are outside the completed capture."
+  },
+  "limitations": [
+    "All three IMUs acknowledged at boot. Actual validity masks are retained in this report.",
+    "Native ADC index gaps, if any, are retained in native.emgMissing. No gap filling. Transport counters apply only to this short local capture.",
+    "DRDY endpoint interpolation and sequential IMU polling-start timestamps remain unchanged.",
+    "No human EMG, battery-only power, range, long-duration or independent sensor accuracy validation."
+  ],
+  "software": {
+    "productionDecoderAndClock": "used for this raw BLE replay; no resampling",
+    "regressionTests": "50 passed in preceding implementation; not rerun for hardware-only retry"
+  }
+}

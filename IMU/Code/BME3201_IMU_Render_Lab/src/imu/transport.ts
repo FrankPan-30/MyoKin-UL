@@ -4,21 +4,24 @@ import type { Side } from '../pose/PoseSource.ts';
 import type { Intrinsics } from './intrinsics.ts';
 import { degrees, neutralQuats } from './reference.ts';
 import type { EmgMode } from './protocol.ts';
+import type { AcquisitionTransport } from './acquisition.ts';
 
 export interface TransportSink {
   bytes(chunk: Uint8Array): void;
   state(connected: boolean, detail: string): void;
 }
 export interface SerialTransport {
+  readonly metadata?: AcquisitionTransport;
   connect(sink: TransportSink): Promise<void>;
   disconnect(): Promise<void>;
   send?(command: EmgMode): Promise<void>;
+  recoverImus?(): Promise<void>;
 }
 
 type SerialPort = EventTarget & {
   readable: ReadableStream<Uint8Array> | null;
   writable: WritableStream<Uint8Array> | null;
-  open(options: { baudRate: number }): Promise<void>;
+  open(options: { baudRate: number; bufferSize?: number }): Promise<void>;
   close(): Promise<void>;
   getInfo(): { usbVendorId?: number; usbProductId?: number };
 };
@@ -26,6 +29,7 @@ type Serial = EventTarget & { requestPort(): Promise<SerialPort>; getPorts(): Pr
 const serialApi = () => (navigator as Navigator & { serial?: Serial }).serial;
 
 export class WebSerialTransport implements SerialTransport {
+  readonly metadata = { kind: 'usb' as const };
   private active = false;
   private reader?: ReadableStreamDefaultReader<Uint8Array>;
   private reading?: Promise<void>;
@@ -65,7 +69,8 @@ export class WebSerialTransport implements SerialTransport {
     let failed: (error: unknown) => void = () => {};
     const ready = new Promise<void>((resolve, reject) => { opened = resolve; failed = reject; });
     this.reading = (async () => {
-      await port.open({ baudRate: 921600 });
+      // Full-rate six-channel ASCII + IMU bursts need room across UI stalls.
+      await port.open({ baudRate: 921600, bufferSize: 65536 });
       this.port = port;
       let errorMessage = '';
       try {
@@ -104,6 +109,10 @@ export class WebSerialTransport implements SerialTransport {
     await this.reading?.catch(() => {});
   }
   async send(command: EmgMode) {
+    await this.writeCommand(command);
+  }
+  async recoverImus() { await this.writeCommand('C'); }
+  private async writeCommand(command: string) {
     if (!this.active || !this.port?.writable) throw new Error('Connect the serial port first.');
     const writer = this.port.writable.getWriter();
     try { await writer.write(new TextEncoder().encode(command + '\n')); }
@@ -157,6 +166,7 @@ export function syntheticPacket(
 }
 
 export class VirtualHardwareTransport implements SerialTransport {
+  readonly metadata = { kind: 'virtual' as const };
   private timer?: ReturnType<typeof setInterval>;
   private sink?: TransportSink;
   private reconnectTimer?: ReturnType<typeof setTimeout>;

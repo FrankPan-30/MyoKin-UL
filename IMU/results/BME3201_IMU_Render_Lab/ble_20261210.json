@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-10",
+  "classification": "real hardware bench; ADS internal test T; no physiological EMG",
+  "firmware": {
+    "core": "esp32 3.3.12",
+    "target": "esp32:esp32:esp32s3",
+    "flashed": true,
+    "defaultMode": "T",
+    "sha256": "e080e33d41cd9201d60181ebb1ef0fc35faf1e6c14654d2096c8285aadc7cd68",
+    "programBytes": 631525
+  },
+  "ble": {
+    "name": "BME3201-858428",
+    "protocol": "bme3201-ble/v1",
+    "mtu": 247,
+    "bootIds": [
+      1382421546
+    ],
+    "notifications": 3991,
+    "invalidFragments": 0,
+    "statsObserved": 13,
+    "streamDrops": 0,
+    "failedNotifications": 0,
+    "disconnectedAfterTest": true
+  },
+  "native": {
+    "emgBlocks": 2610,
+    "emgSamplesPerChannel": 26090,
+    "emgRateHz": 999.5489956929837,
+    "imuFrames": 2713,
+    "imuRateHz": 99.9999963126845,
+    "emgMissing": 1,
+    "imuMissing": 0,
+    "clockRejected": 0,
+    "segmentResets": 0,
+    "modeIndexResets": 1,
+    "emgMasks": [
+      63
+    ],
+    "imuMasks": [
+      5
+    ]
+  },
+  "usbBleComparison": {
+    "method": "exact device indices and raw ESP32 timestamps; never host arrival",
+    "matchingEmgBlocks": 2108,
+    "emgCounts24BitIdentical": true,
+    "matchingImuFrames": 2210,
+    "maxImuValueDifference": 0.0005000000000000004,
+    "usbDecimalPlaces": 3,
+    "bleDecimalPlaces": 6
+  },
+  "serialClosed": {
+    "usbPowerAttached": true,
+    "bleContinued": true,
+    "emgBlocks": 502,
+    "imuFrames": 503
+  },
+  "limitations": [
+    "IMU 2 address 0x69 did not acknowledge at boot; mask 5 preserves upper-arm missing. Three physical IMUs not fully validated this run.",
+    "One native ADC index gap was observed and retained; no gap filling. Zero BLE transport drops/failed notifications apply only to this short capture and local RF environment.",
+    "DRDY endpoint interpolation and sequential IMU polling-start timestamps remain unchanged.",
+    "No human EMG, battery-only power, range, long-duration or independent sensor accuracy validation."
+  ],
+  "software": {
+    "testsPassed": 50,
+    "typeCheck": "passed",
+    "productionBuild": "passed",
+    "desktopSmoke": "passed; Web Bluetooth available",
+    "desktopBleUi": "passed: explicit BME3201-858428 selection, six internal-test traces, 999 SPS, IMU 100 Hz, mask 5, Skipped 0 / Invalid 0, explicit disconnect"
+  }
+}

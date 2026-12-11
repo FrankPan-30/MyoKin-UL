@@ -1,3 +1,5 @@
+> Latest BLE release: [2026-12-11](PROGRESS_20261211_BLE.md). [Connect and protocol](Code/BME3201_IMU_Render_Lab/BLE.md).
+
 # IMU / ADS1298 project
 
 Latest progress: [2026-12-09](PROGRESS_20261209.md). Previous milestones: [2026-12-05](PROGRESS_20261205.md), [2026-12-02](PROGRESS_20261202.md).

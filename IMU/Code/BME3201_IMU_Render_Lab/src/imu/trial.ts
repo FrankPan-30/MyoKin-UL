@@ -5,7 +5,7 @@ import { forwardOffsets, neutralQuats, referenceModes, type ReferenceMode } from
 import { readAcquisition, type Acquisition } from './acquisition.ts';
 
 export type PhaseEvent = { t: number; phase: BaPhase | 'MARK' };
-export type TrialOrigin = 'serial' | 'virtual' | 'matlab-body' | 'matlab-fixture' | 'matlab-unverified' | 'import';
+export type TrialOrigin = 'serial' | 'ble' | 'virtual' | 'matlab-body' | 'matlab-fixture' | 'matlab-unverified' | 'import';
 export type ImuTrial = {
   id: string;
   subject: string;
@@ -19,7 +19,7 @@ export type ImuTrial = {
   acquisition?: Acquisition;
 };
 export type TrialMetadata = Pick<ImuTrial, 'subject' | 'notes' | 'mode' | 'events' | 'origin' | 'acquisition'>;
-const origins: TrialOrigin[] = ['serial', 'virtual', 'matlab-body', 'matlab-fixture', 'matlab-unverified', 'import'];
+const origins: TrialOrigin[] = ['serial', 'ble', 'virtual', 'matlab-body', 'matlab-fixture', 'matlab-unverified', 'import'];
 
 export function decodeTrial(value: unknown): { record: PoseRecord; metadata: TrialMetadata } {
   const raw = object(value);

@@ -8,7 +8,7 @@ import { defaultIntrinsics, type Intrinsics } from './intrinsics.ts';
 import { createFusion } from './fusion.ts';
 import { createLineDecoder, parseSerialLine, type ImuStats, type EmgMode } from './protocol.ts';
 import { createAcquisitionClock } from './acquisitionClock.ts';
-import { emgSamples, type EmgBlock, type ImuObservation } from './acquisition.ts';
+import { emgSamples, type EmgBlock, type ImuObservation, type AcquisitionTransport } from './acquisition.ts';
 import { createCapture, resolveReference, type MountAxes, type ReferenceMode } from './reference.ts';
 import { VirtualHardwareTransport, type SerialTransport } from './transport.ts';
 import { phaseAt, type ImuTrial, type PhaseEvent } from './trial.ts';
@@ -26,6 +26,7 @@ export type Recording = {
   emg: EmgBlock[];
   imu: ImuObservation[];
   interrupted?: string;
+  transport?: AcquisitionTransport;
 };
 
 const freshStats = () => ({ skipped: 0, resets: 0, invalid: 0, ignored: 0, clipping: [0, 0, 0] });
@@ -60,9 +61,12 @@ export class Workstation {
   private clock = createAcquisitionClock();
   private live = createLivePose(this.side, segmentIds);
   private decoder = createLineDecoder((line) => this.receive(line), () => this.counters.invalid++);
+  private imuMaintenance = false;
+  private restartReason?: string;
 
   get virtual() { return this.transport instanceof VirtualHardwareTransport ? this.transport : undefined; }
   get paired() { return Boolean(this.transport); }
+  get connectionKind() { return this.transport?.metadata?.kind ?? 'usb'; }
   get hasData() { return this.live.source.hasData; }
   get age() { return this.referenceSince === undefined ? undefined : Math.max(0, (performance.now() - this.referenceSince) / 1000); }
   get effectiveCalibration(): Calibration | null { return resolveReference(this.reference, this.side); }
@@ -79,6 +83,7 @@ export class Workstation {
     this.counters = freshStats();
     this.diagnostics = undefined;
     this.comment = '';
+    this.imuMaintenance = false;this.restartReason = undefined;
     this.time = 0;
     this.emg = []; this.emgArrivals = []; this.emgMode = undefined; this.emgMask = 0; this.emgMissing = 0; this.emgInvalid = 0;
     this.reference = undefined;
@@ -119,6 +124,7 @@ export class Workstation {
     this.rotations = [];
     this.detail = 'Disconnected';
     this.capture = undefined;
+    this.imuMaintenance = false;this.restartReason = undefined;
     this.reference = undefined; this.referenceSince = undefined;
     if (this.recording) this.recording.interrupted = 'Source disconnected; save the captured segment before starting a new trial.';
     await transport?.disconnect();
@@ -128,6 +134,13 @@ export class Workstation {
     if (!this.connected || !this.transport?.send) throw new Error('This source does not support device commands.');
     await this.transport.send(mode);
     this.message = 'ADS mode requested; waiting for the returned stream to confirm it.';
+  }
+  async recoverImus() {
+    if (this.recording || this.capture) throw new Error('Stop recording or calibration before IMU recovery.');
+    if (!this.connected || !this.transport?.recoverImus) throw new Error('IMU recovery requires a USB connection.');
+    if (this.emgMode !== 'T' && this.emgMode !== 'N') throw new Error('Select internal test or input short before bench IMU recovery.');
+    await this.transport.recoverImus();
+    this.message = 'IMU recovery requested. Wait for completion, then set a new reference.';
   }
   get emgRate() {
     const last = this.emg.at(-1);
@@ -181,6 +194,7 @@ export class Workstation {
       id: crypto.randomUUID(), side: this.side, mode: this.referenceMode ?? this.mode, calibration: this.reference,
       events: [{ t: 0, phase: 'REST' }], samples: [], simulated: Boolean(this.virtual),
       emg: [], imu: [],
+      transport: this.transport?.metadata && { ...this.transport.metadata },
     };
   }
 
@@ -200,7 +214,7 @@ export class Workstation {
     const origin = entry.origin!;
     const first = entry.imu[0];
     return {
-      id: entry.id, subject, notes, mode: entry.mode, created: new Date().toISOString(), origin: entry.simulated ? 'virtual' : 'serial',
+      id: entry.id, subject, notes, mode: entry.mode, created: new Date().toISOString(), origin: entry.simulated ? 'virtual' : entry.transport?.kind === 'ble' ? 'ble' : 'serial',
       record, events, assessment: assessImu(record, events),
       acquisition: {
         schema: 'emg-imu-acquisition/v1', clock: 'ESP32 micros',
@@ -209,6 +223,7 @@ export class Workstation {
         emg: entry.emg.map((b) => ({ ...b, t: b.t - origin })),
         imu: entry.imu.map((p) => ({ ...p, t: p.t - origin })),
         ...(entry.interrupted && { interrupted: entry.interrupted }),
+        ...(entry.transport && { transport: entry.transport }),
       },
     };
   }
@@ -238,6 +253,19 @@ export class Workstation {
     }
     if (parsed.kind === 'comment') {
       this.comment = parsed.text;
+      if (/^# IMU_MAINTENANCE BEGIN /.test(parsed.text)) {
+        this.imuMaintenance = true;
+        this.capture = undefined;this.reference = undefined;this.referenceSince = undefined;
+        this.chart = [];this.rotations = [];this.fusion.reset();
+        this.live = createLivePose(this.side, segmentIds);
+        this.message = 'IMU maintenance started. Recording interrupted; set a new reference after recovery.';
+        if (this.recording) this.recording.interrupted = this.message;
+      }
+      if (/^# IMU_MAINTENANCE END /.test(parsed.text)) {
+        this.imuMaintenance = false;
+        this.restartReason = 'IMUs reinitialized. Set a new reference; acquisition segments are kept separate.';
+        this.clock.restart();
+      }
       if (parsed.text.startsWith('# BME3201_EMG_IMU_V') || parsed.text.startsWith('# Commands: R=reboot')) this.clock.restart();
       // T/N/E resets ADC indexing in the firmware, but not ESP32 micros().
       // Reset the EMG counter guard without shifting either stream's clock.
@@ -245,6 +273,7 @@ export class Workstation {
       return;
     }
     if (parsed.kind !== 'imu' && parsed.kind !== 'emg') return;
+    if (this.imuMaintenance && parsed.kind === 'imu') return;
     const arrival = performance.now();
     const clock = parsed.kind === 'imu'
       ? this.clock.push({ stream: 'imu', index: parsed.packet.seq, rawUs: parsed.packet.startUs })
@@ -257,8 +286,9 @@ export class Workstation {
       this.capture?.reset('Device clock restarted. Collecting a fresh window.');
       this.reference = undefined; this.referenceSince = undefined; this.chart = []; this.rotations = [];
       this.fusion.reset(); this.live = createLivePose(this.side, segmentIds);
-      this.message = 'Device clock restarted. Set a new reference; samples from different clock segments are not aligned.';
-      if (this.recording) this.recording.interrupted = this.message;
+      this.message = this.restartReason ?? 'Device clock restarted. Set a new reference; samples from different clock segments are not aligned.';
+      this.restartReason = undefined;
+      if (this.recording) this.recording.interrupted ??= this.message;
     }
     if (parsed.kind === 'emg') {
       const p = parsed.packet;
