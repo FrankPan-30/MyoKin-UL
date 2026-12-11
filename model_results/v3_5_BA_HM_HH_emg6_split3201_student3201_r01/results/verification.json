@@ -1,0 +1,50 @@
+{
+  "status": "PASSED",
+  "github_commit": "759ee5da1a4ebf0fa7e73d49c1e65af54ea7f126",
+  "github_blobs_verified": 333,
+  "artifact_manifest_files_verified": 317,
+  "published_notebook_sha256": "1c109753b39026f92ba68c39eca8d19ff7389a2aaf6f40331b12f5233c88ce60",
+  "executed_cells_ast_match": true,
+  "b_ref_matches_v32_amplitude_weights_sha256": true,
+  "b_ref_vs_v32_l4_gpu_numeric_drift": {
+    "trial_pred_median_abs_diff": 8.223578333490383e-07,
+    "trial_pred_max_abs_diff": 0.0011428594589233398,
+    "curve_pred_median_abs_diff": 6.449939683104283e-06,
+    "curve_pred_max_abs_diff": 0.00047063712030648297,
+    "ridge_max_abs_diff": 0.0,
+    "note": "Identical v3.2 B checkpoint SHA-256 re-evaluated on Tesla T4 (cuDNN 92900) vs archived NVIDIA L4 (cuDNN 92801)."
+  },
+  "shared_teacher_direct_ridge_invariant": true,
+  "recomputed_dense_trial_rows": 2628,
+  "recomputed_physical_curve_rows": 5256,
+  "sparc_ranking_recomputation_exact": true,
+  "remote_pickle_unpickled": false,
+  "actual_colab_environments": [
+    {
+      "python": "3.13.18",
+      "torch": "2.14.1+cu130",
+      "numpy": "2.4.6",
+      "scipy": "1.16.3",
+      "sklearn": "1.6.1",
+      "pandas": "2.2.3",
+      "device": "cuda",
+      "cuda": "13.0",
+      "cudnn_deterministic": false,
+      "cudnn_benchmark": false,
+      "deterministic_algorithms": false,
+      "cudnn": 92900,
+      "gpu": "Tesla T4"
+    }
+  ],
+  "reference_env_exact_match": false,
+  "reference_cache_exact_match": true,
+  "p0_curve_path_comparison": {
+    "p0_all_tasks_curve_path_mae_cm": 13.917831997656165,
+    "fk_prior_all_tasks_curve_path_mae_cm": 8.266833953974542,
+    "delta_fk_minus_p0_cm": -5.650998043681624,
+    "ci_low_cm": -8.013517840427497,
+    "ci_high_cm": -2.8792438809718135,
+    "improved_vs_p0_subjects": 17,
+    "p0_signed_bias_cm": -12.879206679109831
+  }
+}
