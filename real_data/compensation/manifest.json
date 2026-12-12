@@ -1,0 +1,612 @@
+{
+  "schema": "myokin-ul-recording-batch/v1",
+  "added_date": "2026-12-12",
+  "recording_date_from_original_filenames": "2026-12-11",
+  "condition": "simulated_compensation",
+  "classification": "Real EMG/IMU recordings during user-reported simulated compensatory arm movements. Simulated compensation describes the performed movement, not synthetic sensor values or a clinical diagnosis.",
+  "files_count": 10,
+  "total_source_bytes": 23648659,
+  "original_files_unmodified": true,
+  "channel_order": [
+    "BB",
+    "TB",
+    "AD",
+    "MD",
+    "FCR",
+    "ECR"
+  ],
+  "timing_note": "Use native ESP32 device timestamps and saved origin; preserve native rates, sequence gaps and clock segments. EMG per-sample times are interpolated from first/last DRDY endpoints. IMU times mark sequential polling-start, not simultaneous module sampling. Never align by host arrival or across reboot/reconnect boundaries.",
+  "quality_note": "Structural and byte-integrity checks only; no filtering, signal-quality certification or independent anatomical accuracy validation performed for this upload.",
+  "records": [
+    {
+      "filename": "MotionLab_S002_2026-12-11_03_imu.json",
+      "trial_id": "ui-23",
+      "condition": "simulated_compensation",
+      "condition_source": "User identifies this batch as compensatory trials; previous task context specifies simulated compensation, not diagnosed impairment.",
+      "side": "left",
+      "capture_origin": "esp32-usb",
+      "protocol_id": "ba_transfer",
+      "bytes": 2542439,
+      "sha256": "590583bf79b53a84c6088d40852ae6fcd3647c0f27dc69822371d39b598f9e49",
+      "git_blob_sha1": "986f8beb89c700577faaf13d45ae02b874aeb017",
+      "pose_frames": 707,
+      "pose_span_s": 7.060001,
+      "emg_samples_per_channel": 7060,
+      "emg_blocks": 706,
+      "imu_frames": 707,
+      "imu_valid_masks": {
+        "7": 707
+      },
+      "clock_segments": [
+        0
+      ],
+      "origin_device_us": 1209894168,
+      "first_emg_device_us": 1209900190,
+      "last_emg_device_us": 1216961291,
+      "first_imu_device_us": 1209894168,
+      "last_imu_device_us": 1216954169,
+      "emg_native_rate_sps": 999.7024543339629,
+      "imu_native_rate_hz": 99.99998583569607,
+      "adc_index_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "imu_sequence_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "phase_events": [
+        {
+          "t": 0,
+          "phase": "REST"
+        },
+        {
+          "t": 1.64,
+          "phase": "REACH"
+        },
+        {
+          "t": 3.73,
+          "phase": "LIFT_TRANSFER"
+        },
+        {
+          "t": 4.73,
+          "phase": "RETURN"
+        }
+      ],
+      "interrupted": null
+    },
+    {
+      "filename": "MotionLab_S002_2026-12-11_04_imu.json",
+      "trial_id": "ui-24",
+      "condition": "simulated_compensation",
+      "condition_source": "User identifies this batch as compensatory trials; previous task context specifies simulated compensation, not diagnosed impairment.",
+      "side": "left",
+      "capture_origin": "esp32-usb",
+      "protocol_id": "ba_transfer",
+      "bytes": 2805915,
+      "sha256": "1e56e6bc0164a82667180979ed7a07a5d0fc78feb6f6fb6fa766e2ddd5546894",
+      "git_blob_sha1": "c0aedcae90ad26495a982dfa927df1d854a1ee10",
+      "pose_frames": 781,
+      "pose_span_s": 7.800000000000011,
+      "emg_samples_per_channel": 7790,
+      "emg_blocks": 779,
+      "imu_frames": 781,
+      "imu_valid_masks": {
+        "7": 781
+      },
+      "clock_segments": [
+        0
+      ],
+      "origin_device_us": 1493744169,
+      "first_emg_device_us": 1493751234,
+      "last_emg_device_us": 1501543614,
+      "first_imu_device_us": 1493744169,
+      "last_imu_device_us": 1501544169,
+      "emg_native_rate_sps": 999.5662429193649,
+      "imu_native_rate_hz": 100,
+      "adc_index_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "imu_sequence_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "phase_events": [
+        {
+          "t": 0,
+          "phase": "REST"
+        },
+        {
+          "t": 2.45,
+          "phase": "REACH"
+        },
+        {
+          "t": 4.23,
+          "phase": "LIFT_TRANSFER"
+        },
+        {
+          "t": 5.24,
+          "phase": "RETURN"
+        }
+      ],
+      "interrupted": null
+    },
+    {
+      "filename": "MotionLab_S002_2026-12-11_05_imu.json",
+      "trial_id": "ui-25",
+      "condition": "simulated_compensation",
+      "condition_source": "User identifies this batch as compensatory trials; previous task context specifies simulated compensation, not diagnosed impairment.",
+      "side": "left",
+      "capture_origin": "esp32-usb",
+      "protocol_id": "ba_transfer",
+      "bytes": 2289510,
+      "sha256": "43360db46854c510c183ffde4dca9af5ff09118bce1e7f1fac65cf924e99a33f",
+      "git_blob_sha1": "446ead000d123be26b3908c0b94576ab3a027c51",
+      "pose_frames": 637,
+      "pose_span_s": 6.359999999999985,
+      "emg_samples_per_channel": 6370,
+      "emg_blocks": 637,
+      "imu_frames": 637,
+      "imu_valid_masks": {
+        "7": 637
+      },
+      "clock_segments": [
+        0
+      ],
+      "origin_device_us": 1508104168,
+      "first_emg_device_us": 1508097441,
+      "last_emg_device_us": 1514469141,
+      "first_imu_device_us": 1508104168,
+      "last_imu_device_us": 1514464168,
+      "emg_native_rate_sps": 999.5762512359339,
+      "imu_native_rate_hz": 100,
+      "adc_index_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "imu_sequence_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "phase_events": [
+        {
+          "t": 0,
+          "phase": "REST"
+        },
+        {
+          "t": 0.93,
+          "phase": "REACH"
+        },
+        {
+          "t": 2.8,
+          "phase": "LIFT_TRANSFER"
+        },
+        {
+          "t": 3.76,
+          "phase": "RETURN"
+        }
+      ],
+      "interrupted": null
+    },
+    {
+      "filename": "MotionLab_S002_2026-12-11_06_imu.json",
+      "trial_id": "ui-26",
+      "condition": "simulated_compensation",
+      "condition_source": "User identifies this batch as compensatory trials; previous task context specifies simulated compensation, not diagnosed impairment.",
+      "side": "left",
+      "capture_origin": "esp32-usb",
+      "protocol_id": "ba_transfer",
+      "bytes": 2428203,
+      "sha256": "2e1903dbf637a9b57b91736ff8a8727a0c7446e4083d843dbaf1756f6563c4b9",
+      "git_blob_sha1": "3471b5072beb861403176718c6ab77df200d78d9",
+      "pose_frames": 676,
+      "pose_span_s": 6.75,
+      "emg_samples_per_channel": 6750,
+      "emg_blocks": 675,
+      "imu_frames": 676,
+      "imu_valid_masks": {
+        "7": 676
+      },
+      "clock_segments": [
+        0
+      ],
+      "origin_device_us": 1519174169,
+      "first_emg_device_us": 1519172138,
+      "last_emg_device_us": 1525923734,
+      "first_imu_device_us": 1519174169,
+      "last_imu_device_us": 1525924169,
+      "emg_native_rate_sps": 999.6154983206933,
+      "imu_native_rate_hz": 100,
+      "adc_index_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "imu_sequence_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "phase_events": [
+        {
+          "t": 0,
+          "phase": "REST"
+        },
+        {
+          "t": 1.64,
+          "phase": "REACH"
+        },
+        {
+          "t": 3.31,
+          "phase": "LIFT_TRANSFER"
+        },
+        {
+          "t": 4.41,
+          "phase": "RETURN"
+        }
+      ],
+      "interrupted": null
+    },
+    {
+      "filename": "MotionLab_S002_2026-12-11_07_imu.json",
+      "trial_id": "ui-27",
+      "condition": "simulated_compensation",
+      "condition_source": "User identifies this batch as compensatory trials; previous task context specifies simulated compensation, not diagnosed impairment.",
+      "side": "left",
+      "capture_origin": "esp32-usb",
+      "protocol_id": "ba_transfer",
+      "bytes": 2303069,
+      "sha256": "914264d39019c237a7622525b621c00ee39bf0747667fc6ec0e0f59a205fbd70",
+      "git_blob_sha1": "d4251e60da39a6a51d13e1d42511716b25a15b7f",
+      "pose_frames": 641,
+      "pose_span_s": 6.399999000000008,
+      "emg_samples_per_channel": 6410,
+      "emg_blocks": 641,
+      "imu_frames": 641,
+      "imu_valid_masks": {
+        "7": 641
+      },
+      "clock_segments": [
+        0
+      ],
+      "origin_device_us": 1530704168,
+      "first_emg_device_us": 1530696557,
+      "last_emg_device_us": 1537107671,
+      "first_imu_device_us": 1530704168,
+      "last_imu_device_us": 1537104167,
+      "emg_native_rate_sps": 999.6702601139209,
+      "imu_native_rate_hz": 100.00001562500243,
+      "adc_index_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "imu_sequence_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "phase_events": [
+        {
+          "t": 0,
+          "phase": "REST"
+        },
+        {
+          "t": 0.45,
+          "phase": "REACH"
+        },
+        {
+          "t": 2.44,
+          "phase": "LIFT_TRANSFER"
+        },
+        {
+          "t": 3.43,
+          "phase": "RETURN"
+        }
+      ],
+      "interrupted": null
+    },
+    {
+      "filename": "MotionLab_S002_2026-12-11_08_imu.json",
+      "trial_id": "ui-28",
+      "condition": "simulated_compensation",
+      "condition_source": "User identifies this batch as compensatory trials; previous task context specifies simulated compensation, not diagnosed impairment.",
+      "side": "left",
+      "capture_origin": "esp32-usb",
+      "protocol_id": "ba_transfer",
+      "bytes": 2182549,
+      "sha256": "d4294bc02c951108d17c0d634782f1b46da7971a65510537dbdcd324e47909af",
+      "git_blob_sha1": "4a11f4b5c484e94ff2f4f54b52a2e5d3d17ac40f",
+      "pose_frames": 607,
+      "pose_span_s": 6.060000000000002,
+      "emg_samples_per_channel": 6070,
+      "emg_blocks": 607,
+      "imu_frames": 607,
+      "imu_valid_masks": {
+        "7": 607
+      },
+      "clock_segments": [
+        0
+      ],
+      "origin_device_us": 1542874168,
+      "first_emg_device_us": 1542870610,
+      "last_emg_device_us": 1548941743,
+      "first_imu_device_us": 1542874168,
+      "last_imu_device_us": 1548934168,
+      "emg_native_rate_sps": 999.6486652491388,
+      "imu_native_rate_hz": 100,
+      "adc_index_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "imu_sequence_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "phase_events": [
+        {
+          "t": 0,
+          "phase": "REST"
+        },
+        {
+          "t": 0.91,
+          "phase": "REACH"
+        },
+        {
+          "t": 2.85,
+          "phase": "LIFT_TRANSFER"
+        },
+        {
+          "t": 3.75,
+          "phase": "RETURN"
+        }
+      ],
+      "interrupted": null
+    },
+    {
+      "filename": "MotionLab_S002_2026-12-11_09_imu.json",
+      "trial_id": "ui-29",
+      "condition": "simulated_compensation",
+      "condition_source": "User identifies this batch as compensatory trials; previous task context specifies simulated compensation, not diagnosed impairment.",
+      "side": "left",
+      "capture_origin": "esp32-usb",
+      "protocol_id": "ba_transfer",
+      "bytes": 2480417,
+      "sha256": "9545aa93e664b6a4986bf7ce22892b06d230bbad711ac343ab04a2b333fc38d7",
+      "git_blob_sha1": "8ced25c772e46fca95b9105fe21d6948d9d8d9e0",
+      "pose_frames": 690,
+      "pose_span_s": 6.889998999999989,
+      "emg_samples_per_channel": 6900,
+      "emg_blocks": 690,
+      "imu_frames": 690,
+      "imu_valid_masks": {
+        "7": 690
+      },
+      "clock_segments": [
+        0
+      ],
+      "origin_device_us": 1552754169,
+      "first_emg_device_us": 1552744127,
+      "last_emg_device_us": 1559645604,
+      "first_imu_device_us": 1552754169,
+      "last_imu_device_us": 1559644168,
+      "emg_native_rate_sps": 999.6410913200175,
+      "imu_native_rate_hz": 100.0000145137902,
+      "adc_index_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "imu_sequence_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "phase_events": [
+        {
+          "t": 0,
+          "phase": "REST"
+        },
+        {
+          "t": 1.7,
+          "phase": "REACH"
+        },
+        {
+          "t": 3.55,
+          "phase": "LIFT_TRANSFER"
+        },
+        {
+          "t": 4.32,
+          "phase": "RETURN"
+        }
+      ],
+      "interrupted": null
+    },
+    {
+      "filename": "MotionLab_S002_2026-12-11_10_imu.json",
+      "trial_id": "ui-30",
+      "condition": "simulated_compensation",
+      "condition_source": "User identifies this batch as compensatory trials; previous task context specifies simulated compensation, not diagnosed impairment.",
+      "side": "left",
+      "capture_origin": "esp32-usb",
+      "protocol_id": "ba_transfer",
+      "bytes": 2160379,
+      "sha256": "ef64588203ffc710c784bab5f00c1a9ac7f37a1b123065f3ba5fe7ab07485832",
+      "git_blob_sha1": "42c6e11a8f9dc733b70ee84295aed65f1022bfc1",
+      "pose_frames": 601,
+      "pose_span_s": 5.999998999999974,
+      "emg_samples_per_channel": 6010,
+      "emg_blocks": 601,
+      "imu_frames": 601,
+      "imu_valid_masks": {
+        "7": 601
+      },
+      "clock_segments": [
+        0
+      ],
+      "origin_device_us": 1565094169,
+      "first_emg_device_us": 1565088489,
+      "last_emg_device_us": 1571099587,
+      "first_imu_device_us": 1565094169,
+      "last_imu_device_us": 1571094168,
+      "emg_native_rate_sps": 999.6509789060169,
+      "imu_native_rate_hz": 100.00001666666945,
+      "adc_index_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "imu_sequence_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "phase_events": [
+        {
+          "t": 0,
+          "phase": "REST"
+        },
+        {
+          "t": 1.46,
+          "phase": "REACH"
+        },
+        {
+          "t": 3.06,
+          "phase": "LIFT_TRANSFER"
+        },
+        {
+          "t": 3.58,
+          "phase": "RETURN"
+        }
+      ],
+      "interrupted": null
+    },
+    {
+      "filename": "MotionLab_S002_2026-12-11_11_imu.json",
+      "trial_id": "ui-31",
+      "condition": "simulated_compensation",
+      "condition_source": "User identifies this batch as compensatory trials; previous task context specifies simulated compensation, not diagnosed impairment.",
+      "side": "left",
+      "capture_origin": "esp32-usb",
+      "protocol_id": "ba_transfer",
+      "bytes": 2152518,
+      "sha256": "7c669ddd7a0c269370518e83a5e79130bd98871ce8197ce7327614bb26a2a0fb",
+      "git_blob_sha1": "a6464713f0e5b2efb875a840f28717f52a93409b",
+      "pose_frames": 599,
+      "pose_span_s": 5.979998999999992,
+      "emg_samples_per_channel": 5990,
+      "emg_blocks": 599,
+      "imu_frames": 599,
+      "imu_valid_masks": {
+        "7": 599
+      },
+      "clock_segments": [
+        0
+      ],
+      "origin_device_us": 1578534169,
+      "first_emg_device_us": 1578533106,
+      "last_emg_device_us": 1584524201,
+      "first_imu_device_us": 1578534169,
+      "last_imu_device_us": 1584514168,
+      "emg_native_rate_sps": 999.6503143415352,
+      "imu_native_rate_hz": 100.00001672241082,
+      "adc_index_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "imu_sequence_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "phase_events": [
+        {
+          "t": 0,
+          "phase": "REST"
+        },
+        {
+          "t": 0.68,
+          "phase": "REACH"
+        },
+        {
+          "t": 2.42,
+          "phase": "LIFT_TRANSFER"
+        },
+        {
+          "t": 2.99,
+          "phase": "RETURN"
+        }
+      ],
+      "interrupted": null
+    },
+    {
+      "filename": "MotionLab_S002_2026-12-11_12_imu.json",
+      "trial_id": "ui-32",
+      "condition": "simulated_compensation",
+      "condition_source": "User identifies this batch as compensatory trials; previous task context specifies simulated compensation, not diagnosed impairment.",
+      "side": "left",
+      "capture_origin": "esp32-usb",
+      "protocol_id": "ba_transfer",
+      "bytes": 2303660,
+      "sha256": "497027976d0186e870b0ea6990e9df047e709010b14d4c0755f9db23ce8b1b15",
+      "git_blob_sha1": "ec8519881d9caf25b7ac5ae1fb71d2e2ee620651",
+      "pose_frames": 641,
+      "pose_span_s": 6.400000000000034,
+      "emg_samples_per_channel": 6410,
+      "emg_blocks": 641,
+      "imu_frames": 641,
+      "imu_valid_masks": {
+        "7": 641
+      },
+      "clock_segments": [
+        0
+      ],
+      "origin_device_us": 1589464168,
+      "first_emg_device_us": 1589456955,
+      "last_emg_device_us": 1595868280,
+      "first_imu_device_us": 1589464168,
+      "last_imu_device_us": 1595864168,
+      "emg_native_rate_sps": 999.6373604520127,
+      "imu_native_rate_hz": 100,
+      "adc_index_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "imu_sequence_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "phase_events": [
+        {
+          "t": 0,
+          "phase": "REST"
+        },
+        {
+          "t": 1.51,
+          "phase": "REACH"
+        },
+        {
+          "t": 3.47,
+          "phase": "LIFT_TRANSFER"
+        },
+        {
+          "t": 3.92,
+          "phase": "RETURN"
+        }
+      ],
+      "interrupted": null
+    }
+  ]
+}

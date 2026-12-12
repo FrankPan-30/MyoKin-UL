@@ -31,4 +31,4 @@ Use ESP32 device timestamps and the saved acquisition origin to align EMG, IMU, 
 
 See manifest.json for each original SHA-256 / Git blob hash, counts, native rates and sequence-gap checks. Byte integrity and valid JSON are not physiological quality certification. The previously reviewed _27 trial contains substantial 50-Hz-family interference; retain this batch as raw data and perform signal-quality checks before training. No filtering, resampling, gap filling or source-label rewriting was performed for this upload.
 
-Future user-labelled simulated-compensation trials should use a separate real_acquisitions/simulated_compensation/<date>/ directory and their own manifest. Do not mix those labels into this batch or overwrite these originals.
+The ten user-labelled simulated-compensation trials are stored separately in ../compensation/ with their own manifest. This normal batch has been relocated to real_data/normal/; original JSON and manifest contents are unchanged. Do not mix condition labels or overwrite these originals.
