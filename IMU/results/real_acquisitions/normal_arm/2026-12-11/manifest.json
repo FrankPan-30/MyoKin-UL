@@ -1,0 +1,614 @@
+{
+  "schema": "myokin-ul-recording-batch/v1",
+  "added_date": "2026-12-12",
+  "recording_date_from_original_filenames": "2026-12-11",
+  "condition": "normal_arm",
+  "classification": "Real six-channel external-input EMG plus three IMUs; user reports normal-arm single ball-grasp tests. Not simulated compensation or a clinical diagnosis.",
+  "files_count": 10,
+  "total_source_bytes": 23796327,
+  "original_files_unmodified": true,
+  "profile_label_note": "Original filenames and imuLab.subject retain the S-REHAB example profile selected in the application. They do not establish stroke/rehabilitation diagnosis. The user-supplied normal_arm condition is recorded here without editing source JSON.",
+  "channel_order": [
+    "BB",
+    "TB",
+    "AD",
+    "MD",
+    "FCR",
+    "ECR"
+  ],
+  "rates_note": "Nominal six EMG channels at 1000 SPS/channel and three IMUs at 100 Hz; per-file measured rates below use native device timestamps. Keep each recording separate.",
+  "timing_note": "Preserve ESP32 raw device timestamps, ADC indices, IMU sequences, clock segments and missing observations. EMG per-sample timestamps are interpolated between measured first/last DRDY endpoints. IMU timestamps are sequential polling-start, not simultaneous per-module hardware triggers. Never align by UART arrival/host wall time or cross reboot/reconnect boundaries.",
+  "quality_note": "Upload/integrity checks do not certify physiological signal quality or orientation accuracy. The previously reviewed _27 recording showed pronounced 50-Hz-family interference; retain raw data for quality control.",
+  "records": [
+    {
+      "filename": "MotionLab_S-REHAB_2026-12-11_14_imu.json",
+      "trial_id": "ui-7",
+      "condition": "normal_arm",
+      "condition_source": "user-reported normal-arm real test, not simulated compensation",
+      "side": "left",
+      "protocol_id": "ba_transfer",
+      "capture_origin": "esp32-usb",
+      "bytes": 2247547,
+      "sha256": "31fc01ef94b8c2ffc79f4862a82718981a89cb866f6e84b16cd7cd7591040153",
+      "git_blob_sha1": "862fc975951260af16a8375a61b3b0433db49526",
+      "pose_frames": 626,
+      "pose_span_s": 6.2499990000000025,
+      "emg_blocks": 625,
+      "emg_samples_per_channel": 6250,
+      "imu_frames": 626,
+      "imu_valid_masks": {
+        "7": 626
+      },
+      "clock_segments": [
+        0
+      ],
+      "origin_device_us": 619804169,
+      "first_emg_device_us": 619812639,
+      "last_emg_device_us": 626063989,
+      "first_imu_device_us": 619804169,
+      "last_imu_device_us": 626054168,
+      "emg_native_rate_sps": 999.6240811984611,
+      "imu_native_rate_hz": 100.00001600000256,
+      "adc_index_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "imu_sequence_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "phase_events": [
+        {
+          "t": 0,
+          "phase": "REST"
+        },
+        {
+          "t": 0.95,
+          "phase": "REACH"
+        },
+        {
+          "t": 2.75,
+          "phase": "LIFT_TRANSFER"
+        },
+        {
+          "t": 4.13,
+          "phase": "RETURN"
+        }
+      ],
+      "interrupted": null
+    },
+    {
+      "filename": "MotionLab_S-REHAB_2026-12-11_16_imu.json",
+      "trial_id": "ui-9",
+      "condition": "normal_arm",
+      "condition_source": "user-reported normal-arm real test, not simulated compensation",
+      "side": "left",
+      "protocol_id": "ba_transfer",
+      "capture_origin": "esp32-usb",
+      "bytes": 2524605,
+      "sha256": "fc9d8fb23b8c1b1331aaf1881f6d4643f2760ec351853c09bde5105504f54d09",
+      "git_blob_sha1": "5dacf1380d09e4b101dbb755c44e0303573a6573",
+      "pose_frames": 705,
+      "pose_span_s": 7.039999999999964,
+      "emg_blocks": 704,
+      "emg_samples_per_channel": 7040,
+      "imu_frames": 705,
+      "imu_valid_masks": {
+        "7": 705
+      },
+      "clock_segments": [
+        0
+      ],
+      "origin_device_us": 646224168,
+      "first_emg_device_us": 646222520,
+      "last_emg_device_us": 653264087,
+      "first_imu_device_us": 646224168,
+      "last_imu_device_us": 653264168,
+      "emg_native_rate_sps": 999.6354504615238,
+      "imu_native_rate_hz": 100,
+      "adc_index_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "imu_sequence_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "phase_events": [
+        {
+          "t": 0,
+          "phase": "REST"
+        },
+        {
+          "t": 1.54,
+          "phase": "REACH"
+        },
+        {
+          "t": 3.27,
+          "phase": "LIFT_TRANSFER"
+        },
+        {
+          "t": 4.42,
+          "phase": "RETURN"
+        }
+      ],
+      "interrupted": null
+    },
+    {
+      "filename": "MotionLab_S-REHAB_2026-12-11_17_imu.json",
+      "trial_id": "ui-10",
+      "condition": "normal_arm",
+      "condition_source": "user-reported normal-arm real test, not simulated compensation",
+      "side": "left",
+      "protocol_id": "ba_transfer",
+      "capture_origin": "esp32-usb",
+      "bytes": 2535228,
+      "sha256": "21758ee442bb44edec40c41519bbf9e17ae1d09c37b73d5a291fb69080beeae1",
+      "git_blob_sha1": "a7696ceba3bf8d9e941648839cb86ff3b45768ed",
+      "pose_frames": 706,
+      "pose_span_s": 7.050001000000009,
+      "emg_blocks": 705,
+      "emg_samples_per_channel": 7050,
+      "imu_frames": 706,
+      "imu_valid_masks": {
+        "7": 706
+      },
+      "clock_segments": [
+        0
+      ],
+      "origin_device_us": 664464168,
+      "first_emg_device_us": 664469180,
+      "last_emg_device_us": 671520709,
+      "first_imu_device_us": 664464168,
+      "last_imu_device_us": 671514169,
+      "emg_native_rate_sps": 999.6413543786035,
+      "imu_native_rate_hz": 99.99998581560484,
+      "adc_index_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "imu_sequence_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "phase_events": [
+        {
+          "t": 0,
+          "phase": "REST"
+        },
+        {
+          "t": 1.22,
+          "phase": "REACH"
+        },
+        {
+          "t": 3.16,
+          "phase": "LIFT_TRANSFER"
+        },
+        {
+          "t": 4.24,
+          "phase": "RETURN"
+        }
+      ],
+      "interrupted": null
+    },
+    {
+      "filename": "MotionLab_S-REHAB_2026-12-11_18_imu.json",
+      "trial_id": "ui-11",
+      "condition": "normal_arm",
+      "condition_source": "user-reported normal-arm real test, not simulated compensation",
+      "side": "left",
+      "protocol_id": "ba_transfer",
+      "capture_origin": "esp32-usb",
+      "bytes": 2406810,
+      "sha256": "a8bc682d85c8e7d25321ee514b47af7ea6cdfb0afabfeabbe834545dbf88cdb3",
+      "git_blob_sha1": "b27e9e25199b17f0d6704ffb6ce8bf4e3c1d52ae",
+      "pose_frames": 671,
+      "pose_span_s": 6.700001000000043,
+      "emg_blocks": 671,
+      "emg_samples_per_channel": 6710,
+      "imu_frames": 671,
+      "imu_valid_masks": {
+        "7": 671
+      },
+      "clock_segments": [
+        0
+      ],
+      "origin_device_us": 695464168,
+      "first_emg_device_us": 695460657,
+      "last_emg_device_us": 702172170,
+      "first_imu_device_us": 695464168,
+      "last_imu_device_us": 702164169,
+      "emg_native_rate_sps": 999.6255687800947,
+      "imu_native_rate_hz": 99.9999850746291,
+      "adc_index_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "imu_sequence_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "phase_events": [
+        {
+          "t": 0,
+          "phase": "REST"
+        },
+        {
+          "t": 0.71,
+          "phase": "REACH"
+        },
+        {
+          "t": 2.73,
+          "phase": "LIFT_TRANSFER"
+        },
+        {
+          "t": 4.01,
+          "phase": "RETURN"
+        }
+      ],
+      "interrupted": null
+    },
+    {
+      "filename": "MotionLab_S-REHAB_2026-12-11_22_imu.json",
+      "trial_id": "ui-15",
+      "condition": "normal_arm",
+      "condition_source": "user-reported normal-arm real test, not simulated compensation",
+      "side": "left",
+      "protocol_id": "ba_transfer",
+      "capture_origin": "esp32-usb",
+      "bytes": 2782773,
+      "sha256": "47717c5f9232ff08defe4e5dbbbffd40af3eade92c9eb8a2e21a028e6d251f76",
+      "git_blob_sha1": "888d5e52a8bf33ff8ab5ad70021aaf8d30a3bafa",
+      "pose_frames": 775,
+      "pose_span_s": 7.739999000000012,
+      "emg_blocks": 775,
+      "emg_samples_per_channel": 7750,
+      "imu_frames": 775,
+      "imu_valid_masks": {
+        "7": 775
+      },
+      "clock_segments": [
+        0
+      ],
+      "origin_device_us": 912324169,
+      "first_emg_device_us": 912314714,
+      "last_emg_device_us": 920066543,
+      "first_imu_device_us": 912324169,
+      "last_imu_device_us": 920064168,
+      "emg_native_rate_sps": 999.6350538692224,
+      "imu_native_rate_hz": 100.00001291989831,
+      "adc_index_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "imu_sequence_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "phase_events": [
+        {
+          "t": 0,
+          "phase": "REST"
+        },
+        {
+          "t": 1.39,
+          "phase": "REACH"
+        },
+        {
+          "t": 3.45,
+          "phase": "LIFT_TRANSFER"
+        },
+        {
+          "t": 5.03,
+          "phase": "RETURN"
+        }
+      ],
+      "interrupted": null
+    },
+    {
+      "filename": "MotionLab_S-REHAB_2026-12-11_23_imu.json",
+      "trial_id": "ui-16",
+      "condition": "normal_arm",
+      "condition_source": "user-reported normal-arm real test, not simulated compensation",
+      "side": "left",
+      "protocol_id": "ba_transfer",
+      "capture_origin": "esp32-usb",
+      "bytes": 2420112,
+      "sha256": "b057e8633108ca0dc04beec1b6a84d812abdd2921cce886021975083165da09d",
+      "git_blob_sha1": "9f2ebd37a13fb5f898f076e90d551c4f18873b3d",
+      "pose_frames": 675,
+      "pose_span_s": 6.740001000000007,
+      "emg_blocks": 675,
+      "emg_samples_per_channel": 6750,
+      "imu_frames": 675,
+      "imu_valid_masks": {
+        "7": 675
+      },
+      "clock_segments": [
+        0
+      ],
+      "origin_device_us": 928994168,
+      "first_emg_device_us": 928990800,
+      "last_emg_device_us": 935742252,
+      "first_imu_device_us": 928994168,
+      "last_imu_device_us": 935734169,
+      "emg_native_rate_sps": 999.6368188650383,
+      "imu_native_rate_hz": 99.99998516320694,
+      "adc_index_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "imu_sequence_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "phase_events": [
+        {
+          "t": 0,
+          "phase": "REST"
+        },
+        {
+          "t": 0.93,
+          "phase": "REACH"
+        },
+        {
+          "t": 3.01,
+          "phase": "LIFT_TRANSFER"
+        },
+        {
+          "t": 4.33,
+          "phase": "RETURN"
+        }
+      ],
+      "interrupted": null
+    },
+    {
+      "filename": "MotionLab_S-REHAB_2026-12-11_24_imu.json",
+      "trial_id": "ui-17",
+      "condition": "normal_arm",
+      "condition_source": "user-reported normal-arm real test, not simulated compensation",
+      "side": "left",
+      "protocol_id": "ba_transfer",
+      "capture_origin": "esp32-usb",
+      "bytes": 2106410,
+      "sha256": "a17bcb1116dc6ffeb7ff0a02c96e8a0d82d9ec9dabce3575153c25d9322d44aa",
+      "git_blob_sha1": "5f747ccb1df971798bd6bbdfb5d01bb690336287",
+      "pose_frames": 588,
+      "pose_span_s": 5.870001000000002,
+      "emg_blocks": 587,
+      "emg_samples_per_channel": 5870,
+      "imu_frames": 588,
+      "imu_valid_masks": {
+        "7": 588
+      },
+      "clock_segments": [
+        0
+      ],
+      "origin_device_us": 943024168,
+      "first_emg_device_us": 943025925,
+      "last_emg_device_us": 948897103,
+      "first_imu_device_us": 943024168,
+      "last_imu_device_us": 948894169,
+      "emg_native_rate_sps": 999.6290352634514,
+      "imu_native_rate_hz": 99.99998296422777,
+      "adc_index_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "imu_sequence_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "phase_events": [
+        {
+          "t": 0,
+          "phase": "REST"
+        },
+        {
+          "t": 0.82,
+          "phase": "REACH"
+        },
+        {
+          "t": 2.7,
+          "phase": "LIFT_TRANSFER"
+        },
+        {
+          "t": 3.89,
+          "phase": "RETURN"
+        }
+      ],
+      "interrupted": null
+    },
+    {
+      "filename": "MotionLab_S-REHAB_2026-12-11_25_imu.json",
+      "trial_id": "ui-18",
+      "condition": "normal_arm",
+      "condition_source": "user-reported normal-arm real test, not simulated compensation",
+      "side": "left",
+      "protocol_id": "ba_transfer",
+      "capture_origin": "esp32-usb",
+      "bytes": 2334565,
+      "sha256": "5d04b1721f3194fc98d00d40a243903bdf9520fbdb2b1d0c587aa37374252150",
+      "git_blob_sha1": "06ba83961363528858010c79fd313301ca7b48c7",
+      "pose_frames": 651,
+      "pose_span_s": 6.5000009999999975,
+      "emg_blocks": 650,
+      "emg_samples_per_channel": 6500,
+      "imu_frames": 651,
+      "imu_valid_masks": {
+        "7": 651
+      },
+      "clock_segments": [
+        0
+      ],
+      "origin_device_us": 958994169,
+      "first_emg_device_us": 958991803,
+      "last_emg_device_us": 965493072,
+      "first_imu_device_us": 958994169,
+      "last_imu_device_us": 965494170,
+      "emg_native_rate_sps": 999.6509912141769,
+      "imu_native_rate_hz": 99.99998461538698,
+      "adc_index_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "imu_sequence_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "phase_events": [
+        {
+          "t": 0,
+          "phase": "REST"
+        },
+        {
+          "t": 1.4,
+          "phase": "REACH"
+        },
+        {
+          "t": 3.33,
+          "phase": "LIFT_TRANSFER"
+        },
+        {
+          "t": 4.59,
+          "phase": "RETURN"
+        }
+      ],
+      "interrupted": null
+    },
+    {
+      "filename": "MotionLab_S-REHAB_2026-12-11_26_imu.json",
+      "trial_id": "ui-19",
+      "condition": "normal_arm",
+      "condition_source": "user-reported normal-arm real test, not simulated compensation",
+      "side": "left",
+      "protocol_id": "ba_transfer",
+      "capture_origin": "esp32-usb",
+      "bytes": 2173672,
+      "sha256": "4250ef3ec3aae49cd0bc8061f9b0d6cd3d3474e9a4e60c8cc90b8fca82954a88",
+      "git_blob_sha1": "696c009e973d83f73947486ca92d15c52007dfde",
+      "pose_frames": 606,
+      "pose_span_s": 6.049998000000016,
+      "emg_blocks": 606,
+      "emg_samples_per_channel": 6060,
+      "imu_frames": 606,
+      "imu_valid_masks": {
+        "7": 606
+      },
+      "clock_segments": [
+        0
+      ],
+      "origin_device_us": 977294170,
+      "first_emg_device_us": 977288156,
+      "last_emg_device_us": 983349771,
+      "first_imu_device_us": 977294170,
+      "last_imu_device_us": 983344168,
+      "emg_native_rate_sps": 999.5685968178448,
+      "imu_native_rate_hz": 100.00003305786215,
+      "adc_index_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "imu_sequence_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "phase_events": [
+        {
+          "t": 0,
+          "phase": "REST"
+        },
+        {
+          "t": 0.98,
+          "phase": "REACH"
+        },
+        {
+          "t": 2.74,
+          "phase": "LIFT_TRANSFER"
+        },
+        {
+          "t": 3.9,
+          "phase": "RETURN"
+        }
+      ],
+      "interrupted": null
+    },
+    {
+      "filename": "MotionLab_S-REHAB_2026-12-11_27_imu.json",
+      "trial_id": "ui-20",
+      "condition": "normal_arm",
+      "condition_source": "user-reported normal-arm real test, not simulated compensation",
+      "side": "left",
+      "protocol_id": "ba_transfer",
+      "capture_origin": "esp32-usb",
+      "bytes": 2264605,
+      "sha256": "d22923da5393da120293aee5e3a90a56b0ed0e487e84df96afbe6bdbfc45f9ca",
+      "git_blob_sha1": "5388e88696b1de4e1d2a73f09a74f1f602e075d3",
+      "pose_frames": 631,
+      "pose_span_s": 6.299999000000014,
+      "emg_blocks": 631,
+      "emg_samples_per_channel": 6310,
+      "imu_frames": 631,
+      "imu_valid_masks": {
+        "7": 631
+      },
+      "clock_segments": [
+        0
+      ],
+      "origin_device_us": 989354169,
+      "first_emg_device_us": 989353319,
+      "last_emg_device_us": 995664851,
+      "first_imu_device_us": 989354169,
+      "last_imu_device_us": 995654168,
+      "emg_native_rate_sps": 999.5988295710139,
+      "imu_native_rate_hz": 100.0000158730184,
+      "adc_index_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "imu_sequence_audit": {
+        "missing": 0,
+        "duplicates": 0,
+        "backward": 0
+      },
+      "phase_events": [
+        {
+          "t": 0,
+          "phase": "REST"
+        },
+        {
+          "t": 1.03,
+          "phase": "REACH"
+        },
+        {
+          "t": 2.72,
+          "phase": "LIFT_TRANSFER"
+        },
+        {
+          "t": 3.91,
+          "phase": "RETURN"
+        }
+      ],
+      "interrupted": null
+    }
+  ]
+}
